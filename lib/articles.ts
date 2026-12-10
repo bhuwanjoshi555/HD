@@ -120,7 +120,7 @@ const rawArticles: Article[] = [
       {"list": ["30 October: The trekking agency, reported as Soul Seeker, informed the administration. It also sent porters and guides, who cleared about 6 km of the path.", "31 October to 1 November: Official rescue teams moved in, and helicopters flew reconnaissance sorties. Snow and bad weather slowed progress.", "2 November: A mountain rescue team from the State Disaster Response Force (SDRF) and the Nehru Institute of Mountaineering (NIM) was airlifted in. Tents and belongings were found, but weather halted the work.", "3 November: The first two bodies, a man and a woman, were recovered.", "4 November: Two more bodies were recovered, taking the toll to four.", "5 November: The count rose to six.", "6 November: A seventh body was recovered, and the search continued for the last missing person."]},
       "Officials said 10 to 12 feet of snow had piled up in the search area. Rescuers dug by hand because snow-clearing machines could not easily be brought in.",
       "As I write this, I have not come across any later report confirming that the eighth person has been recovered.",
-      {"heading": "Questions from families"},
+      {"heading": "Questions from a family"},
       "Atul Verma, brother of the two sisters, alleged negligence by the agency. He said it had not contacted the family on the emergency numbers provided, questioned why the trek went ahead despite weather warnings, and claimed the guide lacked experience. I want to be clear that these are a relative’s allegations. I have not seen any official finding on them, or any response from the agency.",
       {"heading": "The official response"},
       "Gangotri National Park and the Uttarkashi Forest Division stopped issuing permits for treks at 4,000 m and above until conditions improved. This covered destinations including Kedartal and Kalindi Khal. Movement on the Gaumukh–Tapovan route was also barred because of accumulated snow.",
@@ -140,7 +140,7 @@ const rawArticles: Article[] = [
       {"heading": "Lessons beyond one trek"},
       "Uttarakhand has seen such losses before. In June 2024, nine trekkers from Karnataka died after bad weather struck near Sahastra Tal. In October 2021, heavy snow caused deaths on the Lamkhaga Pass and in the Sunderdhunga valley.",
       "For me, Kedartal raises a pointed question: what use is a weather alert that cannot reach people already on the mountain?",
-      "For the families from Bankura, Lucknow and Uttarkashi, any reforms would come too late. For the next group leaving Gangotri, they could matter a great deal."
+      "For the families from Bankura, Lucknow and Uttarkashi, an answer to that question would come too late. For the next group leaving Gangotri, it could matter a great deal."
     ]
   },
   {
