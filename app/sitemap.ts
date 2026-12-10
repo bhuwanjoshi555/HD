@@ -1,0 +1,16 @@
+import type { MetadataRoute } from "next";
+import { articles, categories, slugify } from "@/lib/articles";
+import { siteConfig } from "@/lib/site";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const base = siteConfig.url;
+  const pages = ["", "/about", "/editorial-policy", "/corrections", "/privacy", "/contact"].map((path) => ({
+    url: `${base}${path}`
+  }));
+  const categoryPages = categories.map((category) => ({ url: `${base}/category/${slugify(category)}` }));
+  const articlePages = articles.map((article) => ({
+    url: `${base}/articles/${article.slug}`,
+    lastModified: new Date(`${article.date}T00:00:00Z`)
+  }));
+  return [...pages, ...categoryPages, ...articlePages];
+}
