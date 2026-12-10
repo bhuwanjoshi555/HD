@@ -54,7 +54,24 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
       <div className="article-byline">By {article.author}</div>
       <img className="article-hero-image" src={article.image} alt={article.imageAlt} />
       <div className="article-body">
-        {article.body.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+        {article.body.map((block, index) => {
+          if (typeof block === "string") return <p key={index}>{block}</p>;
+          if ("heading" in block) return <h2 key={index}>{block.heading}</h2>;
+          if ("list" in block) return (
+            <ul key={index}>
+              {block.list.map((item, i) => <li key={i}>{typeof item === "string" ? item : <a href={item.href}>{item.text}</a>}</li>)}
+            </ul>
+          );
+          const [head, ...rows] = block.table;
+          return (
+            <div key={index} className="table-scroll">
+              <table>
+                <thead><tr>{head.map((cell) => <th key={cell}>{cell}</th>)}</tr></thead>
+                <tbody>{rows.map((row) => <tr key={row[0]}>{row.map((cell, i) => <td key={i}>{cell}</td>)}</tr>)}</tbody>
+              </table>
+            </div>
+          );
+        })}
       </div>
     </main>
   );
