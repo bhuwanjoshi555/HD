@@ -108,7 +108,7 @@ const rawArticles: Article[] = [
     image: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=85",
     imageAlt: "Snow-covered Himalayan peaks",
     body: [
-      "Uttarkashi, Uttarakhand. I have checked the details here against published news reports and trek guides, as of 10 December 2026.",
+      "Uttarkashi, Uttarakhand.",
       "In the last week of October 2026, a short expedition to one of Garhwal’s most beautiful glacial lakes turned into one of the season’s worst trekking disasters. Seven trekkers and a local guide went missing on the Kedartal route above Gangotri after heavy snowfall and avalanches. By 6 November, rescuers had recovered seven bodies, and one person was still untraced.",
       {"heading": "The expedition"},
       "The forest department granted the permit on 26 October for a three-day trip. On 27 October, a party of 13 left Gangotri: seven trekkers and six support staff. One cook came back the next day. The others were due to return on 29 October.",
@@ -139,8 +139,8 @@ const rawArticles: Article[] = [
       {"list": ["Confirm that permits are open with the forest or national park office. Do not rely on an old itinerary.", "Allow a day at Gangotri to acclimatise, and keep spare days for bad weather.", "Check the forecast for the whole trip, and agree in advance when the group will turn back.", "Ask the operator about the guide’s high-altitude experience, rescue plan, and satellite communication or tracking, where legally permitted.", "Leave your itinerary and emergency contacts with family, and carry insurance that covers high-altitude rescue."]},
       {"heading": "Lessons beyond one trek"},
       "Uttarakhand has seen such losses before. In June 2024, nine trekkers from Karnataka died after bad weather struck near Sahastra Tal. In October 2021, heavy snow caused deaths on the Lamkhaga Pass and in the Sunderdhunga valley.",
-      "For me, Kedartal raises a pointed question: what use is a weather alert that cannot reach people already on the mountain? An editorial view in the Garhwal Post argued for mandatory satellite communication, live tracking of groups, route-specific weather checks, trained guides and firm restrictions when bad weather is forecast.",
-      "For the families from Bankura, Lucknow and Uttarkashi, those reforms would come too late. For the next group leaving Gangotri, they could matter a great deal."
+      "For me, Kedartal raises a pointed question: what use is a weather alert that cannot reach people already on the mountain?",
+      "For the families from Bankura, Lucknow and Uttarkashi, any reforms would come too late. For the next group leaving Gangotri, they could matter a great deal."
     ]
   },
   {
