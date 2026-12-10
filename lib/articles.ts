@@ -109,7 +109,7 @@ const rawArticles: Article[] = [
     imageAlt: "Snow-covered Himalayan peaks",
     body: [
       "Uttarkashi, Uttarakhand. I have checked the details here against published news reports and trek guides, as of 10 December 2026.",
-      "I want to tell the story of how, in the last week of October 2026, a short expedition to one of Garhwal’s most beautiful glacial lakes turned into one of the season’s worst trekking disasters. Seven trekkers and a local guide went missing on the Kedartal route above Gangotri after heavy snowfall and avalanches. By 6 November, rescuers had recovered seven bodies, and one person was still untraced.",
+      "In the last week of October 2026, a short expedition to one of Garhwal’s most beautiful glacial lakes turned into one of the season’s worst trekking disasters. Seven trekkers and a local guide went missing on the Kedartal route above Gangotri after heavy snowfall and avalanches. By 6 November, rescuers had recovered seven bodies, and one person was still untraced.",
       {"heading": "The expedition"},
       "The forest department granted the permit on 26 October for a three-day trip. On 27 October, a party of 13 left Gangotri: seven trekkers and six support staff. One cook came back the next day. The others were due to return on 29 October.",
       "Five of the trekkers came from West Bengal: Rintu Mondal, Uday Ghosh, Ratan Ghosh, Tapas Bauri and Manoj Khawas, all from Bankura district. The other two were sisters from Lucknow, Deepika Verma (29) and Vartika Verma (28). Their guide, Siddharth Rana (25), was from Uttarkashi district.",
@@ -140,9 +140,7 @@ const rawArticles: Article[] = [
       {"heading": "Lessons beyond one trek"},
       "Uttarakhand has seen such losses before. In June 2024, nine trekkers from Karnataka died after bad weather struck near Sahastra Tal. In October 2021, heavy snow caused deaths on the Lamkhaga Pass and in the Sunderdhunga valley.",
       "For me, Kedartal raises a pointed question: what use is a weather alert that cannot reach people already on the mountain? An editorial view in the Garhwal Post argued for mandatory satellite communication, live tracking of groups, route-specific weather checks, trained guides and firm restrictions when bad weather is forecast.",
-      "For the families from Bankura, Lucknow and Uttarkashi, those reforms would come too late. For the next group leaving Gangotri, they could matter a great deal.",
-      {"heading": "Sources"},
-      {"list": [{"text": "The Federal", "href": "https://thefederal.com/category/states/north/uttarakhand/kedartal-toll-rises-to-4-as-more-bodies-recovered-sisters-from-lucknow-identified-261854"}, {"text": "ThePrint (PTI): seventh body", "href": "https://theprint.in/india/uttarakhand-trekking-tragedy-one-more-body-recovered-death-toll-rises-to-seven/3092293/"}, {"text": "ThePrint (PTI): permits", "href": "https://theprint.in/india/sdrf-to-send-reinforcements-as-search-for-eight-missing-kedartal-trekkers-continues/3089174/"}, {"text": "Garhwal Post", "href": "https://garhwalpost.in/kedartal-tragedy-exposes-recurring-gaps-in-uttarakhands-himalayan-trekking-safety/"}, {"text": "Outlook Traveller: the missing group", "href": "https://www.outlooktraveller.com/News/8-missing-in-uttarakhands-kedartal-after-avalanche-5-from-bengal-and-2-from-up"}, {"text": "The Statesman", "href": "https://www.thestatesman.com/india/bodies-two-missing-trekkers-buried-under-snow-retrieved-from-uttarakhands-kedartal-trek-on-day-four-1503658538.html"}, {"text": "Outlook Traveller: trek guide", "href": "https://www.outlooktraveller.com/experiences/adventure/adrenaline-alert-your-ultimate-guide-to-the-kedartal-trek"}]}
+      "For the families from Bankura, Lucknow and Uttarkashi, those reforms would come too late. For the next group leaving Gangotri, they could matter a great deal."
     ]
   },
   {
