@@ -120,3 +120,10 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
 /* Home page sections */
 .section-intro { margin: 6px 0 0; max-width: 560px; color: var(--muted); font-size: 14px; line-height: 1.6; }
 .section-link { color: var(--forest); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; border-bottom: 1px solid var(--rust); padding-bottom: 2px; }
+
+.article-body h2 { margin: 2em 0 .6em; line-height: 1.25; }
+.article-body li { margin-bottom: .5em; line-height: 1.6; }
+.article-body a { text-decoration: underline; overflow-wrap: anywhere; }
+.table-scroll { overflow-x: auto; margin: 1.5em 0; }
+.table-scroll table { width: 100%; border-collapse: collapse; }
+.table-scroll th, .table-scroll td { padding: .6em; text-align: left; border-bottom: 1px solid currentColor; }

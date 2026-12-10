@@ -1,3 +1,9 @@
+export type Block =
+  | string
+  | { heading: string }
+  | { list: (string | { text: string; href: string })[] }
+  | { table: string[][] };
+
 export type Article = {
   slug: string;
   title: string;
@@ -8,7 +14,7 @@ export type Article = {
   image: string;
   imageAlt: string;
   featured?: boolean;
-  body: string[];
+  body: Block[];
 };
 
 const rawArticles: Article[] = [
@@ -94,21 +100,49 @@ const rawArticles: Article[] = [
   },
   {
     slug: "kedartal-trek-avalanche-uttarkashi",
-    title: "Kedartal Avalanche: Six Bodies Recovered, Two Reported Missing",
+    title: "Kedartal Tragedy: When Snow Closed the Trail to Shiva’s Lake",
     category: "Fresh Dispatches",
-    date: "2026-11-17",
+    date: "2026-12-10",
     author: "Himalayan Dispatch Desk",
-    excerpt: "A group heading for Kedartal in Uttarakhand was caught by heavy snow and an avalanche near Kedar Kharak.",
+    excerpt: "Heavy snow and avalanches trapped a group on the Kedartal route. What happened, how the search unfolded and what the trek involves.",
     image: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=85",
     imageAlt: "Snow-covered Himalayan peaks",
     body: [
-      "Rescuers searching the Kedartal trek route in Uttarakhand's Uttarkashi district have recovered six bodies, with two members of the group still reported missing in the latest accounts we found, dated 5 November.",
-      "A party of 13, made up of seven trekkers and six support staff, left Gangotri on 27 October and was due back on 29 October. Heavy snowfall and an avalanche struck near Kedar Kharak. Eight people were left missing: five men from West Bengal, two women from Uttar Pradesh and a local guide.",
-      "A joint team from the State Disaster Response Force (SDRF) and the Nehru Institute of Mountaineering led the search, working in poor weather at around 4,000 metres. Officials reported 10 to 12 feet of snow at Kedar Kharak. Tents and bags were located during the search.",
-      "The first two bodies, of a woman and a man, were recovered on 3 November. Two more were found on 4 November, and families identified Rintu Mandal, 40, and Uday Ghosh, 30, both from Bankura district. A further two were recovered on 5 November.",
-      "Questions remain about how the group came to be separated and what protection those left behind had against the storm. Those questions should be answered by an official inquiry, not by speculation.",
-      "Kedartal is a high glacial lake reached from Gangotri by a steep and exposed trail. Late in the season, a heavy snowfall can quickly cut off the way down.",
-      "Sources: ETV Bharat, PTI as reported by The Federal, and The Daily Pioneer."
+      "Uttarkashi, Uttarakhand. I have checked the details here against published news reports and trek guides, as of 10 December 2026.",
+      "I want to tell the story of how, in the last week of October 2026, a short expedition to one of Garhwal’s most beautiful glacial lakes turned into one of the season’s worst trekking disasters. Seven trekkers and a local guide went missing on the Kedartal route above Gangotri after heavy snowfall and avalanches. By 6 November, rescuers had recovered seven bodies, and one person was still untraced.",
+      {"heading": "The expedition"},
+      "The forest department granted the permit on 26 October for a three-day trip. On 27 October, a party of 13 left Gangotri: seven trekkers and six support staff. One cook came back the next day. The others were due to return on 29 October.",
+      "Five of the trekkers came from West Bengal: Rintu Mondal, Uday Ghosh, Ratan Ghosh, Tapas Bauri and Manoj Khawas, all from Bankura district. The other two were sisters from Lucknow, Deepika Verma (29) and Vartika Verma (28). Their guide, Siddharth Rana (25), was from Uttarkashi district.",
+      {"heading": "What went wrong"},
+      "On 29 October, the day of the planned return, heavy snow and avalanches struck and the route was blocked. Officials reported that the trekkers were stranded beyond Bhoj Kharak. Three porters and a cook were found safe near Kachchi Dhang on 31 October. The eight others could not be found.",
+      "A weather warning for 29 October reportedly reached the authorities only after the group had set out. A Gangotri National Park official said there was no means of communication to alert the party.",
+      {"heading": "The search"},
+      {"list": ["30 October: The trekking agency, reported as Soul Seeker, informed the administration. It also sent porters and guides, who cleared about 6 km of the path.", "31 October to 1 November: Official rescue teams moved in, and helicopters flew reconnaissance sorties. Snow and bad weather slowed progress.", "2 November: A mountain rescue team from the State Disaster Response Force (SDRF) and the Nehru Institute of Mountaineering (NIM) was airlifted in. Tents and belongings were found, but weather halted the work.", "3 November: The first two bodies, a man and a woman, were recovered.", "4 November: Two more bodies were recovered, taking the toll to four.", "5 November: The count rose to six.", "6 November: A seventh body was recovered, and the search continued for the last missing person."]},
+      "Officials said 10 to 12 feet of snow had piled up in the search area. Rescuers dug by hand because snow-clearing machines could not easily be brought in.",
+      "As I write this, I have not come across any later report confirming that the eighth person has been recovered.",
+      {"heading": "Questions from families"},
+      "Atul Verma, brother of the two sisters, alleged negligence by the agency. He said it had not contacted the family on the emergency numbers provided, questioned why the trek went ahead despite weather warnings, and claimed the guide lacked experience. I want to be clear that these are a relative’s allegations. I have not seen any official finding on them, or any response from the agency.",
+      {"heading": "The official response"},
+      "Gangotri National Park and the Uttarkashi Forest Division stopped issuing permits for treks at 4,000 m and above until conditions improved. This covered destinations including Kedartal and Kalindi Khal. Movement on the Gaumukh–Tapovan route was also barred because of accumulated snow.",
+      {"heading": "About Kedartal"},
+      "Kedartal is a glacial lake at roughly 4,750 m (about 15,500 ft) inside the Gangotri National Park region. It feeds the Kedar Ganga, a tributary of the Bhagirathi. Many trekkers call it Shiva’s lake. Its great attraction is the view of Thalay Sagar (6,904 m) rising above the water, with Bhrigupanth and other peaks nearby.",
+      {"heading": "The route, stage by stage"},
+      "The trek starts at Gangotri, which is about 240 km by road from Dehradun. Distances and altitudes differ between operators and news reports, so I have given the figures below as approximate.",
+      {"table": [["Stage", "Distance", "Altitude reached", "Typical time"], ["Gangotri to Bhoj Kharak", "8–9 km", "about 3,800 m", "5–6 hours"], ["Bhoj Kharak to Kedar Kharak", "about 5 km", "about 4,300 m", "4–5 hours"], ["Kedar Kharak to Kedartal and back", "about 8 km round trip", "about 4,750 m", "6–7 hours"]]},
+      "Gangotri to Bhoj Kharak: The trail crosses the Bhagirathi and climbs steeply almost at once, through forest, above the deep gorge of the Kedar Ganga. Before camp comes the best-known obstacle, the “Spider Wall”, a steep, slanting rock section with very little room for the feet. Bhoj Kharak takes its name from the bhoj, or Himalayan birch.",
+      "Bhoj Kharak to Kedar Kharak: The distance is short but demanding. Trees give way to open, rocky country, and some stretches are prone to loose stones and slides. Kedar Kharak is a high meadow and the usual base for the lake.",
+      "Kedar Kharak to Kedartal: The last push crosses moraine and boulders. Trekkers usually start early, spend a short time at the lake and descend to camp the same day.",
+      {"heading": "Why it is considered difficult"},
+      "Kedartal is graded moderate to difficult, and the short distance can mislead. The route gains about 1,300 m or more from Gangotri to the lake. That brings a real risk of altitude sickness. The gorge and steep slopes also mean that fresh snow can cut off the way back.",
+      "The usual seasons are May to June and September to October. The October 2026 disaster shows that a date inside the season is no guarantee of safe weather.",
+      {"heading": "Planning a trek here"},
+      {"list": ["Confirm that permits are open with the forest or national park office. Do not rely on an old itinerary.", "Allow a day at Gangotri to acclimatise, and keep spare days for bad weather.", "Check the forecast for the whole trip, and agree in advance when the group will turn back.", "Ask the operator about the guide’s high-altitude experience, rescue plan, and satellite communication or tracking, where legally permitted.", "Leave your itinerary and emergency contacts with family, and carry insurance that covers high-altitude rescue."]},
+      {"heading": "Lessons beyond one trek"},
+      "Uttarakhand has seen such losses before. In June 2024, nine trekkers from Karnataka died after bad weather struck near Sahastra Tal. In October 2021, heavy snow caused deaths on the Lamkhaga Pass and in the Sunderdhunga valley.",
+      "For me, Kedartal raises a pointed question: what use is a weather alert that cannot reach people already on the mountain? An editorial view in the Garhwal Post argued for mandatory satellite communication, live tracking of groups, route-specific weather checks, trained guides and firm restrictions when bad weather is forecast.",
+      "For the families from Bankura, Lucknow and Uttarkashi, those reforms would come too late. For the next group leaving Gangotri, they could matter a great deal.",
+      {"heading": "Sources"},
+      {"list": [{"text": "The Federal", "href": "https://thefederal.com/category/states/north/uttarakhand/kedartal-toll-rises-to-4-as-more-bodies-recovered-sisters-from-lucknow-identified-261854"}, {"text": "ThePrint (PTI): seventh body", "href": "https://theprint.in/india/uttarakhand-trekking-tragedy-one-more-body-recovered-death-toll-rises-to-seven/3092293/"}, {"text": "ThePrint (PTI): permits", "href": "https://theprint.in/india/sdrf-to-send-reinforcements-as-search-for-eight-missing-kedartal-trekkers-continues/3089174/"}, {"text": "Garhwal Post", "href": "https://garhwalpost.in/kedartal-tragedy-exposes-recurring-gaps-in-uttarakhands-himalayan-trekking-safety/"}, {"text": "Outlook Traveller: the missing group", "href": "https://www.outlooktraveller.com/News/8-missing-in-uttarakhands-kedartal-after-avalanche-5-from-bengal-and-2-from-up"}, {"text": "The Statesman", "href": "https://www.thestatesman.com/india/bodies-two-missing-trekkers-buried-under-snow-retrieved-from-uttarakhands-kedartal-trek-on-day-four-1503658538.html"}, {"text": "Outlook Traveller: trek guide", "href": "https://www.outlooktraveller.com/experiences/adventure/adrenaline-alert-your-ultimate-guide-to-the-kedartal-trek"}]}
     ]
   },
   {
