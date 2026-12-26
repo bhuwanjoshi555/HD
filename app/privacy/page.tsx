@@ -9,7 +9,6 @@ export default function PrivacyPage() {
       <div className="section-label">Your data</div>
       <h1>Privacy policy</h1>
       <p className="page-lead">A plain-language summary of how this website handles information.</p>
-      <p><strong>Starter draft:</strong> review and update this page, ideally with legal advice, before launch and whenever you add analytics, advertising, newsletters or comments.</p>
       <h2>What we collect</h2>
       <p>This website does not currently ask for accounts, comments or form submissions, and does not set advertising cookies. Like most websites, our hosting provider may keep standard server logs (such as IP address, browser type and pages requested) for security and operations.</p>
       <h2>Third-party content</h2>
@@ -20,7 +19,7 @@ export default function PrivacyPage() {
       {email ? (
         <p>Questions about privacy can be sent to <a href={`mailto:${email}`}>{email}</a>.</p>
       ) : (
-        <p>A privacy contact address will be published here before launch.</p>
+        <p>Our privacy contact address is not available yet. Please check back soon.</p>
       )}
     </main>
   );

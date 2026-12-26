@@ -19,6 +19,35 @@ export type Article = {
 
 const rawArticles: Article[] = [
   {
+    slug: "jost-kobusch-everest-west-ridge-backpack",
+    title: "Broken Backpack Sends Jost Kobusch Down From Everest’s West Ridge",
+    category: "Fresh Dispatches",
+    date: "2026-12-26",
+    author: "Himalayan Dispatch Desk",
+    excerpt: "Both straps failed at about 6,000 metres. The German soloist says his winter attempt is far from over.",
+    image: "https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=1800&q=85",
+    imageAlt: "Illustrative photo of a remote mountain ridge",
+    featured: true,
+    body: [
+      "Jost Kobusch went up Everest with two heavy packs. On Friday, 25 December, he came down early after both straps on one of them broke.",
+      "The failure happened at around 6,000 metres. By the end of the day the German climber was back in Lobuche. He counted himself lucky that the straps had not given way on technical ground, where he could have fallen or lost vital gear.",
+      "He plans to rest for three days, replace the pack and go back. “This is definitely not over,” he said.",
+      {"heading": "Two days on the mountain"},
+      "Kobusch, 34, set out from Base Camp on 23 December with about 40 kg of equipment. He reached Camp I, at roughly 5,700 metres, that evening. On Christmas Eve he climbed to the Lho La, a high pass on the Nepal-Tibet border, and dug his tent 1.5 metres into the snow to get out of the wind.",
+      "The build-up had not been smooth. A lung infection sent him down to Lukla for treatment earlier in December. He was back in the Everest region on the 14th, but said he was not yet acclimatised enough to go straight for the summit.",
+      {"heading": "Why this route is so hard"},
+      "Most Everest climbers go through the Khumbu Icefall and follow fixed ropes. Kobusch is going by the Lho La and the West Ridge, alone above Base Camp, without bottled oxygen or Sherpa support. Nobody has reached the summit by this ridge in winter.",
+      "This is his fourth winter attempt, after expeditions in 2019–20, 2021–22 and 2024–25. His highest point so far is 7,537 metres, reached in December 2024.",
+      "Before this push, he said he wanted to beat that mark and then descend to recover. Whether he tries for the summit will depend on his health and the weather.",
+      {"heading": "Sources"},
+      {"list": [
+        {"text": "The Tourism Times: the descent to Lobuche", "href": "https://thetourismtimes.com/news/climbing/jost-kobusch-descends-to-lobuche-after-backpack-failure-at-6000-metres-on-everest"},
+        {"text": "Everest Chronicle: return and plans for another push", "href": "https://everestchronicle.com/jost-kobusch-returns-to-base-to-plan-a-fresh-summit-push"},
+        {"text": "Everest Chronicle: illness and acclimatisation", "href": "https://everestchronicle.com/jost-kobusch-heads-to-everest-base-camp-after-treatment"}
+      ]}
+    ]
+  },
+  {
     slug: "nirmal-purja-killed-broad-peak-avalanche",
     title: "Nirmal Purja Among Ten Killed in Broad Peak Avalanche",
     category: "2026 in the Mountains",
@@ -27,7 +56,6 @@ const rawArticles: Article[] = [
     excerpt: "The record-setting mountaineer died with nine others when an avalanche struck the normal route on Pakistan's Broad Peak.",
     image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=85",
     imageAlt: "Snow-covered mountain peaks rising into the clouds",
-    featured: true,
     body: [
       "Nirmal Purja, the Nepali-born British mountaineer who changed ideas of what was possible on the world's highest peaks, has died in an avalanche on Broad Peak in Pakistan's Karakoram. He was 43. Nine others climbing with him or near him on the mountain were also killed.",
       "The slide struck on Thursday, 30 July 2026, as the group was heading up towards the summit. It hit the normal route between Camp 2 and Camp 3, at roughly 6,600 metres, and swept the climbers down the slope. Early accounts differed on the exact time.",

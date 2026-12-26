@@ -13,7 +13,7 @@ export default function ContactPage() {
       {email ? (
         <p>Write to us at <a href={`mailto:${email}`}>{email}</a>. For expedition updates, include the team name, the peak or route, and a way for us to verify the information. For corrections, see our <Link href="/corrections">corrections policy</Link>.</p>
       ) : (
-        <p>Contact details will be added before launch. Set <code>contactEmail</code> in <code>lib/site.ts</code> to show a monitored editorial email address here and on the Corrections and Privacy pages.</p>
+        <p>Our editorial email address is not available yet. Please check back soon.</p>
       )}
     </main>
   );

@@ -17,7 +17,7 @@ export default function CorrectionsPage() {
       {email ? (
         <p>Email <a href={`mailto:${email}`}>{email}</a> with the article title, the passage in question and, where possible, a source for the correct information.</p>
       ) : (
-        <p>A corrections email address will be published here before launch. Set <code>contactEmail</code> in <code>lib/site.ts</code> to display it.</p>
+        <p>Our corrections email address is not available yet. Please check back soon.</p>
       )}
     </main>
   );
