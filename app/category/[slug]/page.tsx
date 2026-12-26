@@ -7,20 +7,22 @@ export function generateStaticParams() {
   return categories.map((category) => ({ slug: slugify(category) }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const category = getCategory(params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const category = getCategory(slug);
   if (!category) return {};
   return {
     title: category,
     description: categoryIntros[category],
-    alternates: { canonical: `/category/${params.slug}` }
+    alternates: { canonical: `/category/${slug}` }
   };
 }
 
-export default function CategoryPage({ params }: { params: { slug: string } }) {
-  const category = getCategory(params.slug);
+export default async function CategoryPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const category = getCategory(slug);
   if (!category) notFound();
-  const matching = articles.filter((article) => slugify(article.category) === params.slug);
+  const matching = articles.filter((article) => slugify(article.category) === slug);
   return (
     <main className="shell category-page">
             <h1>{category}</h1>
