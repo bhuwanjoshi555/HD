@@ -13,6 +13,7 @@ export type Article = {
   excerpt: string;
   image: string;
   imageAlt: string;
+  imagePosition?: string;
   featured?: boolean;
   body: Block[];
 };
@@ -25,8 +26,9 @@ const rawArticles: Article[] = [
     date: "2026-12-26",
     author: "Himalayan Dispatch Desk",
     excerpt: "Both straps failed at about 6,000 metres. The German soloist says his winter attempt is far from over.",
-    image: "https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=1800&q=85",
-    imageAlt: "Illustrative photo of a remote mountain ridge",
+    image: "/images/kobusch-story.jpg",
+    imagePosition: "50% 38%",
+    imageAlt: "Climber in a red hat and orange jacket with snowy peaks behind",
     featured: true,
     body: [
       "Jost Kobusch went up Everest with two heavy packs. On Friday, 25 December, he came down early after both straps on one of them broke.",
@@ -95,8 +97,9 @@ const rawArticles: Article[] = [
     date: "2026-10-03",
     author: "Himalayan Dispatch Desk",
     excerpt: "A season that was expected to break records ended after heavy snow, avalanches and four deaths on the world's eighth-highest peak.",
-    image: "https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=1000&q=85",
-    imageAlt: "Remote mountain ridge",
+    image: "/images/manaslu.jpg",
+    imagePosition: "50% 30%",
+    imageAlt: "Manaslu rising above its glacier, with rows of expedition tents below",
     body: [
       "Manaslu was set for its busiest autumn yet. Nepal had issued 493 climbing permits to foreigners for the 8,163-metre peak, and with guides included, more than 1,000 people might have reached the top. Instead, most went home without a summit.",
       "Rope fixers completed the line to the summit on 17 September. Heavy snow and growing avalanche risk then closed in on the teams waiting to follow.",
@@ -133,8 +136,8 @@ const rawArticles: Article[] = [
     date: "2026-12-10",
     author: "Himalayan Dispatch Desk",
     excerpt: "Heavy snow and avalanches trapped a group on the Kedartal route. What happened, how the search unfolded and what the trek involves.",
-    image: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=85",
-    imageAlt: "Snow-covered Himalayan peaks",
+    image: "/images/kedartal.jpg",
+    imageAlt: "Kedartal lake below snow-covered Thalay Sagar",
     body: [
       "Uttarkashi, Uttarakhand.",
       "In the last week of October 2026, a short expedition to one of Garhwal’s most beautiful glacial lakes turned into one of the season’s worst trekking disasters. Seven trekkers and a local guide went missing on the Kedartal route above Gangotri after heavy snowfall and avalanches. By 6 November, rescuers had recovered seven bodies, and one person was still untraced.",

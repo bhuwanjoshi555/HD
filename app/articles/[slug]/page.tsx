@@ -37,7 +37,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     "@type": "NewsArticle",
     headline: article.title,
     description: article.excerpt,
-    image: [article.image],
+    image: [new URL(article.image, siteConfig.url).toString()],
     datePublished: article.date,
     author: { "@type": "Organization", name: article.author },
     publisher: { "@type": "Organization", name: siteConfig.name },
@@ -54,7 +54,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <h1>{article.title}</h1>
       <p className="article-deck">{article.excerpt}</p>
       <div className="article-byline">By {article.author}</div>
-      <img className="article-hero-image" src={article.image} alt={article.imageAlt} />
+      <img className="article-hero-image" src={article.image} alt={article.imageAlt} style={{ objectPosition: article.imagePosition }} />
       <div className="article-body">
         {article.body.map((block, index) => {
           if (typeof block === "string") return <p key={index}>{block}</p>;

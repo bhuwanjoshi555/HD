@@ -12,7 +12,7 @@ export function SiteHeader() {
       </div>
       <header className="masthead shell">
         <Link href="/" className="brand" aria-label="Himalayan Dispatch home">
-          <span className="brand-name">HIMALAYAN<span>DISPATCH</span></span>
+          <img className="brand-logo" src="/images/logo.png" alt="Himalayan Dispatch" width={900} height={440} />
           <span className="brand-tagline">The world of mountaineering, reported.</span>
         </Link>
         <Link href="/about" className="about-link">ABOUT THE PUBLICATION <span aria-hidden="true">↗</span></Link>
