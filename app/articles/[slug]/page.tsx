@@ -56,7 +56,6 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     mainEntityOfPage: `${siteConfig.url}/articles/${article.slug}`
   };
 
-  const headings = article.body.flatMap(block => typeof block !== "string" && "heading" in block ? [block.heading] : []);
   const wordText = article.body.flatMap(block => {
     if (typeof block === "string") return [block];
     if ("heading" in block) return [block.heading];
@@ -97,15 +96,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <ImageCredit src={article.image} caption={article.imageCaption} />
       </figure>
       <div className="article-body">
-        {article.feature && <nav className="feature-contents" aria-label="Article contents">
-          <details open><summary>In this article</summary><ul>{headings.map(heading => <li key={heading}><a href={`#${headingId(heading)}`}>{heading}</a></li>)}</ul></details>
-        </nav>}
         {article.body.map((block, index) => {
           if (typeof block === "string") return <p key={index}>{renderText(block)}</p>;
           if ("heading" in block) return <h2 key={index} id={article.feature ? headingId(block.heading) : undefined}>{block.heading}</h2>;
           if ("facts" in block || "timeline" in block || "route" in block || "profiles" in block || "references" in block) return <EditorialFeature key={index} block={block} />;
           if ("image" in block) return (
-            <figure key={index} className={`article-figure${block.variant === "artifact" ? " artifact-figure" : ""}`}>
+            <figure key={index} className={`article-figure${block.variant === "artifact" ? " artifact-figure" : block.variant === "portrait" ? " portrait-figure" : ""}`}>
               <img src={block.image} alt={block.alt} width={imageCredits[block.image]?.width} height={imageCredits[block.image]?.height} loading="lazy" decoding="async" />
               <ImageCredit src={block.image} caption={block.caption} />
             </figure>

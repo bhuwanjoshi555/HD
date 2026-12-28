@@ -1,6 +1,6 @@
 import { imageCredits } from "@/lib/image-credits";
 
-/** Keep title, creator, source, licence and modification notice with every use. */
+/** Keep credits visible and technical modification notices available in place. */
 export function ImageCredit({ src, caption, className = "" }: { src: string; caption?: string; className?: string }) {
   const credit = imageCredits[src];
   const description = caption ?? credit?.caption;
@@ -12,8 +12,13 @@ export function ImageCredit({ src, caption, className = "" }: { src: string; cap
         <span className="image-rights">
           {"Photo: "}{credit.credit} · <a href={credit.source} target="_blank" rel="noopener noreferrer">{credit.title}</a>
           {" · "}<a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer">{credit.license}</a>
-          {" · "}{credit.changes}.
         </span>
+      )}
+      {credit && (
+        <details className="photo-credit-details">
+          <summary>Photo details</summary>
+          <span>{credit.changes}.</span>
+        </details>
       )}
     </figcaption>
   );

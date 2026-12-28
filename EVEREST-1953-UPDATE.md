@@ -14,3 +14,9 @@ Production build and TypeScript checks passed. ESLint passed with four pre-exist
 
 ## Deployment
 Extract the archive, copy the project changes into your existing GitHub repository, commit and push, and review the Vercel deployment. No deployment or GitHub push was made by this update.
+
+## Citation presentation
+Numbered inline citation markers are no longer displayed. All 17 reference titles, descriptions, original hyperlinks and existing reference anchors remain in the unnumbered Sources and further reading section; the editorial source IDs remain in the article data.
+
+## Table of contents presentation
+The “In this article” box is removed at the reader’s request. All article headings, section anchor IDs and 17 source links are preserved.

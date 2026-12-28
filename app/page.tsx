@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { articles, categories, categoryIntros, slugify } from "@/lib/articles";
 import { ArticleCard } from "@/components/ArticleCard";
-import { ImageCredit } from "@/components/ImageCredit";
 
 const HOME_LIMIT = 3;
 
@@ -20,7 +19,7 @@ export default function HomePage() {
   return (
     <main>
       <section className="hero">
-        <div className="hero-image" />
+        <div className="hero-image" aria-hidden="true" />
         <div className="shell hero-content">
           <div className="eyebrow">Mountaineering news and the stories worth keeping</div>
           <h1>The mountains have stories.<br /><em>We bring them to the world.</em></h1>
@@ -28,9 +27,6 @@ export default function HomePage() {
           <Link href="#sections" className="hero-cta">Read the latest <span aria-hidden="true">↓</span></Link>
         </div>
       </section>
-      <figure className="shell home-image-credit">
-        <ImageCredit src="/images/everest-sunrise.webp" />
-      </figure>
 
       <section className="shell featured-section">
         <div className="section-head">

@@ -1,12 +1,13 @@
 import { everest1953 } from "./everest-1953";
+import { annapurna1950 } from "./annapurna-1950";
 
 export type Block =
   | string
   | { heading: string }
-  | { image: string; alt: string; caption: string; variant?: "artifact" }
+  | { image: string; alt: string; caption: string; variant?: "artifact" | "portrait" }
   | { facts: { label: string; value: string; note?: string }[]; note?: string }
   | { timeline: { date: string; title: string; detail: string }[] }
-  | { route: { label: string; level?: string; detail: string }[]; note: string }
+  | { route: { label: string; level?: string; detail: string }[]; note: string; routeTitle?: string; routeEyebrow?: string }
   | { profiles: { name: string; role: string; detail: string }[] }
   | { references: { id: number; title: string; url: string; description: string }[] }
   | { list: (string | { text: string; href: string })[] }
@@ -38,10 +39,10 @@ const rawArticles: Article[] = [
     date: "2026-12-26",
     author: "Himalayan Dispatch Desk",
     excerpt: "Both straps failed at about 6,000 metres. The German soloist says his winter attempt is far from over.",
-    image: "/images/everest-aerial.webp",
-    imagePosition: "50% 50%",
-    imageAlt: "Aerial view of Mount Everest, Nuptse and the surrounding snow-covered ridges.",
-    imageCaption: "Aerial view of Everest and Nuptse, 2014; file photograph, not Kobusch’s 2026 attempt.",
+    image: "/images/jost-kobusch-2017.webp",
+    imagePosition: "50% 42%",
+    imageAlt: "German mountaineer Jost Kobusch sitting inside a yellow tent.",
+    imageCaption: "Jost Kobusch inside a tent, 12 September 2017.",
     featured: true,
     body: [
       "Jost Kobusch went up Everest with two heavy packs. On Friday, 25 December, he came down early after both straps on one of them broke.",
@@ -72,13 +73,13 @@ const rawArticles: Article[] = [
     image: "/images/nirmal-purja-2019.webp",
     imagePosition: "50% 23%",
     imageAlt: "Nirmal Purja wearing a marigold garland and a cap in Kathmandu.",
-    imageCaption: "Nirmal Purja in Kathmandu on 30 October 2019, after completing his 14-peak project; file photograph.",
+    imageCaption: "Nirmal Purja in Kathmandu after completing his 14-peak project, 30 October 2019.",
     body: [
       "Nirmal Purja, the Nepali-born British mountaineer who changed ideas of what was possible on the world's highest peaks, has died in an avalanche on Broad Peak in Pakistan's Karakoram. He was 43. Nine others climbing with him or near him on the mountain were also killed.",
       "The slide struck on Thursday, 30 July 2026, as the group was heading up towards the summit. It hit the normal route between Camp 2 and Camp 3, at roughly 6,600 metres, and swept the climbers down the slope. Early accounts differed on the exact time.",
       "Contact with the whole group was lost. Helicopters began an aerial search the following morning while teams on the ground worked up from Camp 1. On Saturday, 1 August, officials said Purja's body had been recovered, and his company, Elite Exped, confirmed his death. Nepal's Prime Minister, Balendra Shah, offered his condolences.",
       "Those caught in the avalanche were Purja, Pur Bahadur “Yukta” Gurung, Nima Sherpa, Nadhira Al Harthy, Kili Pemba Sherpa, Nawang Thindu Sherpa, Gyalu Sherpa, Sohail Sakhi, Mallory Geis and Wang Zhong. Several were experienced guides from Nepal.",
-      { image: "/images/broad-peak-concordia.webp", alt: "Expedition tents at Concordia with Broad Peak and Gasherbrum IV in the background.", caption: "Broad Peak and Gasherbrum IV seen from Concordia, Pakistan; file photograph, not the avalanche or its victims." },
+      { image: "/images/broad-peak-gasherbrum-2010.webp", alt: "Broad Peak and Gasherbrum IV photographed during a trek towards K2 Base Camp.", caption: "Broad Peak and Gasherbrum IV, Karakoram, June 2010 (file photo)." },
       "The weather in the weeks before had been unsettled. A major windstorm hit the region on 18 July, and fresh snow was thought likely in the days that followed. Wind-loaded snow on steep ground is a well-known source of avalanche danger, but the precise trigger on Broad Peak should not be assumed.",
       "Born in Myagdi district in 1983, Purja joined the Brigade of Gurkhas in 2003 and later served in British special forces. He came to high-altitude climbing comparatively late, making his first major Himalayan climb in 2012.",
       "In 2019 he climbed all fourteen 8,000-metre peaks in a little over six months, cutting years from the previous record. In January 2021 he was part of the all-Nepali team that made the first winter ascent of K2. The documentary 14 Peaks later carried his story, and the achievements of Nepali climbers, to a worldwide audience.",
@@ -96,7 +97,7 @@ const rawArticles: Article[] = [
     image: "/images/everest-hillary-step-2010.webp",
     imagePosition: "50% 50%",
     imageAlt: "Snow-covered southern summit ridge of Mount Everest with climbers near the Hillary Step.",
-    imageCaption: "Everest’s southern summit ridge and the Hillary Step in 2010; file photograph, not the 2026 climbing season.",
+    imageCaption: "Everest’s southern summit ridge and the Hillary Step, 2010 (file photo).",
     body: [
       "Everest's spring 2026 season will be remembered first for its numbers. Nepal issued about 492 permits to foreign climbers, a record, and by the end of May the season had produced more than 1,000 summits.",
       "It did not begin that way. Dangerous conditions in the Khumbu Glacier held up the work of fixing a route above Base Camp, and for a time the delay cast doubt over the season. With China's side of the mountain closed to foreign teams, attention was concentrated on Nepal.",
@@ -118,7 +119,7 @@ const rawArticles: Article[] = [
     image: "/images/manaslu-base-camp-2006.webp",
     imagePosition: "50% 50%",
     imageAlt: "Snow-covered Manaslu rising against a clear blue sky above rocky hills.",
-    imageCaption: "Manaslu during a base camp trip in October 2006; file photograph, not the 2026 expedition season.",
+    imageCaption: "Manaslu from a base camp trek, October 2006.",
     body: [
       "Manaslu was set for its busiest autumn yet. Nepal had issued 493 climbing permits to foreigners for the 8,163-metre peak, and with guides included, more than 1,000 people might have reached the top. Instead, most went home without a summit.",
       "Rope fixers completed the line to the summit on 17 September. Heavy snow and growing avalanche risk then closed in on the teams waiting to follow.",
@@ -139,7 +140,7 @@ const rawArticles: Article[] = [
     image: "/images/gangapurna-glacier-2015.webp",
     imagePosition: "50% 30%",
     imageAlt: "Steep snow-covered Gangapurna mountain and its glacier framed by a rocky slope.",
-    imageCaption: "Gangapurna and its glacier in November 2015; file photograph, not the 2026 accident.",
+    imageCaption: "Gangapurna and its glacier, November 2015 (file photo).",
     body: [
       "Two Japanese climbers who went missing in Nepal's Annapurna region have been found dead. The Kathmandu Post identified them as Hidesuke Taneishi, 40, and Tetsu Hashimoto, 25. Some other reports give different first names.",
       "The pair began their climb on 10 October. They were last in contact on the night of 15 October, from an altitude of about 7,050 metres. When they did not return as planned, a search was launched with helicopter support.",
@@ -160,7 +161,7 @@ const rawArticles: Article[] = [
     image: "/images/kedartal-thalay-sagar-2008.webp",
     imagePosition: "50% 50%",
     imageAlt: "Kedartal lake below Thalay Sagar, surrounded by rocky and snowy slopes.",
-    imageCaption: "Thalay Sagar viewed from Kedartal, Uttarakhand, in October 2008; file photograph, not the reported avalanche.",
+    imageCaption: "Thalay Sagar viewed from Kedartal, Uttarakhand, October 2008 (file photo).",
     body: [
       "Uttarkashi, Uttarakhand.",
       "In the last week of October 2026, a short expedition to one of Garhwal’s most beautiful glacial lakes turned into one of the season’s worst trekking disasters. Seven trekkers and a local guide went missing on the Kedartal route above Gangotri after heavy snowfall and avalanches. By 6 November, rescuers had recovered seven bodies, and one person was still untraced.",
@@ -198,55 +199,7 @@ const rawArticles: Article[] = [
     ]
   },
   everest1953,
-  {
-    slug: "annapurna-1950-first-8000er",
-    title: "Annapurna 1950: The First 8,000-Metre Summit and Its Price",
-    category: "Summit Classics",
-    date: "2026-12-28",
-    author: "Himalayan Dispatch Desk",
-    excerpt: "Maurice Herzog and Louis Lachenal reached the top, then began a desperate retreat.",
-    image: "/images/annapurna-i-2015.webp",
-    imagePosition: "50% 50%",
-    imageAlt: "Snow-covered Annapurna I massif catching golden sunlight above a dark valley.",
-    imageCaption: "Annapurna I from Annapurna Base Camp in November 2015; modern photograph of the mountain, not the 1950 expedition.",
-    body: [
-      "On 3 June 1950, two Frenchmen stood on the summit of Annapurna, 8,091 metres above the sea. Maurice Herzog and Louis Lachenal had done what nobody before them had managed: climb a mountain higher than 8,000 metres. They reached the top without bottled oxygen, on a peak that their team had struggled even to find a way to only a few weeks earlier.",
-      "The success came at a terrible price. Within three days the two summit climbers were badly frostbitten, their companions had been caught in a storm, and the whole party was fighting to get off the mountain alive.",
-      {"heading": "A door opens in Nepal"},
-      "For much of the early 20th century, Nepal was largely closed to foreign mountaineers. Expeditions to Everest went through Tibet instead. That changed at the end of the 1940s, and the French Alpine Club was given permission to attempt either Dhaulagiri or Annapurna in 1950. Both stood higher than 8,000 metres, and neither had been properly explored by climbers.",
-      "Herzog was chosen to lead. With him went three professional mountain guides from the Alps: Lachenal, Lionel Terray and Gaston Rébuffat. Jean Couzy and Marcel Schatz completed the climbing team. Jacques Oudot came as doctor, Marcel Ichac as filmmaker and photographer, and Francis de Noyelle as liaison. The climbers depended heavily on a team of Sherpas led by the sirdar, Ang Tharkay.",
-      "The expedition left Paris at the end of March. After travelling through India, it set off on foot into Nepal with 160 porters, eight Sherpas, nine Frenchmen and about six tonnes of equipment.",
-      {"heading": "First, find the mountain"},
-      "The team made its base at Tukucha, a village in the Kali Gandaki valley. Dhaulagiri rose directly above them. Annapurna was hidden behind the great wall of the Nilgiri peaks.",
-      "Their maps were vague and in places wrong. For weeks, small groups went out to look for routes, crossing ground that was new to them. Dhaulagiri's long, jagged ridges looked too dangerous, because a retreat in bad weather might be impossible. The monsoon, expected in early June, was getting closer.",
-      "On 14 May the team held what Herzog called a council of war. They decided to turn to Annapurna, although they still did not know whether there was a way up it.",
-      "Lachenal and Terray first tried a spur on the north-west side. It offered hard climbing and no practical route for carrying loads, and the attempt was abandoned at about 6,000 metres. Lachenal and Rébuffat then explored the glacier on the north face. It was exposed to avalanches, but it offered a possible line to the top. Herzog sent an urgent message back to Tukucha telling the rest of the expedition not to waste a day.",
-      {"heading": "A race against the monsoon"},
-      "Months of planning had persuaded the team that speed mattered. The less time they spent high on the mountain, the less they would be worn down by altitude and weather. They now put that idea to the test.",
-      "Camps were pushed up the north face in quick succession. The climbers sank into soft snow up to their waists, worked around towers of ice and fixed ropes on the steeper sections to help the loaded Sherpas. Avalanches thundered around them, and the weather usually turned bad in the early afternoon. Headaches, sleepless nights and loss of appetite added to the strain.",
-      "On 2 June, Herzog and Lachenal reached the site of Camp V with Ang Tharkay and Ang Dawa. There was no natural platform, so they had to cut one out of the steep slope for a single small tent. Herzog asked the two Sherpas whether they wished to stay. Ang Tharkay said he would have liked to go to the summit, but his feet were beginning to freeze, and the pair went down.",
-      {"heading": "To the summit"},
-      "Herzog and Lachenal spent a miserable night as wind drove snow against the tent. They were too exhausted to make a hot drink in the morning, and their boots had frozen hard. At about six o'clock on 3 June they set off.",
-      "They climbed unroped across the steep glacier that the team had named the Sickle. Lachenal was worried that his feet were freezing. A narrow gully led them towards the summit ridge, and after hours of slow, breathless effort they reached the top.",
-      "Lachenal wanted to go down at once. Herzog paused to take photographs with flags and pennants, including the now famous pictures of a flag tied to his ice axe. On the way down he took off his gloves, and they slid away down the mountain. He had spare socks in his rucksack but, affected by the altitude, did not think to use them on his hands.",
-      {"heading": "The descent"},
-      "Terray and Rébuffat had come up to Camp V, and they took the two men in. Lachenal arrived after a fall below the camp. Through the night, their companions rubbed frozen hands and feet as more snow piled against the tents.",
-      "The next day, 4 June, all four started down in thick cloud and falling snow. They could not find Camp IV. As darkness came, Lachenal broke through into a crevasse, and it became their shelter. The four men spent the night inside it with a single sleeping bag between them, their boots off and little hope of seeing another day.",
-      "In the morning a slide of powder snow buried their equipment. Terray and Rébuffat were now snow-blind, having removed their goggles to see in the storm. Herzog searched the snow for the missing boots before anyone could leave. They shouted for help, and Schatz, coming from Camp IV, found them only about 200 metres away.",
-      "The danger was not over. Lower down, a slab of snow broke away, carrying off Herzog and the two Sherpas with him, Sarki and Aila. Herzog was left hanging upside down by the rope over a drop in the ice. All three survived. More Sherpas climbed up to help, and Phu Tharkay and Ang Tharkay brought Herzog across the last plateau to Camp II, where Oudot was waiting.",
-      {"heading": "The long way home"},
-      "Getting off the mountain was only the beginning. The injured men had to be carried for weeks through rough country as the monsoon rains arrived. Oudot treated infection and amputated dead fingers and toes along the way. Herzog lost all his fingers and toes, and Lachenal lost all his toes. The team returned to France in July to a heroes' welcome.",
-      {"heading": "The story and the questions"},
-      "Herzog's book, Annapurna, appeared in 1951 and became one of the best-known works in mountaineering. It inspired generations of climbers with its account of courage and friendship.",
-      "It was not the whole story. Members of the team had signed an agreement that restricted them from publishing their own accounts for five years, which left Herzog's version dominant. Lachenal died in a skiing accident in 1955. His journals, published in a fuller form in 1996, and new writing about Rébuffat raised questions about the official account, including how the expedition had been led and how Lachenal's part had been portrayed.",
-      "These later sources did not take away the difficulty of what the team achieved. They gave readers a more human picture, with doubts and disagreements alongside the bravery.",
-      {"heading": "Why it still matters"},
-      "Annapurna was not climbed again until 1970. In the years between, climbers reached the summits of Everest, K2 and most of the other 8,000-metre peaks. Annapurna kept its reputation as one of the most dangerous of them all, largely because of its avalanches.",
-      "The 1950 expedition explored a mountain, chose a route and climbed it in a matter of weeks. It opened the age of the 8,000-metre peaks. It also showed, from the very first one, that the summit is only half of the journey, and that those who reach it often owe their lives to the people below.",
-      {"heading": "Sources"},
-      {"list": [{"text": "Maurice Herzog, “Annapurna”, Himalayan Journal, volume 16", "href": "https://www.himalayanclub.org/hj/16/2/annapurna/"}, {"text": "Explorersweb: the 75th anniversary of the first ascent", "href": "https://explorersweb.com/the-75th-anniversary-of-the-first-ascent-of-an-8000m-peak-annapurna-i/"}, {"text": "Wikipedia: 1950 French Annapurna expedition", "href": "https://en.wikipedia.org/wiki/1950_French_Annapurna_expedition"}, {"text": "Wikipedia: Maurice Herzog", "href": "https://en.wikipedia.org/wiki/Maurice_Herzog"}]}
-    ]
-  }
+  annapurna1950
 ];
 
 // Newest first. Dates are ISO strings (YYYY-MM-DD) so they sort correctly.

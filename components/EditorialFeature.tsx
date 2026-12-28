@@ -1,10 +1,8 @@
 import type { Block } from "@/lib/articles";
 
+/** Keep editorial reference IDs in source data, but omit them from displayed prose. */
 export function CitedText({ text }: { text: string }) {
-  return <>{text.split(/(\[\d+\])/g).map((part, index) => {
-    const match = /^\[(\d+)\]$/.exec(part);
-    return match ? <sup className="source-marker" key={index}><a href={`#source-${match[1]}`} aria-label={`Source ${match[1]}`}>{part}</a></sup> : part;
-  })}</>;
+  return <>{text.replace(/\s*\[\d+\]/g, "").trim()}</>;
 }
 
 export function headingId(title: string) {
@@ -24,7 +22,7 @@ export function EditorialFeature({ block }: { block: StructuredBlock }) {
     </aside>
   );
   if ("timeline" in block) return (
-    <section className="feature-panel" aria-label="Timeline of the road to Everest">
+    <section className="feature-panel" aria-label="Expedition timeline">
       <ol className="feature-timeline">
         {block.timeline.map(event => (
           <li key={event.date} className={event.date === "29 May 1953" ? "timeline-milestone" : ""}>
@@ -42,7 +40,7 @@ export function EditorialFeature({ block }: { block: StructuredBlock }) {
   );
   if ("route" in block) return (
     <figure className="route-figure">
-      <div className="route-heading"><span>1953 route profile</span><h3>South Col · Southeast Ridge</h3><p>Base camp to summit</p></div>
+      <div className="route-heading"><span>{block.routeEyebrow ?? "1953 route profile"}</span><h3>{block.routeTitle ?? "South Col · Southeast Ridge"}</h3><p>Base camp to summit</p></div>
       <ol className="route-stages">
         {block.route.map((stage,index) => (
           <li key={stage.label} className={index === block.route.length-1 ? "route-summit": ""}>
@@ -55,7 +53,7 @@ export function EditorialFeature({ block }: { block: StructuredBlock }) {
       <figcaption className="route-caption"><CitedText text={block.note}/></figcaption>
     </figure>
   );
-  return <ol className="feature-sources">
+  return <ul className="feature-sources">
     {block.references.map(ref => <li key={ref.id} id={`source-${ref.id}`}><a href={ref.url} target="_blank" rel="noopener noreferrer">{ref.title}</a><p>{ref.description}</p></li>)}
-  </ol>;
+  </ul>;
 }

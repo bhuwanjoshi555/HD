@@ -29,7 +29,7 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
 .nav-inner::-webkit-scrollbar { display: none; }
 .nav-inner a { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .hero { position: relative; min-height: 510px; display: flex; align-items: center; overflow: hidden; background: #172d27; color: white; }
-.hero-image { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,27,22,.88), rgba(8,27,22,.42) 58%, rgba(8,27,22,.18)), url("/images/everest-sunrise.webp") center 48%/cover; }
+.hero-image { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,27,22,.88), rgba(8,27,22,.42) 58%, rgba(8,27,22,.18)), url("/images/himalayan-hero.webp") center 48%/cover; }
 .hero-content { position: relative; z-index: 1; padding-block: 80px; }
 .eyebrow, .section-label { color: var(--rust); font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
 .hero .eyebrow { color: #d7b59f; }
@@ -68,7 +68,7 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
 .footer-grid { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 35px; padding-block: 36px; }
 .footer-brand { color: white; font-size: 16px; font-weight: 700; letter-spacing: -.04em; }
 .footer p, .copyright { color: #aabbb1; font-size: 11px; }
-.footer-links { display: flex; gap: 18px; font-size: 11px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 18px; font-size: 11px; }
 .article-page, .simple-page, .category-page { max-width: 850px; padding-block: 65px 90px; }
 .article-page h1, .simple-page h1, .category-page h1 { margin: 14px 0; color: var(--forest); font: 700 clamp(36px, 5vw, 58px)/1.08 var(--font-serif), Georgia, serif; letter-spacing: -.035em; }
 .article-deck, .page-lead, .category-intro { color: var(--muted); font-size: 18px; line-height: 1.7; }
@@ -141,21 +141,11 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
 .image-caption .image-rights { margin-top: 3px; font-size: 11px; }
 .image-caption a { text-decoration: underline; text-underline-offset: 2px; }
 .card-image-caption { margin: 7px 0 0; }
-.home-image-credit { margin-block: 9px 0; }
-.home-image-credit .image-caption { text-align: right; }
-@media (max-width: 560px) { .home-image-credit .image-caption { text-align: left; } }
 
 /* Summit Classics long-form features — responsive, editorial, source-linked. */
 .longform-feature { max-width: 940px; }
 .longform-feature .article-body { max-width: 760px; }
 .longform-feature .article-body > h2 { color: var(--forest); font: 700 clamp(28px,4vw,36px)/1.18 var(--font-serif), Georgia, serif; letter-spacing: -.025em; margin: 2.2em 0 .65em; scroll-margin-top: 20px; }
-.source-marker { display: inline; font: 700 10px/1 var(--font-sans), Arial, sans-serif; vertical-align: super; margin-left: 2px; }
-.source-marker a { color: #426a5c; text-decoration: none; }
-.feature-contents { margin: 28px 0 36px; padding: 18px 22px; background: #edf0eb; border: 1px solid var(--line); font: 14px/1.5 var(--font-sans),Arial,sans-serif; }
-.feature-contents summary { color: var(--forest); font-size: 16px; font-weight: 700; cursor: pointer; }
-.feature-contents ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px 20px; padding: 13px 0 0 18px; margin: 0; }
-.feature-contents li { margin: 0; }
-.feature-contents a { color: var(--forest); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .feature-factbox { margin: 35px 0; border: 1px solid #cbd7cd; background: #fff; }
 .article-body .feature-panel-title { margin: 0; padding: 20px 22px; color: white; background: var(--forest); font: 700 24px/1.2 var(--font-serif),Georgia,serif; }
 .feature-facts { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); margin: 0; }
@@ -197,8 +187,8 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
 .feature-comparison td { border-color: var(--line); }
 .feature-comparison tbody tr:nth-child(even) { background: #edf0eb; }
 .feature-comparison td:first-child { font-weight: 700; color: var(--forest); }
-.feature-sources { padding: 0 0 0 22px; margin: 25px 0 30px; font: 14px/1.6 var(--font-sans),Arial,sans-serif; }
-.feature-sources li { margin-bottom: 15px; scroll-margin-top: 16px; }
+.feature-sources { list-style: none; padding: 0; margin: 25px 0 30px; font: 14px/1.6 var(--font-sans),Arial,sans-serif; }
+.feature-sources li { margin-bottom: 0; padding: 15px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 16px; }
 .feature-sources li:target { background: #e2ebdf; outline: 2px solid #6e8a77; outline-offset: 5px; }
 .feature-sources li a { font-weight: 700; color: var(--forest); }
 .article-body .feature-sources p { margin: 3px 0 0; color: var(--muted); }
@@ -206,10 +196,18 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
   .feature-facts { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .feature-facts > div { padding: 13px; }
   .feature-facts dd { font-size: 16px; }
-  .feature-contents ul, .feature-profiles { grid-template-columns: 1fr; }
+  .feature-profiles { grid-template-columns: 1fr; }
   .feature-panel { padding: 14px; }
   .feature-timeline li { grid-template-columns: 1fr; gap: 6px; }
   .route-stages { padding-inline: 14px; }
   .route-heading { padding: 18px; }
   .artifact-figure { padding: 12px; }
 }
+
+/* Expand modification information without cluttering editorial captions. */
+.photo-credit-details { margin-top: 2px; color: var(--muted); font-size: 11px; }
+.photo-credit-details summary { display: list-item; list-style-position: inside; cursor: pointer; }
+.photo-credit-details summary:focus-visible { outline: 2px solid var(--rust); outline-offset: 2px; }
+.photo-credit-details span { display: block; margin-top: 3px; }
+
+.portrait-figure img { margin: auto; width: auto; height: auto; max-width: 100%; max-height: 540px; object-fit: contain; }
