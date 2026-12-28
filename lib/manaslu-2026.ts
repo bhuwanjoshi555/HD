@@ -1,0 +1,83 @@
+import type { Article } from "./articles";
+
+export const manaslu2026: Article = {
+  slug: "manaslu-season-cancelled-autumn-2026",
+  title: "Manaslu Season Ends Early as Storms Drive Climbers Home",
+  seoTitle: "Manaslu 2026: How Snow and Avalanches Ended a Record Autumn Season",
+  metaDescription: "A detailed look at Manaslu’s abandoned autumn 2026 season, the record climbing permits, the Camp III avalanche, rope-fixing work and the impact on mountain communities.",
+  feature: true,
+  category: "2026 in the Mountains",
+  date: "2026-10-03",
+  author: "Himalayan Dispatch Desk",
+  excerpt: "Nepal’s eighth-highest mountain drew 493 permit holders. A successful rope-fixing operation was followed by heavy snow, fatal accidents and an almost complete retreat.",
+  image: "/images/manaslu-base-camp-2006.webp",
+  imagePosition: "50% 50%",
+  imageAlt: "Snow-covered Manaslu rising against a clear blue sky above rocky hills.",
+  imageCaption: "Manaslu from a base camp trek, October 2006.",
+  body: [
+    "Manaslu began the autumn of 2026 with more climbing permits than ever before. In mid-September, the route to the 8,163-metre summit was secured and teams were preparing to climb. Within days, however, the mountain had become the scene of a fatal avalanche and a retreat. By early October, much of the work at base camp was directed towards retrieving equipment rather than preparing for another summit attempt.",
+    "The reversal is striking because Manaslu did see a successful ascent that season: the nine-person rope-fixing team reached the summit on 17 September. The commercial expeditions waiting below never enjoyed the same opportunity. As of 3 October, Everest Chronicle reported no other summits. [1] [2]",
+    { facts: [
+      { label: "Elevation", value: "8,163 m", note: "World’s eighth-highest peak" },
+      { label: "Permit holders", value: "493" },
+      { label: "Expedition teams", value: "41" },
+      { label: "Women / men", value: "127 / 366", note: "Department of Tourism figures" },
+      { label: "Route opened", value: "17 Sep 2026" },
+      { label: "Climbing royalties", value: "US$1.479m" }
+    ], note: "Permit numbers are not summit counts and do not represent the entire workforce on the mountain. The figures are from Nepal’s Department of Tourism as reported in The Himalayan Times. [2] [3]" },
+    { heading: "How a record season developed" },
+    "Manaslu accounted for more than four out of every five climbing permits in the department’s autumn report covering eleven peaks. This concentration matters: when conditions made Manaslu unworkable, the disruption reached far beyond the teams on one mountain.",
+    { table: [
+      ["Reporting date", "Manaslu permits", "Context"],
+      ["9 September", "422", "35 teams"],
+      ["16 September", "466", "Summit push approaching"],
+      ["18 September", "480", "Summit route already open"],
+      ["20 September", "493", "41 teams"]
+    ] },
+    "The successive figures show how the season grew, rather than four separate sets of climbers. Manaslu accounted for about 85% of the 579 permits recorded across Nepal’s autumn mountaineering programme at the time of the later report. The government collected approximately NPR 224.81 million in royalties for Manaslu alone. That is permit revenue, not a measure of expedition spending or the economic loss caused by cancellation. [3] [4] [5] [6]",
+    { heading: "From route opening to retreat" },
+    { timeline: [
+      { date: "10 Sep", title: "Preparation reaches Camp III", detail: "The fixed-rope team completes the lower part of its route-opening work. [2]" },
+      { date: "17 Sep", title: "The summit is reached", detail: "A nine-member team led by Chhiring Bhote completes the fixed lines to the top. [2]" },
+      { date: "19–20 Sep", title: "Fatal avalanche at Camp III", detail: "Two expedition members are found dead after their tent is buried. [7] [8]" },
+      { date: "22 Sep", title: "The first commercial summit window fails", detail: "Further rope work is abandoned, and climbing teams descend as forecasts worsen. [9]" },
+      { date: "27 Sep", title: "Operators call an end to the season", detail: "8K Expeditions confirms that its climbing members have returned without summiting. [10]" },
+      { date: "3 Oct", title: "Recovery of camp equipment", detail: "The weather begins to clear, but operators are winding down operations and recovering buried supplies. [1]" }
+    ] },
+    { heading: "Four lives lost on the mountain" },
+    "Among those who died during the season were Indian-born German climber Dhruba Jyoti Guha and Nepali guide Phursemba Sherpa. Their expedition organiser, Makalu Adventure, reported that a search found them beneath deep snow at Camp III. The remaining members of their climbing group descended safely.",
+    "Continuing snowfall made it too hazardous to remove the bodies immediately. Police later told OnlineKhabar that they were flown to Kathmandu on 23 September after being recovered to Samagaun. Two earlier deaths were also reported: Singaporean climber Lau Wee Seng and Nepali expedition porter Tashi Sherpa. The circumstances of those earlier deaths should not be conflated with the Camp III avalanche. [2] [7] [8]",
+    "The reports do not establish the precise mechanism that triggered the avalanche. Nor do they provide the evidence required to assign responsibility for the deaths. The distinction is important both for accuracy and for the families concerned.",
+    { heading: "Why an open route was not a safe route" },
+    "Fixed ropes are a means of protection and movement across difficult terrain. They do not prevent additional snowfall, stabilise an avalanche-prone slope or ensure that the descent will remain possible. Once the route was covered by new snow, the earlier achievement of opening it could not substitute for a new assessment.",
+    "For a large expedition, even access to the lower camps is part of a chain of dependencies. Equipment must be carried uphill, camps resupplied and climbers given time to recover between rotations. If the route is unusable, all of these arrangements are interrupted. A day of clear weather alone may not restore the mountain to a condition in which that chain can operate.",
+    "This is the central distinction between an open climbing route and a viable expedition: the route may exist, but the conditions needed to use it safely can disappear. In Manaslu’s case, renewed route work was abandoned on 22 September. Guides later described severe obstacles to accessing base camp itself, let alone restarting the climb. [9] [1]",
+    { heading: "Samagaun and the people behind the expeditions" },
+    { image: "/images/samagaun-village-2024.webp", alt: "Stone village buildings and prayer flags beneath snowy Himalayan mountains in Samagaun.", caption: "Samagaun village, Gorkha district, Nepal, 2024." },
+    "Below Manaslu, the village of Samagaun connects the high mountain to the inhabited valley. For climbers, such settlements are staging points; for local people, they are home. The mountain is also part of a longstanding cultural landscape rather than merely an international climbing objective.",
+    "The autumn season involves many people whose work is rarely reflected in summit statistics: cooks, porters, guides, lodge operators and those arranging transport or supplying the camps. A cancelled expedition may mean lost income for some of these workers, although the sources reviewed do not quantify such losses. The consequences are not identical for a visiting climber who has travelled for a personal goal and a worker who relies on successive seasons to earn a living.",
+    "There is another dimension to ending a season. A camp must be dismantled and supplies accounted for even after the objective has been abandoned. Reports in early October described equipment still buried under the accumulated snow. The safe conclusion of an expedition extends to this work, not just the last climber leaving the upper camps. [1]",
+    { heading: "A mountain with a long climbing history" },
+    "Manaslu stands in the Mansiri Himal of Nepal. Japanese reconnaissance began in 1952, followed by climbing expeditions. On 9 May 1956, Toshio Imanishi and Gyalzen Norbu reached its summit as members of Yuko Maki’s expedition. The Himalayan Database records this as the mountain’s first ascent. Seventy years separated that accomplishment from the cancelled season of 2026. [11] [12]",
+    "The difference between the two eras is considerable. Early expeditions had to establish routes in unfamiliar terrain; contemporary commercial operations can coordinate infrastructure and work towards a shared summit window. But neither experience nor infrastructure eliminates the need for acceptable conditions.",
+    { heading: "What the 2026 season tells us" },
+    "The Manaslu figures reveal a growing capacity to organise large expeditions, but they also show the limits of measuring a climbing season by permits. A record number of participants can produce almost no successful ascents outside the team that prepared the route.",
+    "For future seasons, the questions are wider than how many people have reached the summit. How is the route reopened after a storm? Who has the authority to suspend movement, and how are staff and clients informed? How is a team’s readiness to descend weighed alongside its readiness to climb?",
+    "These are editorial questions, not conclusions about the conduct of any individual operator. The decision to abandon a climb can be costly, but it is sometimes the most consequential achievement of the entire expedition.",
+    { heading: "Sources and further reading" },
+    { references: [
+      { id: 1, title: "Everest Chronicle — Manaslu season closure (3 October 2026)", url: "https://everestchronicle.com/manaslu-climbing-season-officially-closes-after-relentless-snow", description: "Operator closures, guide accounts and the reported season outcome." },
+      { id: 2, title: "The Himalayan Times — Manaslu summit route opening", url: "https://thehimalayantimes.com/ampArticle/1040315", description: "The rope-fixing team and early expedition reports." },
+      { id: 3, title: "The Himalayan Times — Weather closes Manaslu season", url: "https://thehimalayantimes.com/nepal/the-summit-will-wait-weather-closes-manaslu-season-dhaulagiri-climbers-retreat", description: "Department of Tourism permit and royalty figures." },
+      { id: 4, title: "The Tourism Times — September permit report", url: "https://thetourismtimes.com/public/news/climbing/manaslu-sets-record-with-422-climbing-rermits-for-autumn-season", description: "The 9 September count of 422 permits." },
+      { id: 5, title: "The Tourism Times — Preparation for the summit push", url: "https://www.thetourismtimes.com/news/climbing/manaslu-summit-route-to-open-in-a-day-or-two-as-466-foreign-climbers-prepare-for-final-push", description: "The 16 September update and preparations." },
+      { id: 6, title: "People’s Review — Autumn climbing permits (20 September)", url: "https://peoplesreview.com.np/2026/09/20/foreign-expedition-members-obtain-mountain-climbing-permit/", description: "Department of Tourism reporting on 41 teams and 493 Manaslu permits." },
+      { id: 7, title: "Everest Chronicle — The Camp III avalanche", url: "https://everestchronicle.com/two-climbers-killed-by-avalanche-at-camp-iii-on-manaslu", description: "The expedition organiser's account and the response." },
+      { id: 8, title: "OnlineKhabar — Recovery of two climbers (23 September)", url: "https://english.onlinekhabar.com/bodies-of-2-climbers-brought-to-kathmandu.html", description: "Police account of the evacuation and other reported deaths." },
+      { id: 9, title: "Everest Chronicle — First summit window closes", url: "https://everestchronicle.com/manaslu-summit-push-abandoned-as-heavy-snow-closes-first-weather-window", description: "The renewed route-fixing attempt and retreat on 22 September." },
+      { id: 10, title: "8K Expeditions — 2026 Manaslu season conclusion", url: "https://8kexpeditions.com/new-and-event/8k-expeditions-concludes-the-2026-manaslu-expedition-season", description: "Firsthand operator statement, 27 September." },
+      { id: 11, title: "Nepal Tourism Board — Mount Manaslu", url: "https://ntb.gov.np/mount-manaslu", description: "Geographical and early expedition history." },
+      { id: 12, title: "Himalayan Database — Manaslu", url: "https://himalayan-database.climbing-history.org/peak/MANA", description: "Expedition records and first-ascent information." }
+    ] }
+  ]
+};

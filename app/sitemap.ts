@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const categoryPages = categories.map((category) => ({ url: `${base}/category/${slugify(category)}` }));
   const articlePages = articles.map((article) => ({
     url: `${base}/articles/${article.slug}`,
-    lastModified: new Date(`${article.date}T00:00:00Z`)
+    lastModified: new Date(`${article.updated ?? article.date}T00:00:00Z`)
   }));
   return [...pages, ...categoryPages, ...articlePages];
 }

@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { siteConfig } from "@/lib/site";
+import { pageMetadata, siteConfig } from "@/lib/site";
 
-export const metadata = { title: "Contact" };
+export const metadata = pageMetadata("/contact", "Contact", "Contact Himalayan Dispatch with expedition updates, corrections, story ideas and interview proposals.");
 
 export default function ContactPage() {
   const email = siteConfig.contactEmail;
   return (
-    <main className="shell simple-page">
+    <main id="main-content" tabIndex={-1} className="shell simple-page">
       <div className="section-label">Get in touch</div>
       <h1>Contact the newsroom</h1>
       <p className="page-lead">Have an expedition update, correction, story idea or interview proposal?</p>

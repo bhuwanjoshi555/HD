@@ -26,18 +26,19 @@ export const metadata: Metadata = {
     default: "Himalayan Dispatch | Mountaineering News & Expeditions",
     template: "%s | Himalayan Dispatch"
   },
-  description:
-    "Independent mountaineering journalism covering expeditions, first ascents, climbing history and mountain exploration around the world.",
+  description: siteConfig.description,
   openGraph: {
     siteName: siteConfig.name,
     title: "Himalayan Dispatch",
     description: "The world of mountaineering, reported.",
-    type: "website"
+    type: "website",
+    images: [siteConfig.socialImage]
   },
   twitter: {
     card: "summary_large_image",
     title: "Himalayan Dispatch",
-    description: "The world of mountaineering, reported."
+    description: "The world of mountaineering, reported.",
+    images: [siteConfig.socialImage.url]
   }
 };
 
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className={`${sans.variable} ${serif.variable}`}>
       <body>
+        <a className="skip-link" href="#main-content">Skip to content</a>
         <SiteHeader />
         {children}
         <SiteFooter />

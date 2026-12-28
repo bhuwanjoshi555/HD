@@ -1,38 +1,42 @@
 # Himalayan Dispatch
 
-A free-to-start editorial website starter for a global mountaineering publication.
+Independent mountaineering publication built with Next.js and deployed through GitHub and Vercel. The production domain is https://www.himalayandispatch.com.
 
 ## Run locally
 
-1. Install Node.js (LTS): https://nodejs.org/
-2. Open this folder in VS Code.
-3. Run:
+Install Node.js 20.9 or newer (a supported LTS release), then run from this directory:
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-4. Visit http://localhost:3000
+Open http://localhost:3000. Before deploying:
 
-## Deploy to GitHub + Vercel
+```bash
+npm run build
+npx tsc --noEmit
+npm run lint
+python scripts/check-site.py
+```
 
-1. Create a GitHub repository named `himalayan-dispatch`.
-2. Upload/push this project to the repository.
-3. Import the repository at https://vercel.com/new
-4. Keep the detected Next.js settings and deploy.
+The last check uses only Python's standard library and the generated production build. It expects the production hostname and the eight current articles. It checks canonical URLs, metadata, internal links, images, sitemap and robots.
 
-Vercel will provide a free `*.vercel.app` address on its eligible free tier. You can connect `himalayandispatch.com` later after purchasing it.
+## Deploy
+
+Update the existing GitHub repository with the contents of this directory, preserving its Git history and Vercel project connection. Push to your configured production branch. In Vercel confirm that `NEXT_PUBLIC_SITE_URL` (if configured) is exactly `https://www.himalayandispatch.com` and that your apex domain redirects to your preferred www address. Inspect the deployed version before submitting it to Google Search Console.
 
 ## Add articles
 
-Edit `lib/articles.ts`. Each article has a title, category, date (ISO format, `YYYY-MM-DD`), summary, image URL and body paragraphs. The `category` must exactly match one of the names in the `categories` list, or the article will not appear on a category page. Articles are sorted newest first automatically. The starter uses sample editorial entries: replace them with original, verified reporting before publishing.
+The article modules are in `lib/`. Register each new article in `lib/articles.ts`; choose an existing category and a unique slug, use an accurate ISO date, and include sourced original writing, a relevant image, descriptive alt text and licence information. Add curated related articles in the same central file. Existing slugs are preserved so existing inbound links continue to work.
 
-## Important before launch
+Article images are locally hosted WebP assets. Use only photographs and graphics for which you have verified permission, and update `lib/image-credits.ts`, `IMAGE-COPYRIGHT-REGISTER.csv` and `IMAGE-LICENSING.md`. Original photo captions and credit links are displayed next to editorial photos; the AI-generated decorative homepage background has no visible caption.
 
-- Replace the sample articles and image URLs with content you have permission to use.
-- Set `contactEmail` in `lib/site.ts` (shown on Contact, Corrections and Privacy pages) and set the `NEXT_PUBLIC_SITE_URL` environment variable in Vercel once you have your domain. Review the Privacy page text before launch.
-- Verify facts, dates, summit claims, casualty figures and expedition details before publication.
-- A simple favicon (`app/icon.svg`), sitemap and robots.txt are included. Replace the favicon with your own and consider adding a social sharing image.
-- Set up Google Search Console and analytics.
-- This starter does not include an admin dashboard or database. Articles are maintained in code for a simple, no-cost beginning.
+## Publication checklist
+
+- Confirm the contact address in `lib/site.ts` is monitored.
+- Verify historical and current facts against the article sources; distinguish reported allegations and developing accounts.
+- After deployment, submit `https://www.himalayandispatch.com/sitemap.xml` in Google Search Console. Inspect the home page and representative article URLs and test structured data in Google's Rich Results Test. Sitemap submission does not guarantee indexing.
+- Check pages on desktop and mobile, including keyboard navigation, photo credit links and horizontal table scrolling.
+- The project does not contain analytics, advertising scripts or an ads.txt publisher record. When applying for AdSense, follow Google's current site verification instructions and use only your actual publisher details. Before enabling advertisements, update privacy disclosures to reflect actual advertising and use any required consent controls. Do not insert a guessed publisher identifier or fake consent banner.
+- Read Google's [AdSense eligibility requirements](https://support.google.com/adsense/answer/9724?hl=en) and [advertising privacy requirements](https://support.google.com/adsense/answer/1348695). Approval is not guaranteed by article count, structured data, or word count.

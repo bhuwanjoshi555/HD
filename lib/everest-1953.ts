@@ -46,7 +46,7 @@ export const everest1953: Article = {
     { heading: "The people behind the expedition" },
     "The Joint Himalayan Committee, formed by the Alpine Club and the Royal Geographical Society, chose John Hunt to lead the 1953 attempt. The composition of his party reflected a practical calculation: a successful summit team required not just strong climbers, but a group capable of sustaining the effort week after week. Hundreds of people helped carry and organise the expedition. [4] [16]",
     { profiles: [
-      { name: "Tenzing Norgay", role: "Summit climber · Sirdar", detail: "A veteran of five earlier Everest expeditions, Tenzing brought extensive experience of both the northern and southern sides. As sirdar and a full expedition member, he coordinated the Sherpa team and was one of the strongest high-altitude climbers in the party. [6] [7]" },
+      { name: "Tenzing Norgay", role: "Summit climber · Sirdar", detail: "A veteran of six earlier Everest expeditions, Tenzing brought extensive experience of both the northern and southern sides to his seventh expedition in 1953. As sirdar and a full expedition member, he coordinated the Sherpa team and was one of the strongest high-altitude climbers in the party. [6] [7] [18]" },
       { name: "Edmund Hillary", role: "Summit climber", detail: "The New Zealand beekeeper had climbed in the Southern Alps and the Garhwal Himalaya, and taken part in the 1951 Everest reconnaissance and 1952 Cho Oyu expedition. His partnership with Tenzing joined complementary experience and exceptional endurance. [8]" },
       { name: "John Hunt", role: "Expedition leader", detail: "An experienced climber and military officer, Hunt coordinated equipment, acclimatisation, transport and summit strategy. He provided for two planned summit teams rather than depending on a single opportunity. [1] [4]" },
       { name: "George Lowe", role: "Route preparation · High-altitude support", detail: "The New Zealander played a central part in the hard work on the Lhotse Face and helped take supplies to the final high camp. He later went up from the South Col to welcome the returning summit pair. [1] [2] [14]" },
@@ -85,7 +85,7 @@ export const everest1953: Article = {
     "There was another important difference within the party. The contemporary oxygen report records that most high-altitude Sherpa porters did not have supplemental oxygen for the ascent to the col or for sleeping. Their work should not be treated as a supporting footnote. It reveals both their remarkable contribution and the uneven demands placed on the people who enabled the expedition. [1]",
     { heading: "Beyond the summit: five details worth remembering" },
     { list: [
-      "Tenzing was already a veteran of five Everest expeditions by 1953, and had reached exceptional altitude with Lambert the previous year. [3] [6]",
+      "Tenzing had already taken part in six Everest expeditions before his seventh in 1953, and had reached exceptional altitude with Lambert the previous year. [3] [6] [18]",
       "The summit climbers used different oxygen systems from the first summit party; the expedition was also a field test of high-altitude technology. [1]",
       "Ang Nyima carried loads to the highest camp, at approximately 8,500 metres. He was the only Sherpa apart from Tenzing to do so. [6]",
       "The news was protected by a coded message carried through the expedition's communication network. Correspondent Jan Morris, then publishing as James Morris, later recounted sending the result by runner towards Namche and Kathmandu. [1] [15]",
@@ -127,7 +127,8 @@ export const everest1953: Article = {
       { id: 14, title: "The Himalayan Journal — George Lowe, In Memoriam", url: "https://www.himalayanclub.org/hj/69/19/in-memoriam/", description: "Lowe’s climbing and support work, and the summit pair’s return." },
       { id: 15, title: "ExplorersWeb — Mount Everest’s First Ascent, 70 Years Ago Today", url: "https://explorersweb.com/first-ascent-everest-70-year-anniversary/", description: "Anniversary account, including the message that reached Britain." },
       { id: 16, title: "National Geographic — Sir Edmund Hillary and Tenzing Norgay, 1953", url: "https://www.nationalgeographic.com/adventure/article/sir-edmund-hillary-tenzing-norgay-1953", description: "Scale of the expedition and support personnel." },
-      { id: 17, title: "UIAA — Everest", url: "https://www.theuiaa.org/mountain-medicine/everest/", description: "Geographic and high-altitude context for the southern route." }
+      { id: 17, title: "UIAA — Everest", url: "https://www.theuiaa.org/mountain-medicine/everest/", description: "Geographic and high-altitude context for the southern route." },
+      { id: 18, title: "HistoryExtra — The 1953 conquest of Everest", url: "https://www.historyextra.com/membership/mount-everest-first-summit-hillary-tenzing-how/", description: "Historical account confirming that Tenzing had been on Everest six times before the 1953 expedition." }
     ] },
     "Further reading: John Hunt, The Ascent of Everest (1953); Edmund Hillary, High Adventure (1955); and Tenzing Norgay with James Ramsey Ullman, Man of Everest / Tiger of the Snows (1955). These books are suggested as firsthand narratives, not reproduced here."
   ]

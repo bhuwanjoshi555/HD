@@ -15,7 +15,7 @@ export const annapurna1950: Article = {
   imageAlt: "Snow-covered Annapurna I massif catching golden sunlight above a dark valley.",
   imageCaption: "Annapurna I viewed from Annapurna Base Camp, November 2015.",
   body: [
-    "On the afternoon of 3 June 1950, Maurice Herzog and Louis Lachenal reached the highest point of Annapurna I in central Nepal. At approximately 8,091 metres, it was higher than any mountain whose ascent had been confirmed. No human being was known to have stood above 8,000 metres before that day. The French climbers had reached the summit without supplemental oxygen, on a mountain whose approaches they had been struggling to understand only weeks earlier. [1] [2] [3]",
+    "On the afternoon of 3 June 1950, Maurice Herzog and Louis Lachenal reached the highest point of Annapurna I in central Nepal. At approximately 8,091 metres, it was higher than any mountain whose ascent had been confirmed. No one was known to have reached the summit of an 8,000-metre peak before that day. The French climbers had reached the summit without supplemental oxygen, on a mountain whose approaches they had been struggling to understand only weeks earlier. [1] [2] [3]",
     "Their achievement opened a new chapter in Himalayan climbing. But the summit is only half of this story. The expedition's survival depended on a network of climbers, Sherpas, porters and a doctor who faced an exhausting retreat through a landscape transformed by snow and the approaching monsoon. The human cost of the first eight-thousander would remain inseparable from its celebration.",
     { facts: [
       { label: "Summit date", value: "3 June 1950" },
@@ -108,7 +108,7 @@ export const annapurna1950: Article = {
       ["Supplemental oxygen", "No bottled oxygen on summit ascent", "More developed oxygen equipment; practice varies by expedition"],
       ["Weather information", "Limited weather reports and seasonal estimates", "Specialist forecasts and digital communications"],
       ["Evacuation", "Climbers and porters carried injured teammates over difficult approaches", "Improved communications and rescue options where conditions permit"],
-      ["Mountaineering culture", "First ascent of an unrecorded 8,000-metre summit", "A range of styles, including guided teams and technical alpine ascents"],
+      ["Mountaineering culture", "First ascent of an 8,000-metre peak", "A range of styles, including guided teams and technical alpine ascents"],
       ["Persistent hazard", "Avalanches, icefall, altitude and storms", "The same fundamental objective dangers remain"]
     ] },
     "Dhaulagiri, which the French had set aside in 1950, was first climbed a decade later by an international expedition led by Max Eiselin. Its summit was reached on 13 May 1960. This is a useful reminder that changing objective is not necessarily failure; it can be a recognition that a mountain demands a different approach and another opportunity. [13]",

@@ -1,16 +1,16 @@
-import { siteConfig } from "@/lib/site";
+import { pageMetadata, siteConfig } from "@/lib/site";
 
-export const metadata = { title: "Corrections" };
+export const metadata = pageMetadata("/corrections", "Corrections", "How Himalayan Dispatch corrects material factual errors and updates developing expedition stories.");
 
 export default function CorrectionsPage() {
   const email = siteConfig.contactEmail;
   return (
-    <main className="shell simple-page">
+    <main id="main-content" tabIndex={-1} className="shell simple-page">
       <div className="section-label">Getting it right</div>
       <h1>Corrections policy</h1>
-      <p className="page-lead">When we get something wrong, we say so plainly and fix it.</p>
+      <p className="page-lead">When we identify a factual error, we correct it.</p>
       <h2>How we correct</h2>
-      <p>Material errors of fact — names, dates, altitudes, route details, summit claims or casualty information — are corrected in the article. Significant corrections are noted at the foot of the article with the date of the change and a short description of what was wrong.</p>
+      <p>Verified factual errors involving names, dates, altitudes, route details, summit claims or casualty information are corrected directly in the relevant article. We review the available sources to ensure the corrected information is accurate.</p>
       <h2>Developing stories</h2>
       <p>Expedition news often changes quickly. Where early reports are updated as more information is confirmed, we will mark the article as updated.</p>
       <h2>Report an error</h2>

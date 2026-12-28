@@ -47,3 +47,21 @@ The contextual Everest aerial image has been replaced for the Jost Kobusch artic
 
 ## Caption-free homepage hero
 The former Creative Commons homepage photograph has been retired and replaced with the previously generated Himalayan Peaks at Golden Sunrise artwork supplied for Himalayan Dispatch. It is a decorative AI-generated illustration, not a documentary photograph of an identified location. The original artwork has been converted to WebP without changing its composition. The new hero does not carry a visible caption or third-party photo credit; its provenance and hashes are recorded in the CSV. All editorial photos and their on-page captions, linked source and licence credits, and modification disclosures remain unchanged.
+
+## Manaslu 2026 feature
+Added an individually verified CC BY-SA 4.0 photograph of Samagaun village by Nabin K. Sapkota. The Commons source SHA-1 matches the downloaded original. The source and EXIF dates differ within 2024, so the caption identifies the year only. The photo is contextual and is not presented as a photograph of the 2026 season. The existing Ben Tubby Manaslu photograph remains the article hero.
+
+## Everest 2026 season feature
+New hero photograph of climbers crossing the Khumbu Icefall, taken 16 May 2026 by AngeliSherpa (EXIF credit sherpa_angeli), CC BY-SA 4.0. Date, author identity and original SHA-1 checked against the Wikimedia file record. It depicts the actual 2026 spring season, not necessarily the record summit day. The previously licensed 2010 Hillary Step photograph is retained as a dated contextual figure. All source and licence links and technical modification disclosures are kept beside both photographs.
+
+## Nirmal Purja / Broad Peak feature
+Added a contextual K2 photograph from 2006 by Svy123, selected under the explicit CC BY 3.0 licence. The exact original matches the Commons SHA-1. The file description and EXIF disagree on the month, so the caption gives the year only. Existing Nirmal Purja portrait and Broad Peak/Gasherbrum IV photo remain. No graphics of the accident, unverified portraits or non-licensed news photographs were added.
+
+## Gangapurna 2026 feature
+Added a contextual photograph of Manang village from 26 September 2006 by Schutz, distributed under CC BY-SA 3.0. The original Commons record identifies it as the photographer’s own work and the embedded copyright confirms the licence. The photo is not from the 2026 search. The original file and local WebP hashes are recorded in the copyright register. The existing Gangapurna hero is retained. No unverified portraits or accident photographs were added.
+
+## Jost Kobusch 2026 feature
+The licensed 2017 portrait remains the hero. The 2014 DLR aerial photo is restored as a contextual in-article figure only, with the rights-holder’s own page confirming CC BY 3.0 (https://www.dlr.de/en/images/2014/1/approaching-mount-everest_13543). The source and local hashes match the earlier verified copies. Added an April 2007 photograph of Lho La by McKay Savage, CC BY 2.0, with a confirmed Flickr licence review and matching EXIF date. The Wikimedia version was cropped by Thincat from the original Flickr photo before our WebP conversion; this is recorded in the credits. All captions explicitly date the archival photographs; none are represented as 2026 expedition images.
+
+## Kedartal 2026 feature
+Added a contextual photograph of Gangotri Temple by Arupamdas under CC BY-SA 4.0. The Wikimedia Commons source is identified as own work and its SHA-1 matches the downloaded original. The description and embedded camera date disagree on the exact day but agree on June 2013, so the caption uses only month/year. The existing Thalay Sagar/Kedartal hero remains. No images of victims, the avalanche or the rescue without verified commercial permission were added.

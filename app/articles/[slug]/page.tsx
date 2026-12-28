@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { articles, formatDate, getArticle, slugify } from "@/lib/articles";
-import { siteConfig } from "@/lib/site";
+import Link from "next/link";
+import Image from "next/image";
+import { articles, formatDate, getArticle, getRelatedArticles, slugify } from "@/lib/articles";
+import { absoluteUrl, publisherSchema, siteConfig } from "@/lib/site";
 import { ImageCredit } from "@/components/ImageCredit";
 import { imageCredits } from "@/lib/image-credits";
 import { CitedText, EditorialFeature, headingId } from "@/components/EditorialFeature";
@@ -14,17 +16,22 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const article = getArticle(slug);
   if (!article) return {};
+  const credit = imageCredits[article.image];
   return {
     title: article.seoTitle ?? article.title,
     description: article.metaDescription ?? article.excerpt,
     alternates: { canonical: `/articles/${article.slug}` },
     openGraph: {
       type: "article",
+      siteName: siteConfig.name,
+      url: `/articles/${article.slug}`,
       title: article.title,
       description: article.metaDescription ?? article.excerpt,
       publishedTime: article.date,
-      authors: [article.author],
-      images: [{ url: article.image, alt: article.imageAlt }]
+      ...(article.updated ? { modifiedTime: article.updated } : {}),
+      authors: [absoluteUrl("/about#editorial-desk")],
+      section: article.category,
+      images: [{ url: article.image, alt: article.imageAlt, ...(credit ? { width: credit.width, height: credit.height } : {}) }]
     },
     twitter: { card: "summary_large_image", title: article.title, description: article.metaDescription ?? article.excerpt, images: [article.image] }
   };
@@ -35,9 +42,14 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const article = getArticle(slug);
   if (!article) notFound();
 
+  const related = getRelatedArticles(article);
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": article.feature ? "Article" : "NewsArticle",
+    "@type": article.category === "Summit Classics" ? "Article" : "NewsArticle",
+    "@id": absoluteUrl(`/articles/${article.slug}#article`),
+    inLanguage: "en",
+    articleSection: article.category,
+    url: absoluteUrl(`/articles/${article.slug}`),
     headline: article.title,
     description: article.metaDescription ?? article.excerpt,
     image: [{
@@ -45,15 +57,18 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       url: new URL(article.image, siteConfig.url).toString(),
       ...(imageCredits[article.image] ? {
         caption: imageCredits[article.image].caption,
+        width: imageCredits[article.image].width,
+        height: imageCredits[article.image].height,
         creditText: imageCredits[article.image].credit,
         license: imageCredits[article.image].licenseUrl,
         acquireLicensePage: imageCredits[article.image].source
       } : {})
     }],
     datePublished: article.date,
-    author: { "@type": "Organization", name: article.author },
-    publisher: { "@type": "Organization", name: siteConfig.name },
-    mainEntityOfPage: `${siteConfig.url}/articles/${article.slug}`
+    ...(article.updated ? { dateModified: article.updated } : {}),
+    author: { "@type": "Organization", name: article.author, url: absoluteUrl("/about#editorial-desk") },
+    publisher: publisherSchema(),
+    mainEntityOfPage: { "@type": "WebPage", "@id": absoluteUrl(`/articles/${article.slug}`) }
   };
 
   const wordText = article.body.flatMap(block => {
@@ -81,28 +96,33 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const renderText = (text: string) => article.feature ? <CitedText text={text}/> : text;
 
   return (
-    <main className={`shell article-page${article.feature ? " longform-feature" : ""}`}>
+    <main id="main-content" tabIndex={-1} className={`shell article-page${article.feature ? " longform-feature" : ""}`}>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...jsonLd, wordCount: bodyWords }).replace(/</g, "\\u003c") }}
       />
       {article.feature && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb).replace(/</g, "\\u003c") }} />}
-      <div className="article-kicker">{article.category} · <time dateTime={article.date}>{formatDate(article.date)}</time></div>
+      <nav className="page-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href={`/category/${slugify(article.category)}`}>{article.category}</Link></nav>
+      <div className="article-kicker"><time dateTime={article.date}>{formatDate(article.date)}</time></div>
       <h1>{article.title}</h1>
       <p className="article-deck">{article.excerpt}</p>
-      <div className="article-byline">By {article.author}{article.feature && <> · {readingMinutes} min read</>}</div>
+      <div className="article-byline">By <Link href="/about#editorial-desk">{article.author}</Link>{article.updated && <> · Updated <time dateTime={article.updated}>{formatDate(article.updated)}</time></>}{article.feature && <> · {readingMinutes} min read</>}</div>
       <figure className="article-hero-figure">
-        <img className="article-hero-image" src={article.image} alt={article.imageAlt} width={imageCredits[article.image]?.width} height={imageCredits[article.image]?.height} decoding="async" />
+        <Image unoptimized className="article-hero-image" src={article.image} alt={article.imageAlt} width={imageCredits[article.image]?.width ?? 1600} height={imageCredits[article.image]?.height ?? 1000} loading="eager" fetchPriority="high" decoding="async" />
         <ImageCredit src={article.image} caption={article.imageCaption} />
       </figure>
       <div className="article-body">
         {article.body.map((block, index) => {
+          // Render related reading consistently at the end; preserve original source data.
+          if (typeof block !== "string" && "heading" in block && block.heading === "Related reading") return null;
+          const previous = article.body[index - 1];
+          if (typeof block !== "string" && "list" in block && previous && typeof previous !== "string" && "heading" in previous && previous.heading === "Related reading") return null;
           if (typeof block === "string") return <p key={index}>{renderText(block)}</p>;
           if ("heading" in block) return <h2 key={index} id={article.feature ? headingId(block.heading) : undefined}>{block.heading}</h2>;
           if ("facts" in block || "timeline" in block || "route" in block || "profiles" in block || "references" in block) return <EditorialFeature key={index} block={block} />;
           if ("image" in block) return (
             <figure key={index} className={`article-figure${block.variant === "artifact" ? " artifact-figure" : block.variant === "portrait" ? " portrait-figure" : ""}`}>
-              <img src={block.image} alt={block.alt} width={imageCredits[block.image]?.width} height={imageCredits[block.image]?.height} loading="lazy" decoding="async" />
+              <Image unoptimized src={block.image} alt={block.alt} width={imageCredits[block.image]?.width ?? 1600} height={imageCredits[block.image]?.height ?? 1000} loading="lazy" decoding="async" />
               <ImageCredit src={block.image} caption={block.caption} />
             </figure>
           );
@@ -113,15 +133,25 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           );
           const [head, ...rows] = block.table;
           return (
-            <div key={index} className="table-scroll">
+            <div key={index} className="table-scroll" role="region" aria-label="Article data table" tabIndex={0}>
               <table className={article.feature ? "feature-comparison" : undefined}>
-                <thead><tr>{head.map((cell) => <th key={cell}>{cell}</th>)}</tr></thead>
+                <thead><tr>{head.map((cell) => <th key={cell} scope="col">{cell}</th>)}</tr></thead>
                 <tbody>{rows.map((row) => <tr key={row[0]}>{row.map((cell, i) => <td key={i}>{cell}</td>)}</tr>)}</tbody>
               </table>
             </div>
           );
         })}
       </div>
+      {related.length > 0 && <section className="related-reading" aria-labelledby="related-heading">
+        <div className="section-head"><h2 id="related-heading">Related reading</h2></div>
+        <ul>
+          {related.map(item => <li key={item.slug}>
+            <span className="related-category">{item.category}</span>
+            <Link href={`/articles/${item.slug}`}>{item.title}<span aria-hidden="true"> →</span></Link>
+          </li>)}
+        </ul>
+        <Link className="section-link" href={`/category/${slugify(article.category)}`}>More from {article.category}</Link>
+      </section>}
     </main>
   );
 }
