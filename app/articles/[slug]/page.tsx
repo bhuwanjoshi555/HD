@@ -55,10 +55,17 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <p className="article-deck">{article.excerpt}</p>
       <div className="article-byline">By {article.author}</div>
       <img className="article-hero-image" src={article.image} alt={article.imageAlt} style={{ objectPosition: article.imagePosition }} />
+      {article.imageCaption && <p className="image-caption">{article.imageCaption}</p>}
       <div className="article-body">
         {article.body.map((block, index) => {
           if (typeof block === "string") return <p key={index}>{block}</p>;
           if ("heading" in block) return <h2 key={index}>{block.heading}</h2>;
+          if ("image" in block) return (
+            <figure key={index} className="article-figure">
+              <img src={block.image} alt={block.alt} />
+              <figcaption className="image-caption">{block.caption}</figcaption>
+            </figure>
+          );
           if ("list" in block) return (
             <ul key={index}>
               {block.list.map((item, i) => <li key={i}>{typeof item === "string" ? item : <a href={item.href}>{item.text}</a>}</li>)}

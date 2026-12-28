@@ -1,6 +1,7 @@
 export type Block =
   | string
   | { heading: string }
+  | { image: string; alt: string; caption: string }
   | { list: (string | { text: string; href: string })[] }
   | { table: string[][] };
 
@@ -14,6 +15,7 @@ export type Article = {
   image: string;
   imageAlt: string;
   imagePosition?: string;
+  imageCaption?: string;
   featured?: boolean;
   body: Block[];
 };
@@ -51,18 +53,21 @@ const rawArticles: Article[] = [
   },
   {
     slug: "nirmal-purja-killed-broad-peak-avalanche",
-    title: "Nirmal Purja Among Ten Killed in Broad Peak Avalanche",
+    title: "Nims Dai (Nirmal Purja) Among Ten Killed in Broad Peak Avalanche",
     category: "2026 in the Mountains",
     date: "2026-08-01",
     author: "Himalayan Dispatch Desk",
     excerpt: "The record-setting mountaineer died with nine others when an avalanche struck the normal route on Pakistan's Broad Peak.",
-    image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=85",
-    imageAlt: "Snow-covered mountain peaks rising into the clouds",
+    image: "/images/nirmal-purja.jpg",
+    imagePosition: "50% 15%",
+    imageAlt: "Nirmal Purja in a down jacket with expedition patches, standing on snow",
+    imageCaption: "Nirmal Purja (Nims Dai)",
     body: [
       "Nirmal Purja, the Nepali-born British mountaineer who changed ideas of what was possible on the world's highest peaks, has died in an avalanche on Broad Peak in Pakistan's Karakoram. He was 43. Nine others climbing with him or near him on the mountain were also killed.",
       "The slide struck on Thursday, 30 July 2026, as the group was heading up towards the summit. It hit the normal route between Camp 2 and Camp 3, at roughly 6,600 metres, and swept the climbers down the slope. Early accounts differed on the exact time.",
       "Contact with the whole group was lost. Helicopters began an aerial search the following morning while teams on the ground worked up from Camp 1. On Saturday, 1 August, officials said Purja's body had been recovered, and his company, Elite Exped, confirmed his death. Nepal's Prime Minister, Balendra Shah, offered his condolences.",
-      "Those caught in the avalanche were Purja, Pur Bahadur Gurung, Nima Sherpa, Nadhira Al Harthy, Kili Pemba Sherpa, Nawang Thindu Sherpa, Gyalu Sherpa, Sohail Sakhi, Mallory Geis and Wang Zhong. Several were experienced guides from Nepal.",
+      "Those caught in the avalanche were Purja, Pur Bahadur “Yukta” Gurung, Nima Sherpa, Nadhira Al Harthy, Kili Pemba Sherpa, Nawang Thindu Sherpa, Gyalu Sherpa, Sohail Sakhi, Mallory Geis and Wang Zhong. Several were experienced guides from Nepal.",
+      { image: "/images/broad-peak-ten.jpg", alt: "Named portraits and national flags of the ten climbers killed on Broad Peak", caption: "The 10 people who were killed" },
       "The weather in the weeks before had been unsettled. A major windstorm hit the region on 18 July, and fresh snow was thought likely in the days that followed. Wind-loaded snow on steep ground is a well-known source of avalanche danger, but the precise trigger on Broad Peak should not be assumed.",
       "Born in Myagdi district in 1983, Purja joined the Brigade of Gurkhas in 2003 and later served in British special forces. He came to high-altitude climbing comparatively late, making his first major Himalayan climb in 2012.",
       "In 2019 he climbed all fourteen 8,000-metre peaks in a little over six months, cutting years from the previous record. In January 2021 he was part of the all-Nepali team that made the first winter ascent of K2. The documentary 14 Peaks later carried his story, and the achievements of Nepali climbers, to a worldwide audience.",
@@ -77,8 +82,9 @@ const rawArticles: Article[] = [
     date: "2026-06-05",
     author: "Himalayan Dispatch Desk",
     excerpt: "More than 1,000 summits, a record single day, an oxygen-free ski descent and a guide found alive after six days.",
-    image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=85",
-    imageAlt: "Mountain landscape",
+    image: "/images/everest-2026.jpg",
+    imagePosition: "50% 25%",
+    imageAlt: "A snow-covered summit lit gold by the sun above a rocky slope",
     body: [
       "Everest's spring 2026 season will be remembered first for its numbers. Nepal issued about 492 permits to foreign climbers, a record, and by the end of May the season had produced more than 1,000 summits.",
       "It did not begin that way. Dangerous conditions in the Khumbu Glacier held up the work of fixing a route above Base Camp, and for a time the delay cast doubt over the season. With China's side of the mountain closed to foreign teams, attention was concentrated on Nepal.",
@@ -117,8 +123,9 @@ const rawArticles: Article[] = [
     date: "2026-10-24",
     author: "Himalayan Dispatch Desk",
     excerpt: "Hidesuke Taneishi and Tetsu Hashimoto were found after losing contact high on the mountain on 15 October.",
-    image: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=85",
-    imageAlt: "Mountain peaks beneath a changing sky",
+    image: "/images/gangapurna.jpg",
+    imagePosition: "50% 35%",
+    imageAlt: "A mountain village and glacial lake below snow-covered peaks",
     body: [
       "Two Japanese climbers who went missing in Nepal's Annapurna region have been found dead. The Kathmandu Post identified them as Hidesuke Taneishi, 40, and Tetsu Hashimoto, 25. Some other reports give different first names.",
       "The pair began their climb on 10 October. They were last in contact on the night of 15 October, from an altitude of about 7,050 metres. When they did not return as planned, a search was launched with helicopter support.",
@@ -181,8 +188,9 @@ const rawArticles: Article[] = [
     date: "1953-05-29",
     author: "Himalayan Dispatch Desk",
     excerpt: "How Tenzing Norgay and Edmund Hillary, backed by a large team, made the first confirmed ascent of Everest.",
-    image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=85",
-    imageAlt: "Mountain landscape",
+    image: "/images/everest-1953.jpg",
+    imagePosition: "50% 0%",
+    imageAlt: "Two climbers with oxygen equipment on a rocky, snowy slope high on a mountain",
     body: [
       "At about 11.30 in the morning on 29 May 1953, Tenzing Norgay and Edmund Hillary stood on the summit of Everest. It was the first confirmed ascent of the highest mountain on Earth.",
       "The achievement rested on decades of attempts. British expeditions had approached from Tibet in the 1920s and 1930s, and George Mallory and Andrew Irvine disappeared high on the mountain in 1924. After Nepal opened to foreign climbers, attention moved to the southern side. In 1952 a Swiss team pushed far up it, with Tenzing and Raymond Lambert reaching a height of around 8,600 metres.",
@@ -200,8 +208,9 @@ const rawArticles: Article[] = [
     date: "1950-06-03",
     author: "Himalayan Dispatch Desk",
     excerpt: "Maurice Herzog and Louis Lachenal reached the top, then began a desperate retreat.",
-    image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=85",
-    imageAlt: "Snow-covered mountain peaks rising into the clouds",
+    image: "/images/annapurna.jpg",
+    imagePosition: "50% 20%",
+    imageAlt: "A snow-covered peak rising above brown ridges under a deep blue sky",
     body: [
       "On 3 June 1950, Frenchmen Maurice Herzog and Louis Lachenal reached the summit of Annapurna, 8,091 metres. No one had previously stood on top of a mountain higher than 8,000 metres.",
       "The expedition faced a problem that is hard to imagine today. Nepal had only recently opened to foreign mountaineers, and the available maps were poor. The team spent weeks simply working out how to reach its objective, first considering neighbouring Dhaulagiri before turning to Annapurna.",

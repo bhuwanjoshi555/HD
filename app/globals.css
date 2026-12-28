@@ -129,3 +129,6 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
 .table-scroll { overflow-x: auto; margin: 1.5em 0; }
 .table-scroll table { width: 100%; border-collapse: collapse; }
 .table-scroll th, .table-scroll td { padding: .6em; text-align: left; border-bottom: 1px solid currentColor; }
+.article-figure { margin: 30px 0; }
+.article-figure img { display: block; width: 100%; height: auto; }
+.article-page .image-caption { margin: 8px 0 0; color: var(--muted); font: 13px/1.5 var(--font-sans), Arial, sans-serif; text-align: center; }
