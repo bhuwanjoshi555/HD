@@ -1,3 +1,7 @@
+import { dkd2022 } from "./dkd-2022";
+import { nandaDeviEast2019 } from "./nanda-devi-east-2019";
+import { nandaDevi1976 } from "./nanda-devi-1976";
+import { nandaDevi1936 } from "./nanda-devi-1936";
 import { everest1953 } from "./everest-1953";
 import { annapurna1950 } from "./annapurna-1950";
 import { manaslu2026 } from "./manaslu-2026";
@@ -45,6 +49,10 @@ const rawArticles: Article[] = [
   manaslu2026,
   gangapurna2026,
   kedartal2026,
+  dkd2022,
+  nandaDeviEast2019,
+  nandaDevi1976,
+  nandaDevi1936,
   everest1953,
   annapurna1950
 ];
@@ -55,13 +63,13 @@ export const articles: Article[] = [...rawArticles].sort((a, b) => b.date.locale
 export const categories = [
   "Fresh Dispatches",
   "2026 in the Mountains",
-  "Summit Classics"
+  "Mountain Chronicles"
 ];
 
 export const categoryIntros: Record<string, string> = {
   "Fresh Dispatches": "Expedition updates and mountain news from around the world. Follow changing objectives, rescue reports and the conditions shaping climbs as they unfold.",
   "2026 in the Mountains": "The year’s major climbing stories in context: Everest’s spring season, the Manaslu autumn season and the expeditions that marked 2026.",
-  "Summit Classics": "Explore the history of mountaineering through landmark expeditions such as Annapurna in 1950 and Everest in 1953, with archival photographs and the people behind the ascents."
+  "Mountain Chronicles": "The history of mountaineering through landmark ascents, ambitious expeditions, tragedies and the people whose lives shaped exploration in the mountains."
 };
 
 export function slugify(value: string) {
@@ -87,14 +95,18 @@ export function getCategory(slug: string) {
 
 // Editorially selected subjects rather than indiscriminate "latest" recommendations.
 const relatedSlugs: Record<string, string[]> = {
-  "everest-1953-first-ascent": ["annapurna-1950-first-8000er", "everest-2026-record-season", "jost-kobusch-everest-west-ridge-backpack"],
-  "annapurna-1950-first-8000er": ["everest-1953-first-ascent", "gangapurna-west-japanese-climbers-die", "nirmal-purja-killed-broad-peak-avalanche"],
+  "draupadi-ka-danda-ii-avalanche-2022": ["martin-moran-nanda-devi-east-2019", "kedartal-trek-avalanche-uttarkashi", "nanda-devi-unsoeld-1976"],
+  "martin-moran-nanda-devi-east-2019": ["nanda-devi-1936-first-ascent", "nanda-devi-unsoeld-1976", "draupadi-ka-danda-ii-avalanche-2022"],
+  "nanda-devi-unsoeld-1976": ["nanda-devi-1936-first-ascent", "martin-moran-nanda-devi-east-2019", "everest-1953-first-ascent"],
+  "nanda-devi-1936-first-ascent": ["nanda-devi-unsoeld-1976", "martin-moran-nanda-devi-east-2019", "annapurna-1950-first-8000er"],
+  "everest-1953-first-ascent": ["nanda-devi-1936-first-ascent", "annapurna-1950-first-8000er", "everest-2026-record-season", "jost-kobusch-everest-west-ridge-backpack"],
+  "annapurna-1950-first-8000er": ["nanda-devi-1936-first-ascent", "everest-1953-first-ascent", "gangapurna-west-japanese-climbers-die", "nirmal-purja-killed-broad-peak-avalanche"],
   "everest-2026-record-season": ["everest-1953-first-ascent", "manaslu-season-cancelled-autumn-2026", "jost-kobusch-everest-west-ridge-backpack"],
   "manaslu-season-cancelled-autumn-2026": ["everest-2026-record-season", "gangapurna-west-japanese-climbers-die", "kedartal-trek-avalanche-uttarkashi"],
   "nirmal-purja-killed-broad-peak-avalanche": ["annapurna-1950-first-8000er", "everest-2026-record-season", "manaslu-season-cancelled-autumn-2026"],
   "gangapurna-west-japanese-climbers-die": ["annapurna-1950-first-8000er", "manaslu-season-cancelled-autumn-2026", "kedartal-trek-avalanche-uttarkashi"],
   "jost-kobusch-everest-west-ridge-backpack": ["everest-1953-first-ascent", "everest-2026-record-season", "gangapurna-west-japanese-climbers-die"],
-  "kedartal-trek-avalanche-uttarkashi": ["gangapurna-west-japanese-climbers-die", "manaslu-season-cancelled-autumn-2026", "jost-kobusch-everest-west-ridge-backpack"]
+  "kedartal-trek-avalanche-uttarkashi": ["draupadi-ka-danda-ii-avalanche-2022", "gangapurna-west-japanese-climbers-die", "manaslu-season-cancelled-autumn-2026"]
 };
 
 export function getRelatedArticles(article: Article): Article[] {

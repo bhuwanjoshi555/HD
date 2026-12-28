@@ -10,13 +10,13 @@ export function ImageCredit({ src, caption, className = "" }: { src: string; cap
       {description && <span className="image-description">{description}</span>}
       {credit && (
         <span className="image-rights">
-          {"Photo: "}{credit.credit} · <a href={credit.source} target="_blank" rel="noopener noreferrer">{credit.title}</a>
+          {credit.kind === "map" ? "Map: " : "Photo: "}{credit.credit} · <a href={credit.source} target="_blank" rel="noopener noreferrer">{credit.title}</a>
           {" · "}<a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer">{credit.license}</a>
         </span>
       )}
       {credit && (
         <details className="photo-credit-details">
-          <summary>Photo details</summary>
+          <summary>{credit.kind === "map" ? "Map details" : "Photo details"}</summary>
           <span>{credit.changes}.</span>
         </details>
       )}

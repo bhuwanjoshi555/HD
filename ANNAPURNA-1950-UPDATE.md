@@ -1,4 +1,4 @@
-# Annapurna 1950 — Summit Classics feature
+# Annapurna 1950 — Mountain Chronicles feature
 
 The existing slug /articles/annapurna-1950-first-8000er is preserved with expanded, independently written history, a fact sheet, timeline, nine team profiles, an original historical route schematic (not to scale), the rescue and medical context, five lesser-known details, then-and-now comparison, legacy, and 14 linked historical sources. Numbered reference IDs remain in the editorial data but are omitted from the rendered article, as with Everest. There is no table of contents or separate public image-credits page. Existing article date, author and hero are retained.
 

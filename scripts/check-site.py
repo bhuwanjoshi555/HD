@@ -82,7 +82,14 @@ for path, page in pages.items():
 
 home_articles = {u for u in pages["/"].links if u.startswith("/articles/")}
 all_articles = {p for p in paths if p.startswith("/articles/")}
-assert len(home_articles) == min(len(all_articles), 8), home_articles
+# Homepage is one featured article plus up to three from each category.
+featured = next(u for u in pages["/"].links if u in all_articles)
+expected_home = {featured}
+for path, page in pages.items():
+    if path.startswith("/category/"):
+        ordered = list(dict.fromkeys(u for u in page.links if u in all_articles and u != featured))
+        expected_home.update(ordered[:3])
+assert home_articles == expected_home, (home_articles, expected_home)
 assert "home-image-credit" not in sources["/"]
 xml = ET.parse(BUILD / "sitemap.xml.body")
 locs = {el.text.rstrip("/") for el in xml.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}

@@ -45,7 +45,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const related = getRelatedArticles(article);
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": article.category === "Summit Classics" ? "Article" : "NewsArticle",
+    "@type": article.category === "Mountain Chronicles" ? "Article" : "NewsArticle",
     "@id": absoluteUrl(`/articles/${article.slug}#article`),
     inLanguage: "en",
     articleSection: article.category,

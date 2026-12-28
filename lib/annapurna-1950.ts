@@ -6,7 +6,7 @@ export const annapurna1950: Article = {
   seoTitle: "Annapurna 1950: The First Ascent of an 8,000-Metre Peak",
   metaDescription: "How Maurice Herzog, Louis Lachenal and the French expedition reached Annapurna I in 1950, with the route, Sherpa team, desperate descent and historic legacy.",
   feature: true,
-  category: "Summit Classics",
+  category: "Mountain Chronicles",
   date: "2026-12-28",
   author: "Himalayan Dispatch Desk",
   excerpt: "Before Everest, a French expedition opened the age of the eight-thousanders on Annapurna. Its achievement was inseparable from an extraordinary rescue and the men who made it possible.",
