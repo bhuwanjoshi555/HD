@@ -8,7 +8,7 @@ export function SiteHeader() {
     <>
       <div className="topbar">
         <div className="shell topbar-inner">
-          <span>Independent mountaineering journalism</span>
+          <span>Chronicles of the High Mountains</span>
           <span className="topbar-right">Expeditions · Peaks · Exploration</span>
         </div>
       </div>
