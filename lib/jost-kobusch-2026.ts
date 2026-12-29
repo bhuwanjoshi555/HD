@@ -7,7 +7,7 @@ export const jostKobusch2026: Article = {
   metaDescription: "Jost Kobusch’s solo, oxygen-free Everest winter attempt, his Christmas backpack failure at Lho La, previous altitude records and plans to return on 29 December.",
   category: "Fresh Dispatches",
   date: "2026-12-26",
-  updated: "2026-12-28",
+  updated: "2026-12-29",
   author: "Himalayan Dispatch Desk",
   excerpt: "A broken pack forced the German climber to retreat from 6,000 metres. He plans to return on 29 December, pursuing one of Everest's most elusive winter objectives.",
   image: "/images/jost-kobusch-2017.webp",
@@ -73,9 +73,10 @@ export const jostKobusch2026: Article = {
     "The description 'solo' concerns the climbing itself. Kobusch has had logistical and media support below the route, including photographers Daniel Hug and Suman Gurung, a Nepali mountain guide. Their presence at the base of the mountain is distinct from having a climbing partner or guide accompany him above base camp. [2] [7] [8]",
     { heading: "What comes next" },
     "The next objective is to return with reliable equipment and assess whether conditions allow him to improve on his 2024 mark. An ascent to a higher point and a retreat to rest would be consistent with the staged approach he outlined before Christmas. A summit push would remain dependent on weather, acclimatisation and the outcome of the next climb. [3] [6] [7]",
-    "The expedition is ongoing. This account records the first retreat and announced return date, not the result of an attempt that has yet to begin.",
+    "This account records the first retreat and announced return date, based on reports through 28 December. The 29 December follow-up below covers his confirmed return to the mountain.",
     { heading: "Related reading" },
     { list: [
+      { text: "29 December update: Jost Kobusch reaches 5,921m on Everest", href: "/articles/jost-kobusch-everest-winter-second-push-december-29" },
       { text: "Everest 1953: the first ascent", href: "/articles/everest-1953-first-ascent" },
       { text: "Everest 2026: a season of crowds, ski descents and survival", href: "/articles/everest-2026-record-season" }
     ] },

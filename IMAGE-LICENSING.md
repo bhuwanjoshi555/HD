@@ -87,3 +87,6 @@ Three individually licensed contextual photographs are included: Amar (AmarChand
 
 ## Western Himalayan avalanche crisis, December 2026
 Added three archival location photographs individually licensed CC BY-SA 4.0 on Wikimedia Commons: Sonamarg (Gayatri Priyadarshini, 19 December 2013), Sissu (Navneet Sharma, 7 November 2020), and Auli (ArmouredCyborg, 4 January 2017). Each original matches its Commons SHA-1; the derivatives retain the same licence. Captions identify each as a dated file photo, not imagery of the current emergency. No unverified photographs of the ongoing disaster, casualties or rescuers were used. The original source, licence, photographer credit, modification details, creator metadata and checksums are recorded.
+
+## Jost Kobusch second winter push, 29 December 2026
+The follow-up reuses the already registered DLR aerial view of Everest and Nuptse (January 2014, CC BY 3.0) and Jost Kobusch's own 2017 tent photograph (CC BY 4.0, VRT-confirmed). Both retain their linked source, credit, licence and modification details. No tracker screenshots or unlicensed contemporary photographs are reproduced.

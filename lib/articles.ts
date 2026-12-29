@@ -1,3 +1,4 @@
+import { jostKobuschSecondPush2026 } from "./jost-kobusch-second-push-2026";
 import { himalayanAvalanche2026 } from "./himalayan-avalanche-2026";
 import { broadPeakWinter2026 } from "./broad-peak-winter-2026";
 import { dkd2022 } from "./dkd-2022";
@@ -45,6 +46,7 @@ export type Article = {
 };
 
 const rawArticles: Article[] = [
+  jostKobuschSecondPush2026,
   himalayanAvalanche2026,
   broadPeakWinter2026,
   jostKobusch2026,
@@ -99,8 +101,9 @@ export function getCategory(slug: string) {
 
 // Editorially selected subjects rather than indiscriminate "latest" recommendations.
 const relatedSlugs: Record<string, string[]> = {
+  "jost-kobusch-everest-winter-second-push-december-29": ["jost-kobusch-everest-west-ridge-backpack", "broad-peak-winter-2026-27", "everest-2026-record-season"],
   "himalayan-avalanche-crisis-december-2026": ["kedartal-trek-avalanche-uttarkashi", "draupadi-ka-danda-ii-avalanche-2022", "broad-peak-winter-2026-27"],
-  "broad-peak-winter-2026-27": ["jost-kobusch-everest-west-ridge-backpack", "nirmal-purja-killed-broad-peak-avalanche", "everest-2026-record-season"],
+  "broad-peak-winter-2026-27": ["jost-kobusch-everest-winter-second-push-december-29", "nirmal-purja-killed-broad-peak-avalanche", "everest-2026-record-season"],
   "draupadi-ka-danda-ii-avalanche-2022": ["himalayan-avalanche-crisis-december-2026", "martin-moran-nanda-devi-east-2019", "kedartal-trek-avalanche-uttarkashi"],
   "martin-moran-nanda-devi-east-2019": ["nanda-devi-1936-first-ascent", "nanda-devi-unsoeld-1976", "draupadi-ka-danda-ii-avalanche-2022"],
   "nanda-devi-unsoeld-1976": ["nanda-devi-1936-first-ascent", "martin-moran-nanda-devi-east-2019", "everest-1953-first-ascent"],
@@ -111,7 +114,7 @@ const relatedSlugs: Record<string, string[]> = {
   "manaslu-season-cancelled-autumn-2026": ["everest-2026-record-season", "gangapurna-west-japanese-climbers-die", "kedartal-trek-avalanche-uttarkashi"],
   "nirmal-purja-killed-broad-peak-avalanche": ["broad-peak-winter-2026-27", "everest-2026-record-season", "manaslu-season-cancelled-autumn-2026"],
   "gangapurna-west-japanese-climbers-die": ["annapurna-1950-first-8000er", "manaslu-season-cancelled-autumn-2026", "kedartal-trek-avalanche-uttarkashi"],
-  "jost-kobusch-everest-west-ridge-backpack": ["broad-peak-winter-2026-27", "everest-2026-record-season", "gangapurna-west-japanese-climbers-die"],
+  "jost-kobusch-everest-west-ridge-backpack": ["jost-kobusch-everest-winter-second-push-december-29", "broad-peak-winter-2026-27", "everest-2026-record-season"],
   "kedartal-trek-avalanche-uttarkashi": ["himalayan-avalanche-crisis-december-2026", "draupadi-ka-danda-ii-avalanche-2022", "gangapurna-west-japanese-climbers-die"]
 };
 

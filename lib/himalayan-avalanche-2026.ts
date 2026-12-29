@@ -13,7 +13,6 @@ export const himalayanAvalanche2026: Article = {
   imageAlt: "People walking across a snow-covered landscape in Sonamarg, Kashmir.",
   imagePosition: "50% 65%",
   imageCaption: "Winter snowfall in Sonamarg, 19 December 2013 (file photo).",
-  featured: true,
   feature: true,
   body: [
     "A spell of intense winter weather across the western Himalayas has developed into a serious emergency. Jammu and Kashmir has reported fatalities after avalanches and other snow-related incidents, with tourists evacuated from Sonamarg and bodies recovered in Gurez. In Himachal Pradesh, rescuers are searching for workers reported missing in an avalanche in Chamba. Uttarakhand, meanwhile, has faced avalanche warnings across several high-altitude districts. [1] [2] [3] [4]",
