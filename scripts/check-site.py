@@ -107,13 +107,13 @@ for path, page in pages.items():
 
 home_articles = {u for u in pages["/"].links if u.startswith("/articles/")}
 all_articles = {p for p in paths if p.startswith("/articles/")}
-# Homepage is one featured article plus up to three from each category.
+# Homepage is one featured article plus up to six from each category; CSS shows four on mobile/tablet.
 featured = next(u for u in pages["/"].links if u in all_articles)
 expected_home = {featured}
 for path, page in pages.items():
     if path.startswith("/category/"):
         ordered = list(dict.fromkeys(u for u in page.links if u in all_articles and u != featured))
-        expected_home.update(ordered[:3])
+        expected_home.update(ordered[:6])
 assert home_articles == expected_home, (home_articles, expected_home)
 assert "home-image-credit" not in sources["/"]
 xml = ET.parse(BUILD / "sitemap.xml.body")

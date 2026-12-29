@@ -85,6 +85,8 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
 .empty-state { padding: 30px; background: #ecefe9; color: var(--muted); }
 @media (max-width: 800px) {
   .article-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  /* Keep the homepage compact on mobile/tablet; category pages still show every article. */
+  .home-article-grid > .article-card:nth-child(n+5) { display: none; }
   .article-featured { grid-template-columns: 1fr; gap: 8px; }
   .article-featured .card-copy { padding-top: 16px; }
   .topic-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }

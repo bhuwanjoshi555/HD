@@ -14,7 +14,7 @@ export default function AboutPage() {
       <h2 id="editorial-desk">Himalayan Dispatch Desk</h2>
       <p>The desk byline identifies articles published by Himalayan Dispatch. Features draw on linked reporting, expedition accounts and historical records. A story based on published sources should not be mistaken for eyewitness reporting. Read our <Link href="/editorial-policy">editorial policy</Link> or <Link href="/contact">contact us</Link> with additional information.</p>
       <h2>About me</h2>
-      <p>I’m Bhuwan Joshi, a mountaineer. I love exploring the Himalayas, and Himalayan Dispatch is where I share the stories of these mountains and the people who climb them.</p>
+      <p>I’m Bhuwan Joshi, a mountaineer from Pithoragarh, Uttarakhand. I love exploring the Himalayas, and Himalayan Dispatch is where I share the stories of these mountains and the people who climb them.</p>
     </main>
   );
 }
