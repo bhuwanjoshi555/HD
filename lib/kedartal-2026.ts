@@ -16,9 +16,9 @@ export const kedartal2026: Article = {
   imageAlt: "Kedartal lake below Thalay Sagar, surrounded by rocky and snowy slopes.",
   imageCaption: "Thalay Sagar viewed from Kedartal, Uttarakhand, October 2008 (file photo).",
   body: [
-    "The trail to Kedartal leaves the pilgrim town of Gangotri and climbs into one of the most visually striking corners of Garhwal. On 29 October 2026, it became the scene of a tragedy when heavy snowfall and avalanches cut off a trekking party on its return. Seven trekkers and their local guide went missing. [1] [2]",
+    "A trekking party was cut off by heavy snowfall and avalanches near Kedartal, above Gangotri in Uttarakhand, on 29 October 2026. Seven trekkers and their local guide went missing on the return journey. [1] [2]",
     "By 6 November, seven bodies had been recovered, and the search was temporarily suspended as snow continued to accumulate. Ratan Ghosh, a 23-year-old from West Bengal, was the one person still unaccounted for. A Bengali-language follow-up published on 24 November confirmed that he had not been found. As of this article’s 28 December update, we have not located a reliable later report confirming his recovery. [2] [3]",
-    "The disaster raises questions beyond the severity of the storm: how weather alerts reach parties already beyond mobile coverage, how expedition schedules accommodate deteriorating conditions, and what rescuers can do when the same terrain that trapped a group also prevents access to it.",
+    "National park officials later said they had received a weather warning after the party left and were unable to contact the trekkers.",
     { facts: [
       { label: "Incident date", value: "29 October 2026" },
       { label: "Region", value: "Gangotri · Uttarkashi" },
@@ -41,7 +41,7 @@ export const kedartal2026: Article = {
       ["Siddharth Rana", "Uttarkashi · local guide", "Recovered"]
     ] },
     "The five men from Bankura were friends who regularly travelled together. In interviews with The Indian Express, relatives described a group of working men who saved throughout the year for trips into the Himalayas. Their earlier journeys included several pilgrimage destinations in Uttarakhand, and Kedartal was a new destination for them. [7]",
-    "The two women were sisters from Lucknow, aged 29 and 28. Their guide, Siddharth Rana, was 25 and came from Uttarkashi. The deaths were felt across three different communities, including a Garhwal household whose loss can be less visible in national coverage than those of visiting trekkers. [1] [8]",
+    "The two women were sisters from Lucknow, aged 29 and 28. Their guide, Siddharth Rana, was 25 and came from Uttarkashi. [1] [8]",
     { heading: "A weather warning that could not reach the trail" },
     "Mayank Garg, deputy director of Gangotri National Park, told The Indian Express that an alert concerning 29 October reached the department on 27 October, after the group had left. He said officials could not contact the trekkers to relay it. On the day the team should have returned, snow and avalanches obstructed their route. [1]",
     "The emergency operations centre subsequently reported that members of the trekking party reached their agency by phone on 30 October and asked for help near Kachchi Dhang. That later contact does not establish that the park department could have reached them when the warning was issued. The sources do not establish precisely who had received each forecast or what decisions the group made before the avalanche. [6]",
@@ -57,14 +57,14 @@ export const kedartal2026: Article = {
       { date: "8–24 Nov", title: "Families await answers", detail: "Four victims return to Bankura on 8 November. Local reporting on 24 November confirms that Ghosh is still missing. [3] [11]" }
     ] },
     "Personnel from the State Disaster Response Force, National Disaster Response Force, Nehru Institute of Mountaineering, forest department and other support teams were involved. The rescue operation had to work around weather interruptions and damaged paths. An improvised helicopter landing area at approximately 4,005 metres helped with transport once conditions allowed. [1] [6] [7]",
-    "The challenges persisted well after the initial avalanche. Snow had accumulated to a depth of more than three metres in parts of the search area, according to district officials. On 6 November, district disaster management officer Shardul Gusain said continuing snowfall and the depth of the snow had made further searching impractical at that point. The decision was a suspension, not confirmation that the remaining person had been found. [2]",
+    "On 6 November, district disaster management officer Shardul Gusain said that snow more than three metres deep in parts of the search area had made further searching impractical. The search was suspended. [2]",
     { heading: "Questions of responsibility" },
     "Atul Verma, the brother of Deepika and Vartika, publicly questioned why the trip proceeded and whether the agency’s communication with their family and the guide’s experience were adequate. He alleged negligence. These were allegations made by a bereaved relative and reported by the press, not findings of an investigation. [8]",
-    "We have not located an official conclusion establishing negligence or a published response from the operator addressing those specific allegations. The available reporting also does not establish what caused the particular avalanche to release. It would be premature to infer either individual culpability or that any single precaution would certainly have prevented the deaths.",
+    "No official conclusion establishing negligence, or a published response from the operator addressing the allegations, was located for this article. The precise trigger of the avalanche also remains unconfirmed.",
     { heading: "Kedartal: a lake above the Gangotri valley" },
     { image: "/images/gangotri-temple-2013.webp", alt: "White Gangotri Temple and its courtyard with pilgrims, beneath forested mountain slopes.", caption: "Gangotri Temple, Uttarakhand, June 2013." },
     "Kedartal takes its name from Kedar, a name of Lord Shiva. It lies above 4,700 metres in Gangotri National Park, surrounded by Thalay Sagar, Bhrigupanth, the Jogin peaks and other high summits. Gangotri, the trailhead, is one of the four sacred destinations in Uttarakhand’s Char Dham pilgrimage. The high lake is a separate, demanding wilderness destination, not an ordinary extension of the temple visit. [4]",
-    "The route moves from the forested valley through terrain named for the Himalayan birch, or bhoj, to open alpine grazing grounds and the glacial basin. That transition is important: while the lower valley may still be accessible, the exposed upper slopes can hold very different conditions.",
+    "The route ascends from forest named for the Himalayan birch, or bhoj, through alpine grazing grounds to the glacial basin. Conditions can differ substantially between Gangotri and the exposed upper trail.",
     { heading: "From Gangotri to the lake" },
     { routeTitle: "Gangotri · Kedartal", routeEyebrow: "Elevation profile", route: [
       { label: "Gangotri", level: "About 3,100 m", detail: "Pilgrimage town and trailhead." },
@@ -79,7 +79,7 @@ export const kedartal2026: Article = {
       ["Kedar Kharak to the lake", "3 km each way", "About 3 hours each way"],
       ["Kedar Kharak to Gangotri", "About 14 km", "8–9 hours"]
     ] },
-    "These figures come from the state tourism itinerary’s detailed stage descriptions rather than its shorter headings, which give different distances. They are not a recommended schedule. The published itinerary separates the route into four walking stages, including a return from the lake to Kedar Kharak before the final descent. The actual pace must depend on acclimatisation, terrain and conditions. [12]",
+    "The table follows the detailed stage distances in the state tourism itinerary, which differ from the distances in its shorter headings. It lists four walking stages, including a descent from the lake to Kedar Kharak before the final return to Gangotri. These are published route details, not a recommended timetable. [12]",
     "The difference in height between Gangotri and the lake is around 1,600 metres. Even without climbing a summit, such a gain exposes trekkers to altitude-related illness and increasing weather exposure. The UIAA medical commission emphasises the importance of a conservative ascent profile rather than rapid gains in sleeping altitude. [13]",
     { heading: "When a trail becomes inaccessible" },
     "The forest department had already suspended trekking routes in the national park following damaging rain and snow in late September. After the October disaster, the Uttarkashi Forest Division reportedly stopped issuing permits for treks at 4,000 metres and above pending improved conditions. A 1 December report also recorded the seasonal closure of the Kedartal, Gartang Gali and Gaumukh–Tapovan entrances for winter. These are dated restrictions, not a guarantee of future reopening or access. [9] [14] [15]",
@@ -93,9 +93,9 @@ export const kedartal2026: Article = {
       "What legally permitted communication or tracking equipment is available, and does the travel insurance cover rescue at the planned elevations?"
     ] },
     "These are planning considerations, not an assessment that the Kedartal route is safe today or a substitute for local professional advice. [13] [16]",
-    { heading: "The human cost of a delayed message" },
-    "Kedartal illustrates why emergency communication should be considered before entering remote terrain, not only after a party is overdue. An alert has limited protective value if there is no way to transmit it to the people who must decide whether to continue or turn back.",
-    "The families in Bankura, Lucknow and Uttarkashi have already experienced the consequences of this tragedy. For Ratan Ghosh’s family, the last verified follow-up offered no closure. Respecting that uncertainty matters as much as explaining the mountain terrain and the rescue effort.",
+    { heading: "The unresolved search", anchor: "the-human-cost-of-a-delayed-message" },
+    "The warning issued after the group left Gangotri illustrates a specific difficulty in remote trekking: getting a weather message to people beyond mobile coverage.",
+    "The most recent follow-up reviewed for this article, published on 24 November, still recorded Ratan Ghosh as missing.",
     { heading: "Related reading" },
     { list: [
       { text: "Gangapurna: the search for two Japanese climbers", href: "/articles/gangapurna-west-japanese-climbers-die" },

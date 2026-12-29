@@ -17,7 +17,7 @@ export const nandaDeviEast2019: Article = {
   body: [
     "In May 2019, an international climbing expedition led by British mountain guide Martin Moran left Munsiyari in Uttarakhand for Nanda Devi East. The expedition divided into two groups in the mountains. Moran and seven companions went to climb a neighbouring unnamed peak as part of their preparations. They never returned. [1] [2]",
     "An avalanche on 26 May claimed the lives of all eight climbers, according to the Alpine Journal's subsequent record of the season. An extensive search followed, and seven of the climbers were eventually recovered by Indian rescue personnel. Moran was the only member of the group whose remains were not recovered when the search ended. [1] [3] [4]",
-    "Although the disaster is widely remembered as the Nanda Devi East tragedy, it occurred on a different summit. Understanding that distinction is essential to understanding both the expedition's intentions and the difficulty of the recovery operation.",
+    "The avalanche occurred on an unnamed mountain, not on the 7,434-metre summit of Nanda Devi East itself.",
     { facts: [
       { label: "Main objective", value: "Nanda Devi East (Sunanda Devi), 7,434 m" },
       { label: "Accident location", value: "Unnamed Peak 6477, 6,477 m" },
@@ -40,7 +40,6 @@ export const nandaDeviEast2019: Article = {
     "During the winter of 1984–85 he and Joy completed the first continuous winter round of Scotland's Munros. He qualified as a mountain guide in 1985 and, with his wife Joy, established a guiding business in the northwestern Scottish Highlands. He helped develop adventurous guided expeditions in the Indian Himalaya at a time when many commercial operations were oriented towards a handful of established objectives. [7] [8]",
     "His interest in Kumaon went far beyond the 2019 expedition. On 9 June 2009, Moran and his team achieved the first ascent of Changuch, a 6,322-metre mountain in the Nanda Devi region; their attempt on Nanda Devi East that season had been unsuccessful. In 2015 he returned with Mark Thomas to explore the eastern peak's unclimbed northeast ridge. They reached approximately 6,865 metres before turning back. His own articles in the Himalayan Journal preserve the details of these expeditions. [6] [8] [9]",
     "Moran had also pioneered routes around Adi Kailash and Nanda Kot, and had volunteered with the Torridon Mountain Rescue Team in Scotland. [7]",
-    "The 2019 expedition therefore represented another chapter in a long association with Uttarakhand. Moran was not encountering the difficulties of this region for the first time. Nor did his familiarity with the mountains eliminate their objective hazards.",
     { heading: "The expedition leaves Munsiyari" },
     { image: "/images/munsiyari-hillside-2019.webp", alt: "Green terraced fields and scattered houses on a hillside in Munsiyari, Uttarakhand.", caption: "Terraced hillsides in Munsiyari, Pithoragarh district, 16 July 2019." },
     "The international expedition departed from Munsiyari on 13 May. Its principal objective was Nanda Devi East. As the climbing programme progressed, the party split. Mark Thomas and other members worked on preparations for the southeastern ridge of Nanda Devi East, while Moran's group intended to attempt the unclimbed Peak 6477. [1] [2]",
@@ -57,7 +56,7 @@ export const nandaDeviEast2019: Article = {
       { name: "Ronald Beimel", role: "United States", detail: "One of the two American members of the group." },
       { name: "Anthony Sudekum", role: "United States", detail: "The other American member of the group climbing Peak 6477." }
     ] },
-    "The later identification of the recovered climbers and the Alpine Journal's report establish their names; some early news reports contained errors in spelling. Chetan Pandey's death was also a loss for Uttarakhand's own mountaineering community. It is important that the story of this expedition remember all eight people, not only its best-known guide. [1] [4] [11] [12]",
+    "The names below follow the later identification reports and the Alpine Journal. Earlier coverage contained several spelling discrepancies. [1] [4] [11] [12]",
     { heading: "From missing climbers to Operation Daredevils" },
     { timeline: [
       { date: "13 May", title: "Departure from Munsiyari", detail: "The international expedition begins its approach in Pithoragarh district. [2]" },
@@ -71,18 +70,17 @@ export const nandaDeviEast2019: Article = {
       { date: "3 July", title: "Airlift completed", detail: "The remains are brought to Pithoragarh and transferred for identification. [3] [14]" },
       { date: "12 July", title: "Search called off", detail: "Moran’s family confirms the search has ended in difficult weather; his remains had not been recovered. [15]" }
     ] },
-    "The discovery from the air was only the beginning of the recovery. Search aircraft could survey the terrain but could not safely execute a recovery at the site. The Indian authorities consequently turned to a prolonged mountaineering operation on the ground.",
+    "Aircraft located evidence of the avalanche, but the terrain prevented an immediate recovery from the air.",
     "ITBP's own account identifies Second-in-Command Ratan Singh Sonal as the leader of the 15-member recovery team. The force records roughly 20 days of field effort, with adverse weather, snow hazards and altitude complicating every stage. The members reached the area where the climbers lay at around 5,790 metres. [3]",
-    "Their task was not merely to reach the site. They had to bring seven people down with care and dignity, through terrain in which a rescue party could itself be placed in danger. They lowered them to a camp where helicopters could operate. The airlift to Munsiyari and onward to Pithoragarh on 3 July marked the end of that part of the operation. [3] [14]",
-    "A recovery of this scale depends on more than the personnel who reach the highest point. The Indian Air Force, district administration and supporting search organisations had different responsibilities, from reconnaissance and transport to coordinating identification and communication with families. The logistical constraints of working in remote valleys were inseparable from the climbing challenge.",
-    { heading: "What the evidence establishes — and what it does not" },
+    "The team lowered the recovered climbers to a camp accessible to helicopters. They were flown to Munsiyari and then Pithoragarh on 3 July. [3] [14]",
+    "The Indian Air Force, district administration and search organisations provided reconnaissance, transport and logistical support, as well as coordinating identification and communication with relatives.",
+    { heading: "The avalanche footage and expedition permission", anchor: "what-the-evidence-establishes-and-what-it-does-not" },
     "A memory card recovered during the ground mission contained footage of the climbers before the accident. ITBP released an extract in July 2019. The recording helped establish that the group was climbing on the unnamed peak, but it was not a complete explanation of the avalanche's mechanics. No footage of the accident is reproduced here. [16]",
     "A second question concerned the expedition's approved objective. Early coverage reported questions about whether a separate peak attempt was within the scope of the original permission. Thomas's account explained the climb as acclimatisation and training. The available reporting does not establish a definitive regulatory ruling or demonstrate that the decision itself caused the avalanche. [2]",
-    "The historical record is clear about the broad sequence: a planned attempt on a nearby peak, loss of communication, evidence of an avalanche, and a difficult recovery. It does not provide a complete reconstruction of the snowpack, precise avalanche trigger or each climber's decisions. Those uncertainties matter when discussing responsibility. A tragedy is not proof, by itself, of negligence.",
-    { heading: "The lasting legacy of 2019" },
+    "No published reconstruction establishes the precise trigger of the avalanche, the snowpack conditions or the decisions made by each climber. The fact that an avalanche occurred does not in itself establish negligence.",
+    { heading: "Later ascents and memorial initiatives", anchor: "the-lasting-legacy-of-2019" },
     "The rest of that anniversary season brought successful ascents of Nanda Devi East by a Polish party in June and an Indian party in September. Those achievements belonged to different expeditions; they did not alter the outcome of Moran's climb. [1]",
     "In 2021 the Moran family established the Martin Moran Foundation, which provides young people facing barriers to mountain adventure with opportunities to gain outdoor experience. At the University of York, a fieldwork bursary in Richard Payne's name continues his interest in making scientific fieldwork accessible to students. [11] [17]",
-    "The tragedy remains a significant event in the climbing history of Kumaon. It is also a story about the often overlooked work of Indian high-altitude search and recovery teams, and the obligations owed to people and families long after an expedition has ended.",
     { heading: "Sources and further reading" },
     { references: [
       { id: 1, title: "Timothy Elson — India 2019 (Alpine Journal, 2020), p. 212", url: "https://www.alpinejournal.org.uk/Contents/Contents_2020_files/AJ%202020%20Vol%20124%20206-214%20Elson%20India.pdf#page=6", description: "Season record identifying Peak 6477, date, climbers, search and other 2019 ascents." },

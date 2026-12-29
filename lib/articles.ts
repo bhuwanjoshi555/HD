@@ -18,7 +18,7 @@ import { kedartal2026 } from "./kedartal-2026";
 
 export type Block =
   | string
-  | { heading: string }
+  | { heading: string; anchor?: string }
   | { image: string; alt: string; caption: string; variant?: "artifact" | "portrait" }
   | { facts: { label: string; value: string; note?: string }[]; note?: string }
   | { timeline: { date: string; title: string; detail: string }[] }

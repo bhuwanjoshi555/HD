@@ -17,7 +17,7 @@ export const gangapurna2026: Article = {
   imageCaption: "Gangapurna and its glacier, November 2015 (file photo).",
   body: [
     "Two Japanese mountaineers who disappeared in Nepal’s Annapurna massif in October 2026 were found dead after a multi-day search. Hidesuke Taneishi, 40, and Tetsu Hashimoto, 25, had been out of contact since the night of 15 October, when they were reported to be at roughly 7,050 metres. [1] [2]",
-    "Their expedition had a permit for Gangapurna West, a rarely attempted summit with no confirmed first ascent in the Himalayan Database. But a rescuer later reported evidence suggesting they had climbed the higher, neighbouring Gangapurna instead. That distinction matters when reconstructing what happened; the precise route and cause of the accident remain unresolved. [3] [4] [5]",
+    "The expedition held a Gangapurna West permit. A member of the recovery team later reported evidence suggesting the climbers had attempted the higher main Gangapurna instead. Their precise route and the cause of the accident remain uncertain. [3] [4] [5]",
     { facts: [
       { label: "Climbers", value: "Hidesuke Taneishi and Tetsu Hashimoto" },
       { label: "Permitted objective", value: "Gangapurna West · 7,140 m" },
@@ -31,8 +31,8 @@ export const gangapurna2026: Article = {
     "The pair began their climb on 10 October. Reporting in Japan said their Nepali guide accompanied them only as far as about 4,900 metres. The climbing team continued higher, and the last reported communication came five days later. They had been expected back by 18 October. [1] [2] [14]",
     { heading: "Who were Taneishi and Hashimoto?" },
     "Taneishi had already made a notable contribution to Himalayan exploration. In 2024, he and Hiroki Yamamoto completed a first ascent of the north face of Pholesobi, a peak of approximately 6,650 metres in the Kangchenjunga Himal. Their success followed an unsuccessful attempt the previous year. Taneishi later described their experiences in the American Alpine Journal, providing a rare firsthand account of the project. [7]",
-    "The Pholesobi climb was included in the 2025 Piolets d’Or list of significant ascents. It was recognition of a difficult new climb rather than a claim to an award. [8]",
-    "Less biographical information about Hashimoto is available in the published sources reviewed for this article. His age and participation in the expedition are confirmed by Japanese reporting; we have not inferred his previous climbing experience from the absence of a public record. Japanese reports identify the men as 種石英典 and 橋本哲, supporting the romanised names used here. [6]",
+    "The Pholesobi ascent appeared on the 2025 Piolets d’Or list of significant ascents. [8]",
+    "Japanese reports give Hashimoto’s age and identify the men as 種石英典 and 橋本哲. They provide less detail about Hashimoto’s previous climbs. [6]",
     { heading: "Eight days from the last contact to the recovery" },
     { timeline: [
       { date: "10 Oct", title: "Climb begins", detail: "The Japanese pair sets out in the Gangapurna area. [1]" },
@@ -44,7 +44,7 @@ export const gangapurna2026: Article = {
     { heading: "Searching the mountain from Manang" },
     { image: "/images/manang-village-2006.webp", alt: "Manang village clustered on a rocky terrace beneath steep slopes and patchwork fields.", caption: "Manang village, Nepal, September 2006." },
     "Manang, on the northern side of the Annapurna massif, became a base for the search. Helicopter reconnaissance initially failed to locate the climbers. The search involved Altitude Air pilot Sobit Gauchan, drone operator and climber Manish Maharjan, and mountain guide Pasang Rinzee Sherpa. [9] [10]",
-    "Aerial searches can cover large areas of steep ground, while drones can examine features that are difficult to assess from a helicopter. But identifying a small object on a vast glacier or snow-covered slope is not the same as establishing exactly where an accident occurred. Evidence found on the surface can also lie far from a climber’s original position.",
+    "Helicopters surveyed the mountain while drones examined areas hidden from aerial view. Objects found on the snow could not establish exactly where the accident took place.",
     "The search teams located expedition equipment before finding the two men. Reports placed the recovery area on the southern side of the mountain, at roughly 6,200–6,300 metres. The Kathmandu Post reported that their remains were taken to Tribhuvan University Teaching Hospital in Kathmandu. The expedition organiser, Cosmo Adventure, worked with the relevant authorities and Japanese Embassy. [1] [4] [9]",
     { heading: "Gangapurna or Gangapurna West?" },
     "These are distinct summits, separated in elevation by 315 metres. Confusing the two can change both the history of a proposed first ascent and the interpretation of the expedition route.",
@@ -57,14 +57,13 @@ export const gangapurna2026: Article = {
     ] },
     "The first ascent of Gangapurna was made by a West German–Nepali expedition on 6 May 1965. The Himalayan Database records six summit climbers, among them Günter Hauser, Ang Temba Sherpa and Phu Dorje Sherpa. A Japanese expedition subsequently climbed the west ridge from the south in 1971. [11]",
     "Gangapurna West has its own climbing history. In 2016, a Korean team approached its summit but turned back before reaching the highest point. The same expedition subsequently climbed a new line on the south face of the main Gangapurna, earning recognition at the 2017 Piolets d’Or. In 2017, an Italian team attempting the west summit's north face also withdrew amid difficult snow and avalanche conditions. [12] [13]",
-    "The Himalayan Database's December 2026 listing continues to mark the first-ascent status of Gangapurna West as uncertain. That is why this article describes the intended objective as a possible first ascent rather than asserting that nobody has ever stood on its summit. [5]",
-    { heading: "What the evidence does—and does not—establish" },
+    "The Himalayan Database’s December 2026 listing still records the first-ascent status of Gangapurna West as uncertain. [5]",
+    { heading: "The conflicting reports about their route", anchor: "what-the-evidence-does-and-does-not-establish" },
     "In the initial coverage, the location was widely described as Gangapurna West, reflecting the announced expedition and its permit. After the search, Pasang Rinzee Sherpa told The Tourism Times that drone observations suggested the climbers had actually followed the normal route of the main Gangapurna from the north. [3] [4]",
     "The rescue team considered the possibility of an ice or snow slab collapse and a substantial fall. This is a reported interpretation from the search, not an independently confirmed accident investigation. The published accounts do not establish whether the climbers reached either summit, their precise movements after the last communication, or the definitive trigger of the accident. The route discrepancy alone does not justify assigning blame. [4] [9]",
-    { heading: "What alpine style means here" },
+    { heading: "The team’s planned climbing style", anchor: "what-alpine-style-means-here" },
     "Alpine style is a way of attempting a mountain with a small team carrying its own climbing and bivouac equipment, rather than relying on a large network of stocked camps, repeated load carries and fixed ropes. It does not guarantee that every expedition uses exactly the same methods.",
     "The approach can make exploration of remote faces and ridges possible with fewer resources. On unfamiliar terrain, however, the team must make decisions without the infrastructure found on popular mountains. A rescue can be particularly difficult when nobody else is following the same route.",
-    "These are general considerations, not an explanation for the deaths of Taneishi and Hashimoto. Their expedition deserves to be understood through its actual objective and the evidence available, rather than through assumptions about the risks they chose to take.",
     { heading: "Related reading" },
     { list: [
       { text: "Annapurna 1950: the first eight-thousander", href: "/articles/annapurna-1950-first-8000er" }

@@ -16,7 +16,7 @@ export const annapurna1950: Article = {
   imageCaption: "Annapurna I viewed from Annapurna Base Camp, November 2015.",
   body: [
     "On the afternoon of 3 June 1950, Maurice Herzog and Louis Lachenal reached the highest point of Annapurna I in central Nepal. At approximately 8,091 metres, it was higher than any mountain whose ascent had been confirmed. No one was known to have reached the summit of an 8,000-metre peak before that day. The French climbers had reached the summit without supplemental oxygen, on a mountain whose approaches they had been struggling to understand only weeks earlier. [1] [2] [3]",
-    "Their achievement opened a new chapter in Himalayan climbing. But the summit is only half of this story. The expedition's survival depended on a network of climbers, Sherpas, porters and a doctor who faced an exhausting retreat through a landscape transformed by snow and the approaching monsoon. The human cost of the first eight-thousander would remain inseparable from its celebration.",
+    "The descent was almost disastrous. Both summit climbers suffered severe frostbite; their companions, the Sherpas, porters and expedition doctor had to get them off the mountain before the monsoon closed in.",
     { facts: [
       { label: "Summit date", value: "3 June 1950" },
       { label: "Summit time (local)", value: "About 2 p.m." },
@@ -31,7 +31,7 @@ export const annapurna1950: Article = {
     { heading: "Before Annapurna: the eight-thousand-metre frontier" },
     "In the first half of the twentieth century, climbers had made remarkable progress in the Himalaya without reaching the summit of an eight-thousander. In 1936, H. W. Tilman and Noel Odell climbed Nanda Devi in the Garhwal Himalaya. Its summit, at about 7,816 metres, remained the accepted high-point record for a completed ascent for fourteen years. [4]",
     "The French had their own history of Himalayan exploration, including an expedition to the Karakoram in 1936. After the Second World War, Lucien Devies and the French Himalayan Committee sought a new opportunity. Nepal granted permission to attempt Dhaulagiri or Annapurna, two giant mountains separated by the Kali Gandaki valley. Herzog was appointed leader, and his team included some of the strongest Alpinists of the period. [1] [5]",
-    "The expedition was conceived as deliberately mobile by the standards of its time. Large stocks of supplies still had to be transported over long distances on foot, but the climbing party intended to spend as little time as possible at the higher camps. This approach would influence both its success and the risks that accompanied it.",
+    "The expedition intended to move quickly by the standards of the time. Supplies still had to be carried long distances on foot, but Herzog planned to minimise the time climbers spent at high camps.",
     { timeline: [
       { date: "1936", title: "The Himalayan high-point record", detail: "Tilman and Odell summit Nanda Devi; the record holds until Annapurna. [4]" },
       { date: "Mar 1950", title: "Departure for the Himalaya", detail: "The French expedition leaves Paris and travels to Nepal via India. [1]" },
@@ -44,8 +44,8 @@ export const annapurna1950: Article = {
       { date: "June 1950", title: "Evacuation from the mountains", detail: "The expedition's high-altitude team and porters transport the injured climbers towards the lowlands. [2]" },
       { date: "1951–52", title: "The climb becomes a global story", detail: "Herzog's expedition account appears in French and English editions, bringing the Himalaya to a mass readership. [7]" }
     ] },
-    { heading: "The people behind the first eight-thousander" },
-    "The French expedition numbered nine French members alongside a Sherpa team and the local porters who made the journey into the mountains possible. The skills were complementary: exploration, technical climbing, photography, organisation and medicine. The names on the summit record tell us who reached the top, but not who made the ascent and retreat possible. [1] [5] [6]",
+    { heading: "The French party and its Sherpa team", anchor: "the-people-behind-the-first-eight-thousander" },
+    "There were nine French members, a Sherpa team and local porters. The party included climbers, a doctor and a photographer, with responsibilities for reconnaissance, transport and the ascent. [1] [5] [6]",
     { profiles: [
       { name: "Maurice Herzog", role: "Expedition leader · Summit climber", detail: "A French amateur Alpinist and wartime Resistance veteran, he led the reconnaissance and made the summit bid. His subsequent account brought the climb to international attention. [7]" },
       { name: "Louis Lachenal", role: "Professional mountain guide · Summit climber", detail: "An exceptionally accomplished Alpine climber, Lachenal shared the first ascent. His own published journals offer a valuable perspective on the summit decision and the risks involved. [8] [9]" },
@@ -57,10 +57,10 @@ export const annapurna1950: Article = {
       { name: "Jacques Oudot", role: "Expedition physician", detail: "The doctor treated serious cold injuries during the evacuation, far from the facilities of an ordinary hospital. [1] [2]" },
       { name: "Marcel Ichac & Francis de Noyelle", role: "Documentation · Liaison", detail: "Ichac documented the expedition, while de Noyelle helped coordinate its administrative, transport and communications needs. [5] [6]" }
     ] },
-    { heading: "Finding a mountain before climbing it" },
+    { heading: "Reconnaissance from Tukuche", anchor: "finding-a-mountain-before-climbing-it" },
     { image: "/images/tukche-kali-gandaki-2017.webp", alt: "Fields, steep valley walls and distant Himalayan mountains near Tukuche.", caption: "Tukuche in the Kali Gandaki valley, December 2017." },
-    "The distinction between a map and a mountain became starkly apparent in the spring of 1950. Tukuche offered a base for exploring both massifs, but the available maps could not answer the questions that mattered most: which valley led to the face, how the glaciers connected, and whether a retreat could be made in bad weather. Local knowledge and logistical assistance mattered at every stage.",
-    "Dhaulagiri was the more ambitious objective by elevation, rising west of the Kali Gandaki. Reconnaissance parties spent weeks examining its approaches and ridges. Even a promising line looked too demanding within the short remaining pre-monsoon season. The decision to turn east to Annapurna in mid-May was not a retreat from mountaineering ambition; it was an attempt to make the most of a rapidly closing opportunity. [1] [2]",
+    "The expedition established itself at Tukuche in the Kali Gandaki valley. The maps available in 1950 gave little detail of the glaciers and approaches to either mountain. Reconnaissance parties had to find out which valleys led to usable climbing routes.",
+    "Dhaulagiri, on the western side of the Kali Gandaki, was the higher objective. After several weeks of reconnaissance, the French decided the routes they had examined were too demanding for the time left before the monsoon. In mid-May they turned to Annapurna. [1] [2]",
     { image: "/images/dhaulagiri-muktinath-2018.webp", alt: "The snow-covered Dhaulagiri Himal rising above brown hills near Muktinath.", caption: "Dhaulagiri Himal viewed from Muktinath, May 2018.", variant: "portrait" },
     "The party crossed the Nilgiri region into the Miristi Khola valley, negotiating difficult gorges, rivers and rough glacial ground. Their first efforts up a north-west spur brought them to nearly 6,000 metres, but the climbing was demanding and offered limited prospects for moving heavy loads. A reconnaissance towards the north face revealed a more practical, though still seriously hazardous, passage. Herzog recorded that Sarki delivered the urgent request for more supplies to Tukuche in about a day and a half, on a journey estimated to take four days. [1] [2]",
     { heading: "The 1950 route: north face and the Sickle" },
@@ -76,7 +76,7 @@ export const annapurna1950: Article = {
       { label: "Camp V", level: "≈ 7,400 m", detail: "Final summit camp established on 2 June." },
       { label: "Summit", level: "8,091 m", detail: "First ascent by Herzog and Lachenal on 3 June 1950." }
     ], note: "Historical sequence only; schematic is not to scale and is not a modern navigation guide. Camp heights are approximate expedition-era estimates; the summit value is the modern commonly listed elevation. [1] [2] [3]" },
-    "This system required more than pushing a tent higher on the mountain. Equipment had to reach each camp, climbers had to return to support the next effort, and the route had to remain usable under changing snow conditions. Terray, Rébuffat, Couzy, Schatz and the Sherpa climbers all helped create the opportunity from which the final pair benefited. [1] [2]",
+    "Terray, Rébuffat, Couzy, Schatz and the Sherpa climbers helped prepare the route and stock the camps. Men carrying supplies had to make repeated journeys on the same ground, which would also be needed for the descent. [1] [2]",
     { heading: "3 June: the summit and the cost of staying high" },
     "By 2 June, Herzog and Lachenal were established at Camp V. Ang Tharkay and Ang Dawa had helped move supplies upwards and returned to the lower camp rather than joining the final ascent. The two French climbers spent a cold and difficult night in a small tent, then set off at dawn without supplemental oxygen. [1]",
     "At such heights, working even at a slow pace demands extraordinary effort. Lachenal was increasingly concerned about the loss of sensation in his feet. His account of the climb, published subsequently, makes clear that the possibility of retreat mattered to him. The pair nevertheless continued through the final snow slopes and reached the summit in the early afternoon. [7] [8] [9]",
@@ -85,13 +85,13 @@ export const annapurna1950: Article = {
     { heading: "The descent: the expedition that saved its own climbers" },
     "On 4 June, the four men tried to descend in worsening visibility. They could not find the intended camp and had to spend the night inside a crevasse. Snow covered the entrance and buried equipment. By the following morning, Terray and Rébuffat were suffering from snow blindness, while Herzog and Lachenal were weakened by frostbite and exhaustion. [1] [2]",
     "The arrival of Marcel Schatz, searching the upper mountain, finally helped reconnect them with the rest of the expedition. Further down, fresh snow gave way and swept members of the descending group. With assistance from the Sherpas, they eventually reached Camp II, where Jacques Oudot could begin treating the injured climbers. [2]",
-    "The rescue did not end at base camp. Severe injuries meant that the summit pair could not simply walk out. Climbers and porters improvised transport across the difficult approaches, racing the rising rivers and the rains of the monsoon. It was one thing to reach Annapurna's summit; returning the entire expedition to safety demanded a separate and equally collective effort.",
-    "Herzog eventually lost his fingers and toes to frostbite, and Lachenal lost his toes. Those injuries became enduring reminders of the limits of high-altitude clothing, treatment and evacuation in the expedition's era. Both survived, but the physical consequences lasted far beyond the public celebrations. [7]",
+    "Getting the injured men to base camp did not end the rescue. Neither could walk out unaided. The expedition improvised transport and brought them down over difficult trails as the monsoon rains and rising rivers complicated the journey.",
+    "Herzog lost his fingers and toes to frostbite, while Lachenal lost his toes. Both survived and returned from Nepal with permanent injuries. [7]",
     { heading: "Why the expedition succeeded — and why the descent nearly failed" },
-    "The expedition's rapid strategy reduced the time spent near the limit of human endurance. Reconnaissance work and the movement of loads also gave the team some adaptation to altitude. Yet a short climbing schedule left little margin when the weather changed. The final days showed that reaching a summit and retaining the physical strength to descend are separate challenges. [1] [2]",
+    "The French strategy was to climb quickly and spend as little time as possible in the highest camps. The weeks spent on reconnaissance and load carrying provided some acclimatisation. But there was little time in reserve when snow and poor visibility forced a much slower descent. [1] [2]",
     "Reduced atmospheric pressure at altitude means less oxygen is available to the body with each breath. Strength, concentration and judgement suffer. Cold, dehydration, fatigue and damaged clothing compound those difficulties. The 1950 climbers worked at the limits of their equipment and understanding, without the communications and forecasting available to later expeditions.",
-    "The Sickle and the glacier gave the team an additional problem: the line that looked most practicable in one set of conditions could become dangerous after snowfall. Annapurna's hazards include exposure to snow avalanches and falling ice, and the 1950 rescue demonstrated how quickly previously travelled terrain could become difficult to recognise. The ability to improvise and help one another mattered as much as the speed of the ascent.",
-    { heading: "Beyond the summit: five details worth remembering" },
+    "Fresh snow on the glacier and in the vicinity of the Sickle made sections of the ascent difficult to recognise during the descent. Even routes previously crossed by the team were exposed to avalanches and falling ice.",
+    { heading: "Five details from the expedition records", anchor: "beyond-the-summit-five-details-worth-remembering" },
     { list: [
       "The team did not travel to Nepal with a single fixed mountain in mind. Dhaulagiri and Annapurna were both permitted objectives; reconnaissance determined which they would attempt.",
       "The first completed 8,000-metre ascent took place without bottled oxygen, three years before the first confirmed ascent of Everest.",
@@ -111,11 +111,10 @@ export const annapurna1950: Article = {
       ["Mountaineering culture", "First ascent of an 8,000-metre peak", "A range of styles, including guided teams and technical alpine ascents"],
       ["Persistent hazard", "Avalanches, icefall, altitude and storms", "The same fundamental objective dangers remain"]
     ] },
-    "Dhaulagiri, which the French had set aside in 1950, was first climbed a decade later by an international expedition led by Max Eiselin. Its summit was reached on 13 May 1960. This is a useful reminder that changing objective is not necessarily failure; it can be a recognition that a mountain demands a different approach and another opportunity. [13]",
-    { heading: "Legacy: a turning point, not simply a conquest" },
+    "Dhaulagiri, abandoned by the French in 1950, remained unclimbed until 13 May 1960, when an international expedition led by Max Eiselin made its first ascent. [13]",
+    { heading: "Herzog, Lachenal and the written record", anchor: "legacy-a-turning-point-not-simply-a-conquest" },
     "Herzog's book Annapurna became an international bestseller. For generations of readers it introduced the geography, scale and uncertainty of Himalayan climbing through a story of discovery and endurance. French institutions celebrated the achievement as a milestone in postwar mountaineering. [5] [7]",
-    "Later publications challenged aspects of the expedition's heroic public narrative, particularly the way the summit decision and Lachenal's role were represented. The achievement itself remains part of accepted mountaineering history; examining the differing accounts gives it depth rather than diminishing it. The first ascent was not the work of a single celebrated figure. [8] [9] [14]",
-    "Three years before Hillary and Tenzing stood on Everest, Annapurna demonstrated that an eight-thousander could be climbed. It also showed that the summit was only one moment in a much longer undertaking. The team that explored the approaches, supplied the route, assisted the injured and carried them out belongs to the history of that achievement just as surely as the two who reached the top.",
+    "The published accounts of Lachenal and other expedition members later challenged the version of events familiar to readers of Herzog’s book, particularly his description of the decision to continue and Lachenal’s part in the climb. [8] [9] [14]",
     { heading: "Sources and further reading" },
     { references: [
       { id: 1, title: "Maurice Herzog — Annapurna, Alpine Journal (1951)", url: "https://www.alpinejournal.org.uk/Contents/Contents_1951_files/AJ58%201951%20155-168%20Herzog%20Annapurna.pdf#page=1", description: "Primary expedition narrative, route chronology and approximate camp elevations." },

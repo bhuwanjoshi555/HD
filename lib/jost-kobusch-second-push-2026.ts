@@ -36,17 +36,17 @@ export const jostKobuschSecondPush2026: Article = {
       ["6:42 p.m.", "5,721 m", "Reached Camp I"],
       ["7:42 p.m.", "5,921 m", "Last recorded satellite fix"]
     ] },
-    "Times and elevations are tracker readings from 29 December, rather than independently surveyed camp heights. The final two satellite records are separated by an hour and show an elevation gain of 200 metres. They do not establish his route choices, whether he continued climbing later or where he pitched his tent. [1]",
+    "The readings are from the public tracker. Its final two fixes on 29 December, an hour apart, showed 200 metres of elevation gain. They do not establish where Kobusch later camped. [1]",
     { heading: "Back on Everest after the Christmas retreat" },
     { image: "/images/jost-kobusch-2017.webp", alt: "German mountaineer Jost Kobusch sitting inside a yellow tent.", caption: "Jost Kobusch inside a tent, 12 September 2017 (file photo)." },
     "During his first December push, Kobusch reached Camp II near Lho La on 24 December. When his equipment failed, he decided against continuing higher with the damaged pack. He descended on Christmas Day and spent the following days recovering and arranging a replacement. His latest departure marks the continuation of the same winter expedition rather than the start of a separate expedition. [2] [3]",
-    "The distinction matters for interpreting the new altitude. At 5,921 metres, he has not yet exceeded the approximately 6,000 metres he reached during the previous push, let alone his personal Everest high point of 7,537 metres, reported in December 2024. [3] [4]",
+    "At 5,921 metres he was still below the roughly 6,000 metres recorded during his previous push and his reported 2024 high point of 7,537 metres. [3] [4]",
     { list: [
       { text: "Read our earlier report: Broken Backpack Sends Jost Kobusch Down From Everest’s West Ridge", href: "/articles/jost-kobusch-everest-west-ridge-backpack" }
     ] },
-    { heading: "What comes next on the West Ridge?" },
+    { heading: "The next update from the West Ridge", anchor: "what-comes-next-on-the-west-ridge" },
     "Kobusch is attempting Everest in winter by the West Ridge, alone above base camp and without bottled oxygen. No successful winter summit has been recorded via this route. His approach has involved successive climbs and periods of recovery rather than a fixed summit timetable. [2] [5]",
-    "The next milestones to watch are a confirmed return to Camp II and any progress beyond the maximum elevation reached during his initial push. Neither a higher GPS reading nor proximity to a camp marker by itself confirms arrival at a particular location. His further progress will depend on conditions and his own assessment of the climb.",
+    "The next update may confirm a return to Camp II near the Lho La. At the time of publication, no arrival there had been confirmed.",
     { list: [
       { text: "Follow the official satellite tracker on Summit.day", href: "https://summit.day/@jost" }
     ] },

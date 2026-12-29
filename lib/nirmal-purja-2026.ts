@@ -18,7 +18,6 @@ export const nirmalPurja2026: Article = {
   body: [
     "Nirmal Purja, the Nepal-born British mountaineer whose pursuit of the fourteen eight-thousanders brought a new audience to high-altitude climbing, died on Broad Peak in Pakistan’s Karakoram in July 2026. He was 43. Nine other climbers died in the same avalanche, including experienced guides and mountaineers from several countries.",
     "On 1 August, Purja’s expedition company, Elite Exped, confirmed his death. The news followed two days of uncertainty on a mountain where deteriorating conditions complicated the search. Bringing the climbers home would require a separate effort that continued well into August. [1] [2]",
-    "For many readers, Purja was the name they recognised first. But the loss of all ten climbers deserves attention, as does the work of the Pakistani and Nepali teams who went back onto Broad Peak to recover them.",
     { facts: [
       { label: "Avalanche date", value: "30 July 2026" },
       { label: "Location", value: "Broad Peak · Karakoram" },
@@ -30,8 +29,8 @@ export const nirmalPurja2026: Article = {
     { heading: "What happened on Broad Peak" },
     { image: "/images/broad-peak-gasherbrum-2010.webp", alt: "Broad Peak and Gasherbrum IV photographed during a trek towards K2 Base Camp.", caption: "Broad Peak and Gasherbrum IV, Karakoram, June 2010 (file photo)." },
     "The avalanche struck climbers on the normal route between Camp II and Camp III on 30 July. Nepal’s Ministry of Foreign Affairs subsequently confirmed that location. ExplorersWeb’s later reconstruction, based on interviews and climbing-tracker information, placed the group near 6,600 metres. Published estimates of the time and elevation varied in the first reports. [3] [4]",
-    "The later account examined the possibility of falling ice or snow initiating the slide, but this was not an independently established finding. An avalanche on such terrain can separate climbers from their route and leave rescuers with difficult access even after conditions at base camp improve.",
-    "Poor weather, incomplete information and the difficulty of reaching the area complicated the response. Drone reconnaissance and tracking information helped the recovery teams work out where the climbers might be found. Knowing a location, however, was only one part of the problem. Recovery personnel then had to enter exposed terrain and return with the remains. [1] [4] [5]",
+    "A later reconstruction considered falling ice or snow as a possible trigger. No independent investigation in the cited reports confirmed that explanation.",
+    "Poor weather delayed the response. Drones and tracker data helped the recovery teams identify possible search locations, but reaching those sites was a separate challenge. [1] [4] [5]",
     { heading: "The ten climbers" },
     "Nepal’s Ministry of Foreign Affairs and Radio Nepal identified the group. Different reports transliterated some names differently; the list below follows those official and public-service accounts, with commonly reported alternative names where applicable. [3] [6]",
     { table: [
@@ -48,7 +47,7 @@ export const nirmalPurja2026: Article = {
       ["Sarah Mallory Geis", "United States"]
     ] },
     "Several members had remarkable mountaineering careers of their own. Kili Pemba Sherpa had shared the first winter ascent of K2 with Purja in 2021. Nadhira Al Harthy, who worked in education before becoming a prominent mountaineer, became the first Omani woman to climb Everest in 2019 and later climbed K2. Pakistani guide Sohail Sakhi was known for route-fixing, rescue work and advocating for local mountain workers. [7] [8] [9]",
-    "Geis, from San Antonio, Texas, was attempting her first 8,000-metre peak in Pakistan. Their lives and climbing careers were distinct, even though they shared an objective on Broad Peak. [10]",
+    "Geis, from San Antonio, Texas, was attempting her first eight-thousander in Pakistan. [10]",
     { heading: "The search and recovery" },
     { timeline: [
       { date: "30 Jul", title: "Avalanche on Broad Peak", detail: "Contact with the climbers is lost. [1] [3]" },
@@ -62,8 +61,8 @@ export const nirmalPurja2026: Article = {
     "Later reporting contains a discrepancy: Associated Press described Geis as the last missing climber on 21 August, whereas Dawn reported that the search for Nawang Thindu Sherpa was continuing. We have not found a reliable subsequent confirmation resolving that difference, so we do not claim that all ten bodies were recovered. [10] [13]",
     { heading: "From the Gurkhas to the highest peaks" },
     "Purja came to major mountaineering comparatively late. His professional biography describes the beginning of his climbing career in 2012, when a trek to Everest Base Camp prompted him to attempt Lobuche East. He had already joined the Gurkhas in 2003 and subsequently served in the British Special Boat Service from 2009. [15]",
-    "By 2016 he had reached Everest’s summit. In 2017 he led a Gurkha expedition to Everest and went on to climb Everest, Lhotse and Makalu in rapid succession. Those achievements pointed towards a new kind of objective: rather than devoting years to a series of individual expeditions, he began to see the world's fourteen highest peaks as a single project. Loughborough University’s alumni profile records this early development of his climbing career. [16]",
-    { heading: "Project Possible: why 2019 changed the conversation" },
+    "By 2016 Purja had summited Everest. In 2017 he led a Gurkha expedition to the mountain and subsequently climbed Everest, Lhotse and Makalu in rapid succession. Loughborough University’s alumni profile records these early years of his climbing career. [16]",
+    { heading: "Project Possible in 2019", anchor: "project-possible-why-2019-changed-the-conversation" },
     "Purja’s most widely known project began on Annapurna in April 2019. It followed an itinerary across Nepal, Pakistan and Tibet, ending on Shishapangma on 29 October. The expedition announced completion of all fourteen peaks in 189 elapsed days, better known as six months and six days. [17] [18]",
     { table: [
       ["Project phase", "2019 objectives"],
@@ -71,7 +70,7 @@ export const nirmalPurja2026: Article = {
       ["July", "Nanga Parbat, Gasherbrum I, Gasherbrum II, K2, Broad Peak"],
       ["September–October", "Cho Oyu, Manaslu, Shishapangma"]
     ] },
-    "This was not conceived as a series of unsupported, oxygen-free climbs. Project Possible relied on a team, supplemental oxygen, available transport and established climbing routes. Its significance lay in attempting a previously extraordinary expedition timetable, and in showing the organisational capacity of Nepali-led teams. Evaluating the achievement requires acknowledging the methods used rather than confusing every kind of climbing record. [17] [18]",
+    "Project Possible used supplemental oxygen, established routes and available transport, with the support of a substantial expedition team. It was an attempt to climb the fourteen peaks in a much shorter period than earlier expeditions. [17] [18]",
     { heading: "The difference between a claimed summit and a verified true summit" },
     "After new research into the precise highest points of several eight-thousanders, Guinness World Records archived a number of earlier records. Purja's 2019 claim was among those affected because his Dhaulagiri and Manaslu ascents did not meet the subsequently adopted true-summit criteria. He returned to both peaks and completed the verified series in October 2021. [19]",
     { table: [
@@ -85,13 +84,11 @@ export const nirmalPurja2026: Article = {
     { heading: "K2 in winter: a shared Nepali achievement" },
     { image: "/images/k2-2006.webp", alt: "The steep, snow-covered faces of K2 viewed beneath a clear blue sky.", caption: "K2, Karakoram, 2006." },
     "On 16 January 2021, ten Nepali mountaineers reached the summit of K2, the first successful winter ascent of the world's second-highest mountain. Climbers from three expeditions had combined their efforts. The American Alpine Journal lists Dawa Temba Sherpa, Dawa Tenjin Sherpa, Kili Pemba Sherpa, Gelje Sherpa, Mingma David Sherpa, Mingma Gyalje Sherpa, Mingma Tenzi Sherpa, Nirmal Purja, Pem Chhiri Sherpa and Sona Sherpa as the summit team. [7]",
-    "The result belongs to all ten people, not solely to the most famous individual. The return of both Purja and Kili Pemba to public attention through the Broad Peak tragedy makes this connection between the two climbs especially poignant.",
+    "Among the ten members of the 2021 team was Kili Pemba Sherpa, who also died on Broad Peak in 2026.",
     { heading: "Broad Peak in the history of the Karakoram" },
     "Broad Peak rises beside K2 near the Godwin-Austen Glacier. Its commonly quoted elevation of 8,051 metres places it twelfth in the world. An Austrian expedition made its first ascent in 1957, when Hermann Buhl, Kurt Diemberger, Markus Schmuck and Fritz Wintersteller reached the summit on 9 June. Diemberger later recorded the expedition in the Himalayan Journal. [22] [23]",
-    "The mountain's established western route made it an objective for subsequent generations, but an established route does not mean a mountain has been made predictably safe. Stable conditions for one ascent cannot guarantee the same conditions during a later climb. The 2026 tragedy is a reminder of the difference between mountaineering experience and control over the mountain.",
-    { heading: "Remembering more than a record" },
-    "Purja helped change how the wider world perceived high-altitude climbing. His 2019 project and the documentary that followed brought Nepali mountaineers into a global conversation that had too often concentrated on famous foreign climbers. His own career also illustrates why climbing records need to be understood in terms of route, style, verification and the people who contribute to an expedition.",
-    "The legacy of Broad Peak belongs equally to the other climbers lost there and to the colleagues who worked to bring them home. A careful account of a mountaineering tragedy should name those people, distinguish known facts from conjecture, and avoid treating the summit record as the only thing that matters.",
+    { heading: "The documentary and its wider audience", anchor: "remembering-more-than-a-record" },
+    "Purja’s 2019 project and the documentary that followed brought international attention to his career and to the role of Nepali mountaineers on the eight-thousanders, whose foreign climbers had long dominated international coverage.",
     { heading: "Related reading" },
     { list: [
       { text: "Annapurna 1950: the first eight-thousander", href: "/articles/annapurna-1950-first-8000er" },

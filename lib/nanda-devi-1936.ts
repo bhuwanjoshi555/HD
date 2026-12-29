@@ -16,7 +16,7 @@ export const nandaDevi1936: Article = {
   imageCaption: "Nanda Devi seen on the way to Auli, Uttarakhand, 10 October 2014.",
   body: [
     "On 29 August 1936, at about three in the afternoon, Harold William 'Bill' Tilman and Noel Ewart Odell reached the main summit of Nanda Devi. They stood roughly 7,816 metres above sea level, on a mountain that had defeated generations of explorers before most of them could even reach its foot. The climbers had not used supplemental oxygen for the ascent. For the next fourteen years, no higher summit would be reached. [1] [3] [8]",
-    "Nanda Devi was not originally the expedition's first choice. Nor was Tilman originally meant to make the first summit bid. The story of this climb is therefore as much about changing plans, the strength of a small team and the geography of Garhwal as it is about the summit itself. It also belongs to Kitar, one of the six Sherpas who travelled with the expedition and did not return home.",
+    "The expedition had originally planned to climb Kangchenjunga, and Tilman had not been chosen for the first summit attempt on Nanda Devi. Six Sherpas accompanied the British and American climbers; one of them, Kitar, died during the expedition.",
     { facts: [
       { label: "Summit date", value: "29 August 1936" },
       { label: "Summit time", value: "About 3 p.m." },
@@ -32,14 +32,14 @@ export const nandaDevi1936: Article = {
     "Nanda Devi stands in present-day Uttarakhand, almost entirely enclosed by a great ring of high ridges. Unlike a mountain with a straightforward valley approach, its principal summit rises within a glacial basin whose natural outlet is the Rishi Ganga. To reach the base from the west, explorers first had to overcome the gorge cut by that river. [2] [7]",
     "The main peak and the lower eastern summit are separate mountaineering objectives. Nanda Devi East, also called Sunanda Devi, rises to approximately 7,434 metres and lies on the eastern boundary of the Sanctuary. Its first ascent would take place in 1939, not 1936. For communities in Kumaon and Garhwal, Nanda Devi also has a significance that far predates recorded mountaineering: the peak is associated with the goddess Nanda. The religious landscape and the climbers' geographical challenge should not be confused with one another. [5] [9]",
     { image: "/images/nanda-devi-map.webp", alt: "Sketch map of the Nanda Devi basin, its enclosing ridges, Rishi Ganga gorge and expedition approaches.", caption: "Nanda Devi Sanctuary and the routes of the 1934 and 1936 expeditions, sketch map published in 2015." },
-    "Seen on the map, the difficulty becomes clearer. The approach was itself a demanding expedition, and it had to remain passable in both directions. A climbing party needed not merely to get through the gorge, but to transport food, fuel, tents and tools, and later bring people and equipment back out. The Sanctuary was at once a place of exceptional beauty and a geographical bottleneck.",
+    "Supplies had to be carried through the Rishi Ganga gorge, then up to the camps inside the Sanctuary. The same passage would be needed for the journey out, making the approach a major part of the expedition.",
     { heading: "The breakthrough of 1934" },
     "Attempts by W. W. Graham in the 1880s, Tom Longstaff in the early twentieth century and Hugh Ruttledge in the 1920s and early 1930s had established how formidable the approaches were. The decisive exploration came in 1934, when Eric Shipton and Tilman worked with three Sherpas, Ang Tharkay, Pasang and Kusang. They reached the Inner Sanctuary via the Rishi Ganga gorge and examined the southern slopes of the main peak. Their expedition was deliberately small, combining geographical exploration with a search for a future climbing line. [4] [7]",
-    "This changed the practical question facing a subsequent expedition. The gorge was still dangerous, but a possible approach and a promising ridge had been identified. The 1936 party could invest its limited time in transport, camps and the actual ascent rather than beginning its search for a route from nothing.",
+    "The 1934 reconnaissance established a possible way through the gorge and identified a ridge worth attempting. Two years later, the climbers could concentrate on moving supplies and finding a route up that ridge.",
     { heading: "From Kangchenjunga to Garhwal" },
     "The 1936 project began as a proposed attempt on Kangchenjunga. When the necessary permission was refused, the British and American members turned to Nanda Devi. Tilman and William Loomis made an advance trip before the monsoon, with Pasang Kikuli and Pasang Phuta, to deposit supplies and check the approach. The main party came together at Ranikhet in July. [1] [2]",
     "This was a collaborative undertaking rather than a conventional expedition organised around a single commanding leader from the outset. Tilman's knowledge of the country gave him a central role. According to Charles Houston's later recollection, the members eventually chose Tilman to lead decisions on the upper mountain. [10]",
-    { heading: "The team behind the summit" },
+    { heading: "Tilman, Odell and their expedition companions", anchor: "the-team-behind-the-summit" },
     { profiles: [
       { name: "H. W. Tilman", role: "British explorer · Summit climber", detail: "His 1934 journey gave the expedition a head start on its approach. He helped organise supplies and later joined Odell on the successful summit bid." },
       { name: "Noel Odell", role: "British geologist · Summit climber", detail: "A veteran of the 1924 Everest expedition, he brought experience of working and climbing at exceptionally high elevations." },
@@ -50,7 +50,7 @@ export const nandaDevi1936: Article = {
       { name: "The Sherpa team", role: "Approach and mountain support", detail: "Pasang Kikuli, Pasang Phuta, Nima Tsering, Da Namgyal, Kitar and Nuri. Spellings vary in the contemporary accounts; all six are named in Tilman's journal." },
       { name: "Mana and Lata porters, and other local carriers", role: "Expedition transport", detail: "Their work connected the expedition with the valleys and settlements outside the Sanctuary. Many carried supplies through the difficult approach and returned to help with the retreat." }
     ] },
-    "The summit pair numbered two, but the expedition depended on a much wider group. Reading both the British and American accounts reveals how easily individual workers disappear behind collective descriptions of porter teams. Wherever the records preserve names, those names belong in the history. [1] [2] [10]",
+    "The British and American expedition accounts name several of the Sherpas and porters who supported the climb. [1] [2] [10]",
     { heading: "A long approach, then the southern ridge" },
     "The July monsoon complicated the passage into the mountains. On encountering a swollen torrent, the group lost the services of its 37 carriers recruited at Ranikhet. A smaller team of Sherpas, Mana porters and expedition members continued, taking supplies forward in relays. By the end of July they had passed the inner gorge. On the mountain, unstable rock, cornices and snow made the journeys between camps physically costly. [2] [3]",
     { timeline: [
@@ -77,13 +77,12 @@ export const nandaDevi1936: Article = {
     { heading: "The final attempt: Houston makes way" },
     "Odell and Houston were first in line for the summit. After exploring the high ridge, Houston became too unwell to sustain the attempt. He chose to descend so that the remaining opportunity could be used by another member. Tilman joined Odell, and the two men shifted their bivouac to a better position on 28 August. [3] [10]",
     "The next morning the final ascent demanded several hours of progress through unconsolidated snow and rock. Near the top an avalanche stripped away part of their approach. The climbers escaped and reached the summit at around 3 p.m. The short window of fine weather was enough for both men to return safely to the high tent. [1] [3]",
-    "A second summit bid did not take place. The exhausted team faced worsening weather and limited carrying power. Success on the 29th had not made the descent or the journey out any less consequential.",
+    "Worsening weather, exhaustion and limited carrying power prevented a second summit attempt.",
     { image: "/images/nanda-devi-1939.webp", alt: "Black-and-white photograph of the sharp and snow-covered main Nanda Devi peak seen from Nanda Devi East.", caption: "The main summit of Nanda Devi from the eastern peak's ridge, 2 July 1939.", variant: "artifact" },
     { heading: "Kitar: the human cost of the expedition" },
     "Among the six Sherpas was Kitar (Kitar Dorje in Harish Kapadia’s historical account), an experienced Himalayan expedition worker. [13] Tilman's account records that he had participated in three Everest expeditions as well as other major climbing journeys. He fell ill and died of dysentery at base camp; the team buried him in the Sanctuary. [1]",
     "Several of his colleagues had also become unwell. Pasang Kikuli suffered snow blindness and Nima Tsering became sick after working on the lower mountain. As the expedition advanced, the British and American climbers performed the bulk of the carrying above the early camps. The remarkable work of a small climbing team should not erase the labour required to reach those camps in the first place.",
-    "The achievement was historic, but it was not a casualty-free expedition. A complete account of 1936 must remember Kitar alongside the names engraved in mountaineering history.",
-    { heading: "Why the 1936 ascent mattered" },
+    { heading: "Fourteen years as the highest climbed summit", anchor: "why-the-1936-ascent-mattered" },
     "Before the Second World War, mountaineers had already climbed higher than Nanda Devi on the slopes of Everest, but reaching an altitude and completing a mountain's ascent are different achievements. The previous summit record belonged to another Garhwal giant: Kamet, 7,756 metres, climbed in 1931. Nanda Devi exceeded that record by around sixty metres. [8] [14]",
     { table: [
       ["Year", "Mountain", "Summit elevation", "Historical significance"],
@@ -94,9 +93,8 @@ export const nandaDevi1936: Article = {
       ["1964", "Nanda Devi", "7,816 m", "Second ascent, by Nowang Gombu and Da Norbu"]
     ] },
     "The record ended on 3 June 1950 when Maurice Herzog and Louis Lachenal climbed Annapurna I. Nanda Devi itself was not climbed again until 1964, when an Indian expedition under Captain N. Kumar reached the summit with Nowang Gombu and Da Norbu. The gap of almost twenty-eight years between the first and second ascents is one measure of how formidable the mountain remained. [6] [11]",
-    { heading: "A Sanctuary, not simply a summit" },
+    { heading: "Conservation of the Nanda Devi Sanctuary", anchor: "a-sanctuary-not-simply-a-summit" },
     "The legacy of the exploration is not confined to climbing. The Sanctuary's remarkable high-altitude wilderness attracted attention through the expeditions' accounts. A game sanctuary was created in 1939, and Nanda Devi National Park was added to UNESCO's World Heritage List in 1988. The World Heritage property was later extended to include the Valley of Flowers. Its alpine habitats support rare wildlife such as snow leopards and Himalayan musk deer. [7] [12]",
-    "The 1936 expedition belongs to an age when access to remote peaks, the creation of maps and the work of expedition transport were among the central challenges of mountaineering. Today the same landscape is valued not only for the climbs it made possible, but for the living mountain environment those journeys revealed. Nanda Devi's distinction is more enduring than a record: it is a sacred mountain, a protected wilderness and a place where the histories of local communities and international exploration intersect.",
     { heading: "Sources and further reading" },
     { references: [
       { id: 1, title: "H. W. Tilman — The Ascent of Nanda Devi (Himalayan Journal, vol. 9, 1937)", url: "https://www.himalayanclub.org/hj/9/3/the-ascent-of-nanda-devi/", description: "First-person British expedition account, Sherpa names, camp estimates, summit and retreat." },
