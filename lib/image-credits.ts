@@ -715,5 +715,68 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
     "height": 1350,
     "sourceBytesSHA256": "84ccc063506fed9d59fc65510e130d78104f0ab3b149d4034857e03bd125f7e9",
     "sha256": "4fb9c387c891d82597a6da13d0e3698b84d832ee93b0aeb2f5b390f7044e4f39"
+  },
+  "/images/kuari-pass-2015.webp": {
+    "title": "View of Himalayan Peaks Chaukhamba, Neelkanth, Kamet, Mana, Gori Parbat and Hathi Parbat from Kuari Pass.jpg",
+    "credit": "Bidhubhusan Patel",
+    "creator": {
+      "@type": "Person",
+      "name": "Bidhubhusan Patel"
+    },
+    "copyrightNotice": "© Bidhubhusan Patel",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Himalayan_Peaks_Chaukhamba,_Neelkanth,_Kamet,_Mana,_Gori_Parbat_and_Hathi_Parbat_from_Kuari_Pass.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "The Garhwal Himalayas from Kuari Pass, 30 October 2015 (file photo).",
+    "alt": "A panorama of snow-covered Garhwal Himalayan peaks seen from Kuari Pass, Uttarakhand.",
+    "changes": "Orientation corrected where needed, resized as needed, metadata stripped and converted to WebP; display may crop at some screen sizes",
+    "verified": "2026-12-29",
+    "notes": "Photographer’s own work. Photograph date from individual Commons record. Original SHA-1 4b7ac749a628193eeadc481d8c9a172b45bd943a matches downloaded bytes. Contextual archival photograph, not an image of the 2026 expeditions.",
+    "width": 1800,
+    "height": 665,
+    "sourceBytesSHA256": "f7d3946c9f369aac642e21c02d3a5a6150654afa9c1511e991483bed4bc911e5",
+    "sha256": "17d7ac3a2f69643a572c31c0064bb9962d6531af55af8f61c24364b3de921245"
+  },
+  "/images/zanskar-rangdum-2012.webp": {
+    "title": "Zanskar mountain range.jpg",
+    "credit": "Narender9",
+    "creator": {
+      "@type": "Person",
+      "name": "Narender9"
+    },
+    "copyrightNotice": "© Narender9",
+    "source": "https://commons.wikimedia.org/wiki/File:Zanskar_mountain_range.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "The Zanskar range at Rangdum, 1 June 2012 (file photo).",
+    "alt": "Rocky snow-dusted peaks of the Zanskar range viewed from Rangdum in Ladakh.",
+    "changes": "Orientation corrected where needed, resized as needed, metadata stripped and converted to WebP; display may crop at some screen sizes",
+    "verified": "2026-12-29",
+    "notes": "Photographer’s own work. Photograph date from individual Commons record. Original SHA-1 e18a4beb58b947ba59f36a3bbfdd558432e5a60a matches downloaded bytes. Contextual archival photograph, not an image of the 2026 expeditions.",
+    "width": 1100,
+    "height": 731,
+    "sourceBytesSHA256": "5066fbef045bba1b361a8180c5c916d099742e35dbf58e983c76f30449928932",
+    "sha256": "97044c07deea47a8dd8e90b9f2681159ff8e819bbad8d47514310f16619429bc"
+  },
+  "/images/gasherbrum-ii-view-2017.webp": {
+    "title": "View from Gasherbrum II to Broad Peak and K2.jpg",
+    "credit": "Syed Hasan Shabbar",
+    "creator": {
+      "@type": "Person",
+      "name": "Syed Hasan Shabbar"
+    },
+    "copyrightNotice": "© Syed Hasan Shabbar",
+    "source": "https://commons.wikimedia.org/wiki/File:View_from_Gasherbrum_II_to_Broad_Peak_and_K2.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "View towards Broad Peak and K2 from Gasherbrum II, 23 July 2017 (file photo).",
+    "alt": "The high Karakoram peaks and snowy ridges viewed from the summit of Gasherbrum II.",
+    "changes": "Orientation corrected where needed, resized as needed, metadata stripped and converted to WebP; display may crop at some screen sizes",
+    "verified": "2026-12-29",
+    "notes": "Photographer’s own work. Photograph date from individual Commons record. Original SHA-1 dc68ebdb2d65251eba16457f0cc57775e178cf4f matches downloaded bytes. Contextual archival photograph, not an image of the 2026 expeditions.",
+    "width": 1776,
+    "height": 877,
+    "sourceBytesSHA256": "bbd45492672ff5b77cc15dd717ded3eb0b3c30130519591c2b68f6c8a5cb980c",
+    "sha256": "1dc6750ee99a38c00670f2b2d939bd3197364f5a9e10ac7fe420198c9185648f"
   }
 };

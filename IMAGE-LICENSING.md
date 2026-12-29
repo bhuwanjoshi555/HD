@@ -90,3 +90,6 @@ Added three archival location photographs individually licensed CC BY-SA 4.0 on 
 
 ## Jost Kobusch second winter push, 29 December 2026
 The follow-up reuses the already registered DLR aerial view of Everest and Nuptse (January 2014, CC BY 3.0) and Jost Kobusch's own 2017 tent photograph (CC BY 4.0, VRT-confirmed). Both retain their linked source, credit, licence and modification details. No tracker screenshots or unlicensed contemporary photographs are reproduced.
+
+## Indian mountaineering and Karakoram 2026 features
+Added three individually verified archival photographs: the view from Kuari Pass by Bidhubhusan Patel (30 October 2015), the Zanskar range at Rangdum by Narender9 (1 June 2012) and the view from Gasherbrum II by Syed Hasan Shabbar (23 July 2017). Each individual Wikimedia Commons source identifies the image as own work under CC BY-SA 4.0, and each original SHA-1 matches the downloaded bytes. WebP derivatives retain that licence. Existing licensed contextual photographs of Sissu, K2 and the Baltoro approach are reused. None is represented as a photograph of a 2026 expedition. Source links, licence terms, credits, modification disclosures and hashes are retained without adding a public image-credits page.

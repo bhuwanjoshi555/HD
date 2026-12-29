@@ -1,3 +1,5 @@
+import { indianMountaineering2026 } from "./indian-mountaineering-2026";
+import { karakoram2026 } from "./karakoram-2026";
 import { jostKobuschSecondPush2026 } from "./jost-kobusch-second-push-2026";
 import { himalayanAvalanche2026 } from "./himalayan-avalanche-2026";
 import { broadPeakWinter2026 } from "./broad-peak-winter-2026";
@@ -46,6 +48,8 @@ export type Article = {
 };
 
 const rawArticles: Article[] = [
+  indianMountaineering2026,
+  karakoram2026,
   jostKobuschSecondPush2026,
   himalayanAvalanche2026,
   broadPeakWinter2026,
@@ -74,7 +78,7 @@ export const categories = [
 
 export const categoryIntros: Record<string, string> = {
   "Fresh Dispatches": "Expedition updates and mountain news from around the world. Follow changing objectives, rescue reports and the conditions shaping climbs as they unfold.",
-  "2026 in the Mountains": "The year’s major climbing stories in context: Everest’s spring season, the Manaslu autumn season and the expeditions that marked 2026.",
+  "2026 in the Mountains": "The defining mountaineering stories of 2026, from Indian Himalayan expeditions and Karakoram ascents to the year’s major high-altitude climbing seasons.",
   "Mountain Chronicles": "The history of mountaineering through landmark ascents, ambitious expeditions, tragedies and the people whose lives shaped exploration in the mountains."
 };
 
@@ -101,6 +105,8 @@ export function getCategory(slug: string) {
 
 // Editorially selected subjects rather than indiscriminate "latest" recommendations.
 const relatedSlugs: Record<string, string[]> = {
+  "indian-mountaineering-2026-first-ascents-expeditions": ["karakoram-climbing-season-2026-k2-gasherbrum-new-routes", "nanda-devi-1936-first-ascent", "martin-moran-nanda-devi-east-2019"],
+  "karakoram-climbing-season-2026-k2-gasherbrum-new-routes": ["indian-mountaineering-2026-first-ascents-expeditions", "broad-peak-winter-2026-27", "everest-2026-record-season"],
   "jost-kobusch-everest-winter-second-push-december-29": ["jost-kobusch-everest-west-ridge-backpack", "broad-peak-winter-2026-27", "everest-2026-record-season"],
   "himalayan-avalanche-crisis-december-2026": ["kedartal-trek-avalanche-uttarkashi", "draupadi-ka-danda-ii-avalanche-2022", "broad-peak-winter-2026-27"],
   "broad-peak-winter-2026-27": ["jost-kobusch-everest-winter-second-push-december-29", "nirmal-purja-killed-broad-peak-avalanche", "everest-2026-record-season"],
