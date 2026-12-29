@@ -2,6 +2,9 @@ export type EditorialImageCredit = {
   title: string;
   kind?: "map";
   credit: string;
+  /** Verified creator and rights holder; never inferred from a collection credit. */
+  creator?: { "@type": "Person" | "Organization"; name: string };
+  copyrightNotice?: string;
   source: string;
   license: string;
   licenseUrl: string;
@@ -20,6 +23,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/nirmal-purja-2019.webp": {
     "title": "Nirmal Purja.jpg",
     "credit": "Gwrthanesh (Thaneswar)",
+    "creator": {"@type": "Person", "name": "Gwrthanesh (Thaneswar)"},
+    "copyrightNotice": "© Gwrthanesh (Thaneswar)",
     "source": "https://commons.wikimedia.org/wiki/File:Nirmal_Purja.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -36,6 +41,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/everest-hillary-step-2010.webp": {
     "title": "Hillary Step near Everest top.jpg",
     "credit": "Debasish biswas kolkata",
+    "creator": {"@type": "Person", "name": "Debasish biswas kolkata"},
+    "copyrightNotice": "© Debasish biswas kolkata",
     "source": "https://commons.wikimedia.org/wiki/File:Hillary_Step_near_Everest_top.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -52,6 +59,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/manaslu-base-camp-2006.webp": {
     "title": "Manaslu, from base camp trip.jpg",
     "credit": "Ben Tubby",
+    "creator": {"@type": "Person", "name": "Ben Tubby"},
+    "copyrightNotice": "© Ben Tubby",
     "source": "https://commons.wikimedia.org/wiki/File:Manaslu%2C_from_base_camp_trip.jpg",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
@@ -68,6 +77,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/gangapurna-glacier-2015.webp": {
     "title": "Gangapurna mt and glacier.jpg",
     "credit": "Vadim Tolbatov",
+    "creator": {"@type": "Person", "name": "Vadim Tolbatov"},
+    "copyrightNotice": "© Vadim Tolbatov",
     "source": "https://commons.wikimedia.org/wiki/File:Gangapurna_mt_and_glacier.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -84,6 +95,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/kedartal-thalay-sagar-2008.webp": {
     "title": "Thalay Sagar.jpg",
     "credit": "Kailas98",
+    "creator": {"@type": "Person", "name": "Kailas98"},
+    "copyrightNotice": "© 2008 Kailas98",
     "source": "https://commons.wikimedia.org/wiki/File:Thalay_Sagar.jpg",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -100,6 +113,7 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/hillary-tenzing-1953.webp": {
     "title": "Edmund Hillary and Tenzing Norgay.jpg",
     "credit": "Jamling Tenzing Norgay (credited rights holder)",
+    "copyrightNotice": "© Jamling Tenzing Norgay (credited rights holder)",
     "source": "https://commons.wikimedia.org/wiki/File:Edmund_Hillary_and_Tenzing_Norgay.jpg",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -116,6 +130,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/annapurna-i-2015.webp": {
     "title": "Annapurna 1.jpg",
     "credit": "Wang Lama Humla",
+    "creator": {"@type": "Person", "name": "Wang Lama Humla"},
+    "copyrightNotice": "© Wang Lama Humla",
     "source": "https://commons.wikimedia.org/wiki/File:Annapurna_1.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -132,6 +148,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/john-hunt-1958.webp": {
     "title": "Кавказ,12 июля 1958.jpg",
     "credit": "Teodor Mower",
+    "creator": {"@type": "Person", "name": "Teodor Mower"},
+    "copyrightNotice": "© Teodor Mower",
     "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%2C12_%D0%B8%D1%8E%D0%BB%D1%8F_1958.jpg",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -148,6 +166,7 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/hillary-original-ice-axe.webp": {
     "title": "Axe, ice (AM 2008.30.1-1).jpg",
     "credit": "Collection of Auckland War Memorial Museum Tāmaki Paenga Hira, 2008.30.1. © Auckland Museum",
+    "copyrightNotice": "© Auckland Museum",
     "source": "https://commons.wikimedia.org/wiki/File:Axe%2C_ice_%28AM_2008.30.1-1%29.jpg",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -164,6 +183,7 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/everest-hubbard-medal.webp": {
     "title": "Medal, award (AM 2014.7.23-6).jpg",
     "credit": "Collection of Auckland War Memorial Museum Tāmaki Paenga Hira, 2014.7.23. Gift of Peter and Sarah Hillary. © Auckland Museum",
+    "copyrightNotice": "© Auckland Museum",
     "source": "https://commons.wikimedia.org/wiki/File:Medal%2C_award_%28AM_2014.7.23-6%29.jpg",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -180,6 +200,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/tukche-kali-gandaki-2017.webp": {
     "title": "Tukche, Nepal-WLV-1449.jpg",
     "credit": "Bijay chaurasia",
+    "creator": {"@type": "Person", "name": "Bijay chaurasia"},
+    "copyrightNotice": "© Bijay chaurasia",
     "source": "https://commons.wikimedia.org/wiki/File:Tukche%2C_Nepal-WLV-1449.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -196,6 +218,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/dhaulagiri-muktinath-2018.webp": {
     "title": "Dhaulagiri Himal seen from Muktinath.jpg",
     "credit": "Lurey Rohit",
+    "creator": {"@type": "Person", "name": "Lurey Rohit"},
+    "copyrightNotice": "© Lurey Rohit",
     "source": "https://commons.wikimedia.org/wiki/File:Dhaulagiri_Himal_seen_from_Muktinath.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -212,6 +236,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/annapurna-north-sickle-2014.webp": {
     "title": "View on Annapurna I, sickle centre and Tilicho .jpg",
     "credit": "Jean-Marie Hullot",
+    "creator": {"@type": "Person", "name": "Jean-Marie Hullot"},
+    "copyrightNotice": "© Jean-Marie Hullot",
     "source": "https://commons.wikimedia.org/wiki/File:View_on_Annapurna_I%2C_sickle_centre_and_Tilicho_.jpg",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
@@ -228,6 +254,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/broad-peak-gasherbrum-2010.webp": {
     "title": "Broad Peak - Gasherbrum IV.jpg",
     "credit": "Sallahuddin shah",
+    "creator": {"@type": "Person", "name": "Sallahuddin shah"},
+    "copyrightNotice": "© Sallahuddin shah",
     "source": "https://commons.wikimedia.org/wiki/File:Broad_Peak_-_Gasherbrum_IV.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -244,6 +272,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/jost-kobusch-2017.webp": {
     "title": "Jost Kobusch.jpg",
     "credit": "Jost Kobusch",
+    "creator": {"@type": "Person", "name": "Jost Kobusch"},
+    "copyrightNotice": "© Jost Kobusch",
     "source": "https://commons.wikimedia.org/wiki/File:Jost_Kobusch.jpg",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -260,6 +290,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/samagaun-village-2024.webp": {
     "title": "Samagaun Village Manaslu Circuit 04.jpg",
     "credit": "Nabin K. Sapkota",
+    "creator": {"@type": "Person", "name": "Nabin K. Sapkota"},
+    "copyrightNotice": "© Nabin K. Sapkota",
     "source": "https://commons.wikimedia.org/wiki/File:Samagaun_Village_Manaslu_Circuit_04.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -276,6 +308,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/khumbu-icefall-2026.webp": {
     "title": "Climbers crossing ladders in the Khumbu Icefall.jpg",
     "credit": "AngeliSherpa (sherpa_angeli)",
+    "creator": {"@type": "Person", "name": "AngeliSherpa (sherpa_angeli)"},
+    "copyrightNotice": "© sherpa_angeli",
     "source": "https://commons.wikimedia.org/wiki/File:Climbers_crossing_ladders_in_the_Khumbu_Icefall.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -292,6 +326,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/k2-2006.webp": {
     "title": "K2 2006b.jpg",
     "credit": "Svy123",
+    "creator": {"@type": "Person", "name": "Svy123"},
+    "copyrightNotice": "© Svy123",
     "source": "https://commons.wikimedia.org/wiki/File:K2_2006b.jpg",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
@@ -308,6 +344,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/manang-village-2006.webp": {
     "title": "Manang village.jpg",
     "credit": "Schutz",
+    "creator": {"@type": "Person", "name": "Schutz"},
+    "copyrightNotice": "© Schutz",
     "source": "https://commons.wikimedia.org/wiki/File:Manang_village.jpg",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -324,6 +362,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/everest-aerial.webp": {
     "title": "Everest 2.jpg",
     "credit": "Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
+    "creator": {"@type": "Organization", "name": "Deutsches Zentrum für Luft- und Raumfahrt (DLR)"},
+    "copyrightNotice": "© Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
     "source": "https://commons.wikimedia.org/wiki/File:Everest_2.jpg",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
@@ -340,6 +380,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/lho-la-2007.webp": {
     "title": "Lho La above Khumbu glacier.jpg",
     "credit": "McKay Savage",
+    "creator": {"@type": "Person", "name": "McKay Savage"},
+    "copyrightNotice": "© McKay Savage",
     "source": "https://commons.wikimedia.org/wiki/File:Lho_La_above_Khumbu_glacier.jpg",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
@@ -356,6 +398,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/gangotri-temple-2013.webp": {
     "title": "Gangotri temple in Uttarakhand..jpg",
     "credit": "Arupamdas",
+    "creator": {"@type": "Person", "name": "Arupamdas"},
+    "copyrightNotice": "© Arupamdas",
     "source": "https://commons.wikimedia.org/wiki/File:Gangotri_temple_in_Uttarakhand..jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -372,6 +416,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/nanda-devi-2014.webp": {
     "title": "Nanda Devi peak.jpg",
     "credit": "Ashwani Kumar",
+    "creator": {"@type": "Person", "name": "Ashwani Kumar"},
+    "copyrightNotice": "© Ashwani Kumar",
     "source": "https://commons.wikimedia.org/wiki/File:Nanda_Devi_peak.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -388,6 +434,7 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/nanda-devi-1939.webp": {
     "title": "Main peak of Nanda Devi seen from the ‘Second Step, Nanda Devi East, 2nd July 1939.jpg",
     "credit": "Jakub Bujak",
+    "creator": {"@type": "Person", "name": "Jakub Bujak"},
     "source": "https://commons.wikimedia.org/wiki/File:Main_peak_of_Nanda_Devi_seen_from_the_%E2%80%98Second_Step%2C_Nanda_Devi_East%2C_2nd_July_1939.jpg",
     "license": "Public domain (India and US)",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:Main_peak_of_Nanda_Devi_seen_from_the_%E2%80%98Second_Step%2C_Nanda_Devi_East%2C_2nd_July_1939.jpg#Licensing",
@@ -404,6 +451,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/nanda-devi-map.webp": {
     "title": "Nanda Devi Sanctuary.svg",
     "credit": "Thincat",
+    "creator": {"@type": "Person", "name": "Thincat"},
+    "copyrightNotice": "© Thincat",
     "source": "https://commons.wikimedia.org/wiki/File:Nanda_Devi_Sanctuary.svg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -421,6 +470,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/nanda-devi-north-1980.webp": {
     "title": "Nanda Devi north face viewed from Deo Damla approach valley June 1980.jpg",
     "credit": "Asmdorje",
+    "creator": {"@type": "Person", "name": "Asmdorje"},
+    "copyrightNotice": "© Asmdorje",
     "source": "https://commons.wikimedia.org/wiki/File:Nanda_Devi_north_face_viewed_from_Deo_Damla_approach_valley_June_1980.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -437,6 +488,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/nanda-devi-west-1980.webp": {
     "title": "Nanda Devi peak view from the west near Deodi camp in Rishi Ganga gorge Mon 2 Jun 1980.jpg",
     "credit": "Asmdorje",
+    "creator": {"@type": "Person", "name": "Asmdorje"},
+    "copyrightNotice": "© Asmdorje",
     "source": "https://commons.wikimedia.org/wiki/File:Nanda_Devi_peak_view_from_the_west_near_Deodi_camp_in_Rishi_Ganga_gorge_Mon_2_Jun_1980.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -453,6 +506,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/nanda-devi-temple-2024.webp": {
     "title": "Nanda Devi Temple, Almora.jpg",
     "credit": "Harshit SR",
+    "creator": {"@type": "Person", "name": "Harshit SR"},
+    "copyrightNotice": "© Harshit SR",
     "source": "https://commons.wikimedia.org/wiki/File:Nanda_Devi_Temple,_Almora.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -469,6 +524,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/nanda-east-ranikhet-2019.webp": {
     "title": "Nanda Devi Peak from Ranikhet.jpg",
     "credit": "Harshit SR",
+    "creator": {"@type": "Person", "name": "Harshit SR"},
+    "copyrightNotice": "© Harshit SR",
     "source": "https://commons.wikimedia.org/wiki/File:Nanda_Devi_Peak_from_Ranikhet.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -485,6 +542,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/munsiyari-hillside-2019.webp": {
     "title": "Hill farming.jpg",
     "credit": "Shyamal L.",
+    "creator": {"@type": "Person", "name": "Shyamal L."},
+    "copyrightNotice": "© Shyamal L.",
     "source": "https://commons.wikimedia.org/wiki/File:Hill_farming.jpg",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -501,6 +560,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/dkd-2003.webp": {
     "title": "DraupadiKaDanda-HimalayanPeak-Garhwal,India.jpg",
     "credit": "Amar (AmarChandra)",
+    "creator": {"@type": "Person", "name": "Amar (AmarChandra)"},
+    "copyrightNotice": "© Amar (AmarChandra)",
     "source": "https://commons.wikimedia.org/wiki/File:DraupadiKaDanda-HimalayanPeak-Garhwal,India.jpg",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
@@ -517,6 +578,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/uttarkashi-town-2015.webp": {
     "title": "Uttarkashi Town WTK20150914-DSC 0004.jpg",
     "credit": "Atudu",
+    "creator": {"@type": "Person", "name": "Atudu"},
+    "copyrightNotice": "© Atudu",
     "source": "https://commons.wikimedia.org/wiki/File:Uttarkashi_Town_WTK20150914-DSC_0004.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -533,6 +596,8 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
   "/images/harsil-valley-2024.webp": {
     "title": "Harsil Valley, Uttarkashi, Uttarakhand.jpg",
     "credit": "Harshit SR",
+    "creator": {"@type": "Person", "name": "Harshit SR"},
+    "copyrightNotice": "© Harshit SR",
     "source": "https://commons.wikimedia.org/wiki/File:Harsil_Valley,_Uttarkashi,_Uttarakhand.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",

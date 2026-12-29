@@ -42,7 +42,7 @@ export function publisherSchema() {
     name: siteConfig.name,
     url: absoluteUrl("/"),
     logo: {
-      "@type": "ImageObject", url: absoluteUrl("/images/logo.png"), width: 900, height: 440
+      "@type": "ImageObject", name: "Himalayan Dispatch logo", url: absoluteUrl("/images/logo.png"), contentUrl: absoluteUrl("/images/logo.png"), width: 900, height: 440
     }
   };
 }

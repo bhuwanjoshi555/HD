@@ -6,6 +6,7 @@ import { articles, formatDate, getArticle, getRelatedArticles, slugify } from "@
 import { absoluteUrl, publisherSchema, siteConfig } from "@/lib/site";
 import { ImageCredit } from "@/components/ImageCredit";
 import { imageCredits } from "@/lib/image-credits";
+import { imageSchema } from "@/lib/image-schema";
 import { CitedText, EditorialFeature, headingId } from "@/components/EditorialFeature";
 
 export function generateStaticParams() {
@@ -52,18 +53,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     url: absoluteUrl(`/articles/${article.slug}`),
     headline: article.title,
     description: article.metaDescription ?? article.excerpt,
-    image: [{
-      "@type": "ImageObject",
-      url: new URL(article.image, siteConfig.url).toString(),
-      ...(imageCredits[article.image] ? {
-        caption: imageCredits[article.image].caption,
-        width: imageCredits[article.image].width,
-        height: imageCredits[article.image].height,
-        creditText: imageCredits[article.image].credit,
-        license: imageCredits[article.image].licenseUrl,
-        acquireLicensePage: imageCredits[article.image].source
-      } : {})
-    }],
+    image: [imageSchema(article.image, article.imageCaption)],
+    associatedMedia: article.body.flatMap(block =>
+      typeof block !== "string" && "image" in block && block.image !== article.image
+        ? [imageSchema(block.image, block.caption)]
+        : []
+    ),
     datePublished: article.date,
     ...(article.updated ? { dateModified: article.updated } : {}),
     author: { "@type": "Organization", name: article.author, url: absoluteUrl("/about#editorial-desk") },
