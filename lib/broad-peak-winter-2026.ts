@@ -13,7 +13,6 @@ export const broadPeakWinter2026: Article = {
   imagePosition: "40% 46%",
   imageAlt: "Broad Peak and Gasherbrum IV above a snow-covered glacier in the Karakoram.",
   imageCaption: "Broad Peak and Gasherbrum IV, Karakoram, June 2010 (file photo).",
-  featured: true,
   feature: true,
   body: [
     "Broad Peak has become one of the principal objectives of the 2026–27 winter climbing season. Denis Urubko and Vitaly Shkel are making a joint attempt on the 8,051-metre mountain in Pakistan's Karakoram, while Oswald Rodrigo Pereira has arrived with a separate ambition: to climb the same peak alone and without supplemental oxygen. Both parties began their approaches in the week before the new year. [1] [2] [3]",

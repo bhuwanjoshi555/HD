@@ -84,3 +84,6 @@ Three individually licensed contextual photographs are included: Amar (AmarChand
 - Reuses the previously registered 2010 Broad Peak and Gasherbrum IV photo as the contextual hero.
 - Adds the 2010 Denis Urubko portrait by Andrei Starkov (CC BY-SA 3.0, VRT-confirmed permission) and the 2015 Urdokas/Baltoro view by S.F nadeem (CC BY-SA 4.0). Both downloaded original SHA-1 checks match Commons.
 - No unlicensed contemporary images of the climbers were used. Both new photos are explicitly dated file photos. Their licence and source links, modification notices, checksums and creator/copyright metadata are recorded.
+
+## Western Himalayan avalanche crisis, December 2026
+Added three archival location photographs individually licensed CC BY-SA 4.0 on Wikimedia Commons: Sonamarg (Gayatri Priyadarshini, 19 December 2013), Sissu (Navneet Sharma, 7 November 2020), and Auli (ArmouredCyborg, 4 January 2017). Each original matches its Commons SHA-1; the derivatives retain the same licence. Captions identify each as a dated file photo, not imagery of the current emergency. No unverified photographs of the ongoing disaster, casualties or rescuers were used. The original source, licence, photographer credit, modification details, creator metadata and checksums are recorded.

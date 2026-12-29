@@ -652,5 +652,68 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
     "height": 1079,
     "sha256": "86856c7b6d7d847f171bdc9d6e70f0390985bd033a0206c2ea988eea2acb2276",
     "sourceBytesSHA256": "47bf395639b9e85ac9d20736706dee3f277412915bc47596e4456519a514e1a7"
+  },
+  "/images/sonamarg-snow-2013.webp": {
+    "title": "Sonmarg all covered in snow.jpg",
+    "credit": "Gayatri Priyadarshini",
+    "creator": {
+      "@type": "Person",
+      "name": "Gayatri Priyadarshini"
+    },
+    "copyrightNotice": "© Gayatri Priyadarshini",
+    "source": "https://commons.wikimedia.org/wiki/File:Sonmarg_all_covered_in_snow.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Winter snowfall in Sonamarg, 19 December 2013 (file photo).",
+    "alt": "People walking across a snow-covered landscape in Sonamarg, Kashmir.",
+    "changes": "Orientation corrected where needed, resized, metadata stripped and converted to WebP; display may crop at some screen sizes",
+    "verified": "2026-12-29",
+    "notes": "Photographer’s own work, date from individual Commons record. Original SHA-1 3ec26c33997b5b0b6657e86d38ccb173c4d59761 matches downloaded bytes. Contextual archival photograph, not an image of the December 2026 emergency.",
+    "width": 1800,
+    "height": 1162,
+    "sourceBytesSHA256": "5efa0ecc0548a7d8aa413c474e50e75fa432a0cafd368df1c241634ba22f738b",
+    "sha256": "7d5b5ddc2c51ac24acabded95ab33594a54b3fa1e7475a169cc35037fc9947e1"
+  },
+  "/images/sissu-snow-2020.webp": {
+    "title": "Top View of Sissu , Lahaul.jpg",
+    "credit": "Navneet Sharma",
+    "creator": {
+      "@type": "Person",
+      "name": "Navneet Sharma"
+    },
+    "copyrightNotice": "© Navneet Sharma",
+    "source": "https://commons.wikimedia.org/wiki/File:Top_View_of_Sissu_,_Lahaul.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Sissu, Lahaul, 7 November 2020 (file photo).",
+    "alt": "Aerial view of a road passing through snow-dusted trees at Sissu, Lahaul.",
+    "changes": "Orientation corrected where needed, resized, metadata stripped and converted to WebP; display may crop at some screen sizes",
+    "verified": "2026-12-29",
+    "notes": "Photographer’s own work, date from individual Commons record. Original SHA-1 71a652bc60d848eaa264fb5ed95cc03d6e22004e matches downloaded bytes. Contextual archival photograph, not an image of the December 2026 emergency.",
+    "width": 1800,
+    "height": 1348,
+    "sourceBytesSHA256": "0471c15fab7046b1d75ea6012078e0f8ec4343be53f0ee4e33324dc2dcba803b",
+    "sha256": "938dce89e5991e04199b2d9284bd9882be6a33424bdecda0d63727ee57b445a7"
+  },
+  "/images/auli-snow-2017.webp": {
+    "title": "Snow at Auli.jpg",
+    "credit": "ArmouredCyborg",
+    "creator": {
+      "@type": "Person",
+      "name": "ArmouredCyborg"
+    },
+    "copyrightNotice": "© ArmouredCyborg",
+    "source": "https://commons.wikimedia.org/wiki/File:Snow_at_Auli.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Auli, Chamoli district, 4 January 2017 (file photo).",
+    "alt": "Snow lying on a mountainside at Auli in Chamoli district.",
+    "changes": "Orientation corrected where needed, resized, metadata stripped and converted to WebP; display may crop at some screen sizes",
+    "verified": "2026-12-29",
+    "notes": "Photographer’s own work, date from individual Commons record. Original SHA-1 0c3c6e6b1d94b37646f28c6d081b008e2ffc6864 matches downloaded bytes. Contextual archival photograph, not an image of the December 2026 emergency.",
+    "width": 1800,
+    "height": 1350,
+    "sourceBytesSHA256": "84ccc063506fed9d59fc65510e130d78104f0ab3b149d4034857e03bd125f7e9",
+    "sha256": "4fb9c387c891d82597a6da13d0e3698b84d832ee93b0aeb2f5b390f7044e4f39"
   }
 };
