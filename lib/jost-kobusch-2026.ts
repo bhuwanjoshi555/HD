@@ -14,7 +14,6 @@ export const jostKobusch2026: Article = {
   imagePosition: "50% 42%",
   imageAlt: "German mountaineer Jost Kobusch sitting inside a yellow tent.",
   imageCaption: "Jost Kobusch inside a tent, 12 September 2017.",
-  featured: true,
   feature: true,
   body: [
     "Jost Kobusch’s fourth winter expedition to Everest encountered an unexpected obstacle on Christmas Day: the shoulder straps on one of his backpacks broke at around 6,000 metres. The German mountaineer abandoned his initial push, descending to the Pyramid research station near Lobuche in Nepal. [1] [2]",

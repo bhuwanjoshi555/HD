@@ -7,7 +7,7 @@ export const nandaDevi1936: Article = {
   metaDescription: "The story of the 1936 Nanda Devi expedition, from the Rishi Ganga gorge to the first ascent by Bill Tilman and Noel Odell, and the Sherpas and porters behind it.",
   feature: true,
   category: "Mountain Chronicles",
-  date: "2026-12-28",
+  date: "2026-11-29",
   author: "Himalayan Dispatch Desk",
   excerpt: "Fourteen years before Annapurna, a British-American expedition reached the summit of Nanda Devi. The achievement began in the deep gorges of Garhwal, depended on years of exploration and came at a human cost often missing from the record.",
   image: "/images/nanda-devi-2014.webp",

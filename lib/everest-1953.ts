@@ -7,7 +7,7 @@ export const everest1953: Article = {
   metaDescription: "Explore the first confirmed ascent of Mount Everest in 1953: Hillary and Tenzing, the expedition team, South Col route, oxygen research and its lasting legacy.",
   feature: true,
   category: "Mountain Chronicles",
-  date: "2026-12-28",
+  date: "2026-11-15",
   author: "Himalayan Dispatch Desk",
   excerpt: "Behind the first confirmed ascent on 29 May 1953 lay three decades of attempts, Sherpa expertise, careful planning and a scientific breakthrough in high-altitude climbing.",
   image: "/images/hillary-tenzing-1953.webp",

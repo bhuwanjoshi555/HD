@@ -610,5 +610,47 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
     "height": 1181,
     "sourceBytesSHA256": "cc71cba824d7e5aab5710343039313f550971806c18d5548783a177626ab4c26",
     "sha256": "6dc49caadf7b7e2daad97f4811a89637998b92c5ede2abd18fae12fd9e8a76fe"
+  },
+  "/images/denis-urubko-2010.webp": {
+    "title": "Denis Urubko.jpg",
+    "credit": "Andrei Starkov (Андрей Старков)",
+    "creator": {
+      "@type": "Person",
+      "name": "Andrei Starkov (Андрей Старков)"
+    },
+    "copyrightNotice": "© Andrei Starkov (Андрей Старков)",
+    "source": "https://commons.wikimedia.org/wiki/File:Denis_Urubko.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "caption": "Denis Urubko, 11 October 2010 (file photo).",
+    "alt": "Portrait of mountaineer Denis Urubko seated with his arms folded.",
+    "changes": "Resized, metadata stripped and converted to WebP; display may crop at some screen sizes",
+    "verified": "2026-12-29",
+    "notes": "VRT confirmed permission ticket 2011111310007463; original author archive, credited as Andrei Starkov. Embedded author and copyright A_STARK. Original SHA-1 b43d9dcf3624c82b041ff10d3296ba61aee4d410 matches Commons. Archival portrait, not from the 2026 expedition.",
+    "width": 1800,
+    "height": 1200,
+    "sha256": "ea1e923566d480ba3b1284a21ea5c7a44d6d1abf81e908df21a4468928096b1c",
+    "sourceBytesSHA256": "bdec021bf45afce2f1e5492a46d35f1d25a73c7151cd5e159c6b2cfb02096e42"
+  },
+  "/images/urdokas-baltoro-2015.webp": {
+    "title": "Urdukus,Baltoro.jpeg",
+    "credit": "S.F nadeem",
+    "creator": {
+      "@type": "Person",
+      "name": "S.F nadeem"
+    },
+    "copyrightNotice": "© S.F nadeem",
+    "source": "https://commons.wikimedia.org/wiki/File:Urdukus,Baltoro.jpeg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "The Baltoro Glacier approach near Urdokas, 12 August 2015 (file photo).",
+    "alt": "Rocky terrain and a glacial lake near Urdokas along the Baltoro Glacier approach.",
+    "changes": "Resized, metadata stripped and converted to WebP; display may crop at some screen sizes",
+    "verified": "2026-12-29",
+    "notes": "Own work listed on Wikimedia Commons, photographed 12 August 2015. Original SHA-1 473d3e15792c51bf7daf39ca6240137162758969 matches Commons. Summer contextual photograph, not a current expedition image.",
+    "width": 1800,
+    "height": 1079,
+    "sha256": "86856c7b6d7d847f171bdc9d6e70f0390985bd033a0206c2ea988eea2acb2276",
+    "sourceBytesSHA256": "47bf395639b9e85ac9d20736706dee3f277412915bc47596e4456519a514e1a7"
   }
 };

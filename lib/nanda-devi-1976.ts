@@ -7,7 +7,7 @@ export const nandaDevi1976: Article = {
   metaDescription: "The life of Nanda Devi Unsoeld, the 1976 Indo-American expedition, its pioneering north-face ascent and her death at high camp, told through firsthand records.",
   feature: true,
   category: "Mountain Chronicles",
-  date: "2026-12-28",
+  date: "2026-12-06",
   author: "Himalayan Dispatch Desk",
   excerpt: "Named after the sacred peak of Garhwal, Nanda Devi Unsoeld joined an expedition to climb it in 1976. Three teammates reached the summit, but the 22-year-old never returned from the mountain.",
   image: "/images/nanda-devi-north-1980.webp",

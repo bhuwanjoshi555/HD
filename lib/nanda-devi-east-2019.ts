@@ -7,7 +7,7 @@ export const nandaDeviEast2019: Article = {
   metaDescription: "The 2019 Nanda Devi East expedition, the avalanche on Peak 6477, the eight climbers who died, and India’s extraordinary Operation Daredevils recovery mission.",
   feature: true,
   category: "Mountain Chronicles",
-  date: "2026-12-28",
+  date: "2026-12-13",
   author: "Himalayan Dispatch Desk",
   excerpt: "Eight climbers died on an unnamed mountain near Nanda Devi East in May 2019. The search that followed brought Indian mountaineers, local communities and international families into a difficult recovery effort.",
   image: "/images/nanda-east-ranikhet-2019.webp",

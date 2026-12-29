@@ -79,3 +79,8 @@ Added two contextual photographs dated after the expedition: the twin peaks from
 
 ## Draupadi Ka Danda II 2022 feature
 Three individually licensed contextual photographs are included: Amar (AmarChandra), October 2003, Draupadi Ka Danda (CC BY-SA 2.0, selected from the explicit multiple licences); Atudu, Uttarkashi, 14 September 2015 (CC BY-SA 4.0); and Harshit SR, Harsil valley, 30 September 2024 (CC BY-SA 4.0). The first is an author-credited scan uploaded by AmarChandra in 2005; its caption does not identify which of the two peaks is shown because the original record refers to Draupadi Ka Danda without specifying the summit. The other two are photographer-uploaded own work. The original files match individual Commons SHA-1 digests; WebP derivatives retain the respective licences. All scenes are clearly dated and none purports to show the avalanche, search or victims. No unverified victim portraits, actual disaster photographs or official photographs with unclear commercial reuse rights have been included.
+
+## Broad Peak winter 2026–27 feature
+- Reuses the previously registered 2010 Broad Peak and Gasherbrum IV photo as the contextual hero.
+- Adds the 2010 Denis Urubko portrait by Andrei Starkov (CC BY-SA 3.0, VRT-confirmed permission) and the 2015 Urdokas/Baltoro view by S.F nadeem (CC BY-SA 4.0). Both downloaded original SHA-1 checks match Commons.
+- No unlicensed contemporary images of the climbers were used. Both new photos are explicitly dated file photos. Their licence and source links, modification notices, checksums and creator/copyright metadata are recorded.

@@ -7,7 +7,7 @@ export const dkd2022: Article = {
   metaDescription: "The 4 October 2022 DKD II avalanche, NIM's advanced mountaineering course, the 29 lives lost, rescue efforts, Savita Kanswal and the mountain's memorial ascent in 2025.",
   feature: true,
   category: "Mountain Chronicles",
-  date: "2026-12-29",
+  date: "2026-12-20",
   author: "Himalayan Dispatch Desk",
   excerpt: "A training expedition in the Garhwal Himalaya ended in tragedy on 4 October 2022. Twenty-nine lives were lost, and the search and memorial efforts continued long after the avalanche.",
   image: "/images/dkd-2003.webp",
