@@ -24,6 +24,7 @@ export const jostKobuschSecondPush2026: Article = {
       { label: "Lho La map elevation", value: "5,981 m", note: "60 m higher than the last recorded altitude" },
       { label: "Camp II map elevation", value: "6,050 m", note: "129 m higher than the last recorded altitude; arrival unconfirmed" }
     ], note: "Source: public expedition tracker and its reported map reference elevations. Elevation differences are vertical only, not climbing distances. The last fix may lag behind actual movements. [1]" },
+    { geography: "kobusch-elevation-2026" },
     { heading: "29 December: from Lobuche to Camp I" },
     "Kobusch’s return follows the timetable he announced after the equipment setback. His tracker records a morning departure from Lobuche, followed by progress through Gorak Shep and Everest Base Camp. By early evening he had reached his first camp. The day's track displayed 924 metres of cumulative ascent. [1] [2]",
     { table: [

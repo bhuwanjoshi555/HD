@@ -66,7 +66,7 @@ export const annapurna1950: Article = {
     { heading: "The 1950 route: north face and the Sickle" },
     "Annapurna's northern side is a complex arrangement of steep ice, rock and snow, not a continuous gentle slope. The 1950 route threaded through the glacier and then ascended steep ground towards a prominent curved feature called the Sickle. Above it lay the high snowfields and the final approach to the summit. Each new camp was both a launch point and a necessary refuge for the retreat.",
     { image: "/images/annapurna-north-sickle-2014.webp", alt: "View from the north of the Annapurna I massif with the Sickle feature at the centre and Tilicho to the right.", caption: "Annapurna I’s north face and the Sickle, with Tilicho to the right, October 2014." },
-    { routeTitle: "North Face · The Sickle", routeEyebrow: "1950 route profile", route: [
+    { routeIllustration: "annapurna-1950", routeTitle: "North Face · The Sickle", routeEyebrow: "1950 route profile", route: [
       { label: "Base Camp", level: "≈ 4,570 m", detail: "Below the north-west spur, reached via the Miristi Khola valley." },
       { label: "Camp I", detail: "On the glacier leading towards the northern face." },
       { label: "Camp II", level: "≈ 5,900 m", detail: "A staging point below the steep and broken upper slopes." },

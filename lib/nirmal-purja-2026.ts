@@ -64,12 +64,7 @@ export const nirmalPurja2026: Article = {
     "By 2016 Purja had summited Everest. In 2017 he led a Gurkha expedition to the mountain and subsequently climbed Everest, Lhotse and Makalu in rapid succession. Loughborough University’s alumni profile records these early years of his climbing career. [16]",
     { heading: "Project Possible in 2019", anchor: "project-possible-why-2019-changed-the-conversation" },
     "Purja’s most widely known project began on Annapurna in April 2019. It followed an itinerary across Nepal, Pakistan and Tibet, ending on Shishapangma on 29 October. The expedition announced completion of all fourteen peaks in 189 elapsed days, better known as six months and six days. [17] [18]",
-    { table: [
-      ["Project phase", "2019 objectives"],
-      ["April–May", "Annapurna, Dhaulagiri, Kangchenjunga, Everest, Lhotse, Makalu"],
-      ["July", "Nanga Parbat, Gasherbrum I, Gasherbrum II, K2, Broad Peak"],
-      ["September–October", "Cho Oyu, Manaslu, Shishapangma"]
-    ] },
+    { geography: "purja-2019-legacy" },
     "Project Possible used supplemental oxygen, established routes and available transport, with the support of a substantial expedition team. It was an attempt to climb the fourteen peaks in a much shorter period than earlier expeditions. [17] [18]",
     { heading: "The difference between a claimed summit and a verified true summit" },
     "After new research into the precise highest points of several eight-thousanders, Guinness World Records archived a number of earlier records. Purja's 2019 claim was among those affected because his Dhaulagiri and Manaslu ascents did not meet the subsequently adopted true-summit criteria. He returned to both peaks and completed the verified series in October 2021. [19]",

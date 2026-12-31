@@ -45,13 +45,13 @@ export const jostKobusch2026: Article = {
     { heading: "The West Ridge: a very different Everest" },
     { image: "/images/everest-aerial.webp", alt: "Aerial view of Everest and Nuptse from a glider, with the long snowy West Ridge visible.", caption: "Everest and Nuptse from a glider, January 2014." },
     "Most spring climbers approaching Everest from Nepal follow the South Col route pioneered in 1953. Kobusch’s intended route instead approaches the Lho La, a pass between Nepal and Tibet, and follows Everest’s long western ridge system. The upper route he has discussed leads towards the Hornbein Couloir on the north face. [4] [10]",
-    { routeTitle: "Kobusch’s intended West Ridge line", routeEyebrow: "Route geography", route: [
+    { routeTitle: "Kobusch’s intended West Ridge line", routeEyebrow: "Route geography", routeIllustration: "kobusch-west-ridge", route: [
       { label: "Khumbu Glacier approach", detail: "Lower approach from the Nepal side." },
       { label: "Lho La", level: "About 6,000 m", detail: "Camp II during the December 2026 push." },
       { label: "West Shoulder and upper ridge", level: "7,537 m", detail: "Kobusch’s reported 2024 high point lies above the shoulder." },
       { label: "Hornbein Couloir", detail: "Steep passage on the mountain’s north face." },
       { label: "Everest summit", level: "8,849 m", detail: "Intended endpoint; not yet reached by Kobusch." }
-    ], note: "Schematic sequence of terrain, not a map, climbing guide or record of a completed ascent. High point is the reported 2024 measurement. [5] [10]" },
+    ], note: "Schematic sequence of terrain, not a map, climbing guide or record of a completed ascent. High point is the reported 2024 measurement. [5] [10] [18]" },
     { image: "/images/lho-la-2007.webp", alt: "Lho La seen above the broken ice and moraine of the Khumbu Glacier.", caption: "Lho La above the Khumbu Glacier, April 2007.", variant: "portrait" },
     "The West Ridge is not an unclimbed summer route. On 22 May 1963, Americans Tom Hornbein and Willi Unsoeld made the summit by way of the West Ridge and Hornbein Couloir before descending the South Col route. A Yugoslav expedition subsequently opened the West Ridge Direct in 1979. These climbs established different route variants; Kobusch is targeting a winter ascent via his own intended line, not the first ascent of the ridge itself. [11]",
     { heading: "Three winters of experience" },
@@ -98,7 +98,8 @@ export const jostKobusch2026: Article = {
       { id: 14, title: "Jost Kobusch — Nangpai Gosum II", url: "https://jostkobusch.de/en/nangpai-gosum-2/", description: "Firsthand account of his 2017 expedition." },
       { id: 15, title: "The Himalayan Times — Nangpai Gosum II first ascent", url: "https://thehimalayantimes.com/ampArticle/210444", description: "Nepal’s tourism department recognition of the first ascent." },
       { id: 16, title: "Guinness World Records — First winter climb of Everest", url: "https://www.guinnessworldrecords.com/world-records/550487-first-winter-climb-of-everest", description: "1980 Polish ascent and definitions of the winter season." },
-      { id: 17, title: "Guinness World Records — Ang Rita Sherpa’s oxygen-free winter ascent", url: "https://www.guinnessworldrecords.de/world-records/470259-first-winter-climb-of-everest-without-supplementary-oxygen", description: "Record date of 22 December 1987." }
+      { id: 17, title: "Guinness World Records — Ang Rita Sherpa’s oxygen-free winter ascent", url: "https://www.guinnessworldrecords.de/world-records/470259-first-winter-climb-of-everest-without-supplementary-oxygen", description: "Record date of 22 December 1987." },
+      { id: 18, title: "Jost Kobusch — Why Everest in winter is a completely different mountain", url: "https://jostkobusch.de/en/why-everest-in-winter-is-a-completely-different-mountain/", description: "Firsthand description of his planned West Ridge line and Hornbein Couloir objective; source for the schematic." }
     ] }
   ]
 };

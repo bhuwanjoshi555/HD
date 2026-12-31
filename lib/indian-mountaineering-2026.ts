@@ -23,6 +23,7 @@ export const indianMountaineering2026: Article = {
       { label: "Himachal Pradesh", value: "Tharang II · 6,027 m (GPS)", note: "First recorded Indian ascent, 22 September." },
       { label: "Sikkim", value: "Tenchenkhang · 6,010 m", note: "Local mountain guides reached the summit on 7 October." }
     ], note: "First-ascent claims are attributed to their sources; not all individual summit records have been independently corroborated. [1] [2] [5] [7]" },
+    { geography: "india-2026-region" },
     { heading: "Ladakh: twenty first ascents in twenty-three days" },
     { image: "/images/zanskar-rangdum-2012.webp", alt: "Rocky snow-dusted peaks of the Zanskar range viewed from Rangdum in Ladakh.", caption: "The Zanskar range at Rangdum, 1 June 2012 (file photo)." },
     "On 25 September, the Ministry of Defence announced that the National Institute of Mountaineering and Adventure Sports (NIMAS), based in Dirang, Arunachal Pradesh, had climbed twenty previously unclimbed peaks above 6,000 metres in Ladakh in twenty-three days. Colonel Ranveer Singh Jamwal led the twenty-member expedition. Chamser–Lungser, Gyama Nala and Chokula were among the areas named in the announcement. [1]",

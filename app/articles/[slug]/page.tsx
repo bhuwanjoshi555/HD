@@ -114,7 +114,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           if (typeof block !== "string" && "list" in block && previous && typeof previous !== "string" && "heading" in previous && previous.heading === "Related reading") return null;
           if (typeof block === "string") return <p key={index}>{renderText(block)}</p>;
           if ("heading" in block) return <h2 key={index} id={article.feature ? (block.anchor ?? headingId(block.heading)) : undefined}>{block.heading}</h2>;
-          if ("facts" in block || "timeline" in block || "route" in block || "profiles" in block || "references" in block) return <EditorialFeature key={index} block={block} />;
+          if ("facts" in block || "timeline" in block || "route" in block || "geography" in block || "profiles" in block || "references" in block) return <EditorialFeature key={index} block={block} />;
           if ("image" in block) return (
             <figure key={index} className={`article-figure${block.variant === "artifact" ? " artifact-figure" : block.variant === "portrait" ? " portrait-figure" : ""}`}>
               <Image unoptimized src={block.image} alt={block.alt} width={imageCredits[block.image]?.width ?? 1600} height={imageCredits[block.image]?.height ?? 1000} loading="lazy" decoding="async" />

@@ -14,7 +14,7 @@ export function ArticleCard({ article, featured = false, headingLevel = "h3" }: 
         <Link href={url} className="card-image-link" aria-label={article.title}>
           <Image unoptimized className="card-image" src={article.image} alt={article.imageAlt} width={credit?.width ?? 1600} height={credit?.height ?? 1000} style={{ objectPosition: article.imagePosition }} loading={featured ? "eager" : "lazy"} decoding="async" />
         </Link>
-        <ImageCredit src={article.image} caption={article.imageCaption} className="card-image-caption" />
+        <ImageCredit src={article.image} caption={article.imageCaption} className="card-image-caption" compact />
       </figure>
       <div className="card-copy">
         <div className="kicker"><Link href={`/category/${slugify(article.category)}`}>{article.category}</Link> <span aria-hidden="true"> / </span> <time dateTime={article.date}>{formatDate(article.date)}</time></div>

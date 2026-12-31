@@ -39,13 +39,7 @@ export const himalayanAvalanche2026: Article = {
     "The Defence Geoinformatics Research Establishment (DGRE) issued an orange avalanche warning for terrain above 2,900 metres in Uttarkashi, Chamoli, Rudraprayag, Pithoragarh and Bageshwar. The warning reported by PTI applied from 5 p.m. on 28 December to 5 p.m. on 29 December. [4]",
     "The warning was a forecast of hazardous conditions, not evidence that an avalanche had occurred in each district. No fatalities in Uttarakhand arising from this particular weather episode were confirmed in the sources reviewed for this report. The specified warning period has ended, but that does not demonstrate that the snowpack is safe; a subsequent bulletin should be checked before travel.",
     { heading: "Regional situation at a glance" },
-    { table: [
-      ["Region", "Situation reported", "Status on 29 December"],
-      ["Sonamarg and Gurez, J&K", "Avalanches, fatalities and isolation", "Evacuation and recovery operations"],
-      ["Churah, Chamba", "Five forest workers reported missing", "Search underway"],
-      ["Lahaul and other parts of Himachal", "Stranded vehicles and snow-blocked roads", "Rescues and road clearance"],
-      ["Five high-altitude districts, Uttarakhand", "Orange avalanche warning above 2,900 m", "Specified warning expired at 5 p.m.; check newer bulletins"]
-    ] },
+    { geography: "avalanche-2026-region" },
     { heading: "Why avalanche danger can persist after snowfall" },
     "The India Meteorological Department’s 27 December briefing identified an active western disturbance as the source of the precipitation. Avalanche danger can persist after a storm has passed. [5]",
     "Fresh snow increases the load on existing layers of the snowpack. Wind can also redistribute snow and concentrate it on particular slopes, even where the snowfall itself appears less substantial. Whether the new load bonds to underlying snow depends on local conditions, including temperature, terrain and the structure of the snowpack. [11] [12]",

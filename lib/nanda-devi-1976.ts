@@ -52,7 +52,7 @@ export const nandaDevi1976: Article = {
     "Indian expedition members and porters carried supplies into the Sanctuary and worked above base camp. Carter recorded that carriers trained by Nirmal Singh reached 6,850 metres. Devi helped arrange baggage clearance in Delhi and spoke to the porters in Nepali. [1] [2]",
     { heading: "The northern route takes shape" },
     "The approach was already eventful: Marty Hoey became seriously ill and was evacuated by an Indian Air Force helicopter on 21 July. The expedition established its advanced base in late July 1976. [2] August was spent building a line through the lower and middle slopes, with climbers carrying equipment and fixing ropes between camps. The monsoon complicated both the climbing and supply work. Steep quartzite and unstable snow meant that a relatively short distance on the mountain could require considerable effort. [1] [2]",
-    { routeEyebrow: "1976 northern route", routeTitle: "From the Sanctuary to the main summit", route: [
+    { routeIllustration: "nanda-devi-1976", routeEyebrow: "1976 northern route", routeTitle: "From the Sanctuary to the main summit", route: [
       { label: "Advanced base camp", level: "≈ 5,425 m", detail: "Established in late July below the route." },
       { label: "Camp I", level: "≈ 6,090 m", detail: "First major staging point on the upper mountain." },
       { label: "Camp II", detail: "Intermediate camp supporting progress onto the higher ridge." },

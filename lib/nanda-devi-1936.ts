@@ -65,8 +65,8 @@ export const nandaDevi1936: Article = {
       { date: "29 Aug", title: "The first ascent", detail: "Odell and Tilman reach the main summit and return to their high camp. [3]" },
       { date: "September", title: "Return from the Sanctuary", detail: "The team divides for the journey out; Tilman and Houston cross the eastern rim while others recover expedition supplies. [1] [3]" }
     ] },
-    { routeEyebrow: "1936 expedition route", routeTitle: "Southern ridge · From base to summit", route: [
-      { label: "Advanced base camp", level: "≈ 5,060 m", detail: "Staging and supply point within the Sanctuary." },
+    { routeIllustration: "nanda-devi-1936", routeEyebrow: "1936 expedition route", routeTitle: "Southern ridge · From base to summit", route: [
+      { label: "Advanced base camp", level: "≈ 5,060 m", detail: "Staging and supply point above the South Glacier, reached through the Sanctuary via the Rishi Ganga gorge." },
       { label: "Camp I", level: "≈ 5,850 m", detail: "An early tent site on difficult lower terrain." },
       { label: "Camp II", level: "≈ 6,220 m", detail: "A small rock ledge on the ridge, nicknamed the Gîte." },
       { label: "Camp III", level: "≈ 6,460 m", detail: "A camp on a wider section of the snowy ridge." },

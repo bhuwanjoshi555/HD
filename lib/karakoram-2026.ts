@@ -24,6 +24,7 @@ export const karakoram2026: Article = {
       { label: "Koz Sar · 6,677 m", value: "New south-face route", note: "Japanese party, August." },
       { label: "Sosbun Brakk · 6,414 m", value: "New north-face route", note: "North American party, October." }
     ], note: "These are selected reported results, not a comprehensive summit register. Sources differ on some seasonal outcomes. [1] [3] [4] [6] [7]" },
+    { geography: "karakoram-2026-region" },
     { heading: "K2: a summer without a summit" },
     "At 8,611 metres, K2 is the highest mountain in the Karakoram. The summer months offer the usual opportunity to climb it, but in 2026 the weather repeatedly interrupted acclimatisation, rope-fixing and the movement of supplies.",
     "In July, Everest Chronicle reported that roughly fifty climbers were waiting at base camp for the winds to ease. There was still no firm date for a summit attempt. By 16 August, Dawn was reporting that the K2 season had ended without an ascent. AscentIndex's later review identified it as the first summitless year since 2020. [1] [2] [8]",

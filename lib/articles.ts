@@ -20,10 +20,11 @@ import { kedartal2026 } from "./kedartal-2026";
 export type Block =
   | string
   | { heading: string; anchor?: string }
+  | { geography: "nanda-devi-east-2019" | "dkd-2022" | "kobusch-elevation-2026" | "broad-peak-winter-2026" | "gangapurna-2026" | "everest-2026-routes" | "everest-2026-summits" | "karakoram-2026-region" | "india-2026-region" | "purja-2019-legacy" | "avalanche-2026-region" }
   | { image: string; alt: string; caption: string; variant?: "artifact" | "portrait" }
   | { facts: { label: string; value: string; note?: string }[]; note?: string }
   | { timeline: { date: string; title: string; detail: string }[] }
-  | { route: { label: string; level?: string; detail: string }[]; note: string; routeTitle?: string; routeEyebrow?: string; routeIllustration?: "changabang-1974" }
+  | { route: { label: string; level?: string; detail: string }[]; note: string; routeTitle?: string; routeEyebrow?: string; routeIllustration?: "changabang-1974" | "everest-1953" | "annapurna-1950" | "nanda-devi-1936" | "nanda-devi-1976" | "kobusch-west-ridge" | "kedartal" | "manaslu-2026" }
   | { profiles: { name: string; role: string; detail: string }[] }
   | { references: { id: number; title: string; url: string; description: string }[] }
   | { list: (string | { text: string; href: string })[] }

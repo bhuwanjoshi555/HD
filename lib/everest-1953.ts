@@ -58,7 +58,7 @@ export const everest1953: Article = {
     { image: "/images/john-hunt-1958.webp", alt: "Archival group photograph of mountaineers including John Hunt in the Caucasus in 1958.", caption: "John Hunt in the Caucasus, July 1958." },
     { heading: "How they reached the upper mountain" },
     "The route chosen by Hunt's team was the same broad southern line explored by the Swiss. The expedition established its base in April, then spent weeks constructing and stocking a chain of camps. The Khumbu Icefall presented a maze of moving ice, crevasses and unstable blocks. Beyond it, the Western Cwm was a wide glacial basin surrounded by Everest, Lhotse and Nuptse. The Lhotse Face was steep ice; getting a party and its supplies across it and onward to the South Col was a major undertaking in its own right. [1] [2]",
-    { route: [
+    { routeIllustration: "everest-1953", route: [
       { label: "Base Camp", level: "≈ 5,300 m", detail: "The starting point on the Nepal side, below the icefall." },
       { label: "Khumbu Icefall", detail: "Broken glacier with deep crevasses and unstable ice." },
       { label: "Western Cwm", detail: "High glacial valley beneath Everest and Lhotse." },

@@ -48,6 +48,7 @@ export const gangapurna2026: Article = {
     "The search teams located expedition equipment before finding the two men. Reports placed the recovery area on the southern side of the mountain, at roughly 6,200–6,300 metres. The Kathmandu Post reported that their remains were taken to Tribhuvan University Teaching Hospital in Kathmandu. The expedition organiser, Cosmo Adventure, worked with the relevant authorities and Japanese Embassy. [1] [4] [9]",
     { heading: "Gangapurna or Gangapurna West?" },
     "These are distinct summits, separated in elevation by 315 metres. Confusing the two can change both the history of a proposed first ascent and the interpretation of the expedition route.",
+    { geography: "gangapurna-2026" },
     { table: [
       ["", "Gangapurna", "Gangapurna West"],
       ["Elevation", "7,455 m", "7,140 m"],
@@ -83,7 +84,8 @@ export const gangapurna2026: Article = {
       { id: 11, title: "Himalayan Database — Gangapurna", url: "https://himalayan-database.climbing-history.org/peak/GANG", description: "Main summit, first ascent and historical expeditions." },
       { id: 12, title: "American Alpine Journal — Gangapurna West north-face attempt", url: "https://publications.americanalpineclub.org/articles/13201214487/Gangapurna-West-North-Face-Attempt", description: "The Italian attempt and background on the 2016 Korean expedition." },
       { id: 13, title: "Piolets d’Or — Gangapurna 2016", url: "https://www.pioletsdor.net/index.php/en/historique/home-2/ascensions-laureates-2017/84-gangapurna-7-455m-nepal", description: "Awarded ascent of the main mountain’s south face." },
-      { id: 14, title: "Kumamoto Nichinichi Shimbun — Kyodo report", url: "https://kumanichi.com/articles/2049920", description: "Japanese reporting on the guide, expedition and search." }
+      { id: 14, title: "Kumamoto Nichinichi Shimbun — Kyodo report", url: "https://kumanichi.com/articles/2049920", description: "Japanese reporting on the guide, expedition and search." },
+      { id: 15, title: "Sigdel et al. — Retreating Glacier and Advancing Forest Over the Past 200 Years in the Central Himalayas (JGR: Biogeosciences, 2020)", url: "https://doi.org/10.1029/2020JG005751", description: "Peer-reviewed study of Gangapurna and Annapurna III glaciers, the Manang valley, glacial lake and Marsyangdi River; geographical basis of the original schematic." }
     ] }
   ]
 };

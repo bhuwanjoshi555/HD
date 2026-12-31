@@ -63,6 +63,7 @@ export const broadPeakWinter2026: Article = {
     "Broad Peak lies near K2 at the head of the Baltoro Glacier system, beyond Concordia. An expedition must transport supplies through the Karakoram valleys before it reaches the mountain. During the summer, this approach can be planned around established camps and trails. In late December, snowfall can make transport unreliable and extend the journey.",
     "In the 28 December report, Urubko described difficult progress on the approach because of fresh snow. The pair intended to continue from Paiju towards the next camp, but that reported plan is not confirmation that they subsequently arrived there. The same storms that delayed flights also affected trails and communications in Gilgit-Baltistan. [2]",
     "The western side of Broad Peak has been the usual approach since the 1957 expedition. It leads to a high ridge before the main summit, rather than offering a straightforward finish from the last camp. Winter introduces additional uncertainty about snow accumulation, exposure to wind and the time available to descend safely. [8] [10] [11]",
+    { geography: "broad-peak-winter-2026" },
     { heading: "The next expedition updates", anchor: "what-to-watch-in-january-and-february-2027" },
     "The next confirmed milestone for either party will be arrival at base camp. Reports of each team’s progress should also establish whether they are sharing any route preparation or other assistance.",
     "Neither party has announced a confirmed summit date.",
@@ -78,7 +79,8 @@ export const broadPeakWinter2026: Article = {
       { id: 8, title: "American Alpine Journal — The Line of Life", url: "https://americanalpineclub.org/publications/aaj/the-line-of-life/", description: "Denis Urubko's own account of his 2005 Broad Peak route." },
       { id: 9, title: "AscentIndex — Pereira's Broad Peak objective", url: "https://ascentindex.com/news/pereira-solo-winter-broad-peak-2026/", description: "27 December analysis contrasting expedition styles and winter calendar definitions." },
       { id: 10, title: "The Himalayan Journal — Broad Peak and Chogolisa, 1957", url: "https://himalayanclub.org/hj/21/1/broad-peak-and-chogolisa-1957/", description: "Kurt Diemberger's first-person account of the Austrian expedition." },
-      { id: 11, title: "American Alpine Journal — Broad Peak west face", url: "https://americanalpineclub.org/publications/aaj/broad-peak-8047m-west-face-partial-new-route-and-tragedy/", description: "Route geography and historical routes on Broad Peak." }
+      { id: 11, title: "American Alpine Journal — Broad Peak west face", url: "https://americanalpineclub.org/publications/aaj/broad-peak-8047m-west-face-partial-new-route-and-tragedy/", description: "Route geography and historical routes on Broad Peak." },
+      { id: 12, title: "Central Karakoram National Park — Guidebook and regional map", url: "https://www.evk2cnr.org/public/file/292/cknp-guidebook.pdf#page=68", description: "Regional geography for the Baltoro approach, Concordia and Broad Peak base camp; consulted for the original schematic, not reproduced." }
     ] }
   ]
 };

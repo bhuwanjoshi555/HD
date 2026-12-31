@@ -66,12 +66,12 @@ export const kedartal2026: Article = {
     "Kedartal takes its name from Kedar, a name of Lord Shiva. It lies above 4,700 metres in Gangotri National Park, surrounded by Thalay Sagar, Bhrigupanth, the Jogin peaks and other high summits. Gangotri, the trailhead, is one of the four sacred destinations in Uttarakhand’s Char Dham pilgrimage. The high lake is a separate, demanding wilderness destination, not an ordinary extension of the temple visit. [4]",
     "The route ascends from forest named for the Himalayan birch, or bhoj, through alpine grazing grounds to the glacial basin. Conditions can differ substantially between Gangotri and the exposed upper trail.",
     { heading: "From Gangotri to the lake" },
-    { routeTitle: "Gangotri · Kedartal", routeEyebrow: "Elevation profile", route: [
+    { routeTitle: "Gangotri · Kedartal", routeEyebrow: "Valley geography", routeIllustration: "kedartal", route: [
       { label: "Gangotri", level: "About 3,100 m", detail: "Pilgrimage town and trailhead." },
       { label: "Bhoj Kharak", level: "About 3,900 m", detail: "First major camping area, reached by a steep ascent through forested terrain." },
       { label: "Kedar Kharak", level: "About 4,350 m", detail: "High alpine meadow and common staging area towards the lake." },
       { label: "Kedartal", level: "Above 4,700 m", detail: "Glacial lake beneath the high peaks." }
-    ], note: "Approximate elevations from Uttarakhand Tourism’s route and destination descriptions. This is a schematic, not a navigation guide; actual routes and camp elevations vary. [4] [12]" },
+    ], note: "Approximate elevations from Uttarakhand Tourism’s route and destination descriptions. This is a schematic, not a navigation guide; actual routes and camp elevations vary. Landscape relationships are based on Ashok Abbey’s account in the Himalayan Journal. [4] [12] [17]" },
     { table: [
       ["Stage", "Approximate distance", "Typical published walking time"],
       ["Gangotri to Bhoj Kharak", "7–8 km", "5–6 hours"],
@@ -118,7 +118,8 @@ export const kedartal2026: Article = {
       { id: 13, title: "UIAA Medical Commission — Altitude illness", url: "https://www.theuiaa.org/uiaa-medical-advice-emergency-field-management-of-acs-hape-and-hace/", description: "Guidance on conservative ascent profiles and acclimatisation." },
       { id: 14, title: "The Times of India — Gangotri trail closures, 1 October", url: "https://timesofindia.indiatimes.com/city/dehradun/gangotri-trekking-routes-shut-after-rain-snow/articleshow/134624946.cms", description: "Earlier weather-related park closure and damaged routes." },
       { id: 15, title: "Rozana Spokesman — Winter park closures, 1 December", url: "https://rozanaspokesman.com/news/uttarakhand/011226/gangotri-national-park-shuts-three-gates-for-winter-nelang-naga-stays.html", description: "Dated report on seasonal restrictions and the Kedartal entrance." },
-      { id: 16, title: "UIAA — Route-planning criteria", url: "https://www.theuiaa.org/mountain-skills-criteria-to-consider-when-planning-a-route/", description: "Mountain safety guidance on objective hazards, decisions and group readiness." }
+      { id: 16, title: "UIAA — Route-planning criteria", url: "https://www.theuiaa.org/mountain-skills-criteria-to-consider-when-planning-a-route/", description: "Mountain safety guidance on objective hazards, decisions and group readiness." },
+      { id: 17, title: "Ashok Abbey — Kedar Ganga Valley (Himalayan Journal, vol. 75, 2020)", url: "https://www.himalayanclub.org/hj/75/8/kedar-ganga-valley/", description: "Detailed geographical account of the lake, Kedar Bamak, surrounding peaks, river and general trekking stages; basis of the original schematic." }
     ] }
   ]
 };

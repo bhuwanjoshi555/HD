@@ -52,6 +52,14 @@ export const manaslu2026: Article = {
     "Fixed ropes are a means of protection and movement across difficult terrain. They do not prevent additional snowfall, stabilise an avalanche-prone slope or ensure that the descent will remain possible. Once the route was covered by new snow, the earlier achievement of opening it could not substitute for a new assessment.",
     "Equipment could no longer be moved reliably between camps, interrupting planned acclimatisation and resupply.",
     "On 22 September, further route work was abandoned. Guides later reported that even access to base camp had become difficult. [9] [1]",
+    { routeTitle: "Manaslu · Northeast face", routeEyebrow: "Standard route geography", routeIllustration: "manaslu-2026", route: [
+      { label: "Base Camp", level: "≈ 4,800 m", detail: "The expedition staging area above Samagaun." },
+      { label: "Camp I", level: "≈ 5,600 m", detail: "Lower mountain camp." },
+      { label: "Camp II", level: "≈ 6,400 m", detail: "Intermediate high-altitude camp." },
+      { label: "Camp III", level: "≈ 6,800 m", detail: "Upper-mountain camp, below the final high camp." },
+      { label: "Camp IV", level: "≈ 7,500 m", detail: "Final high camp below the summit ridge." },
+      { label: "True summit", level: "8,163 m", detail: "The highest point is distinct from the high foresummit, recorded at 8,156 m." }
+    ], note: "The camp elevations are historical reference figures from a 2022 expedition recorded by the Himalayan Database, not measured 2026 camp elevations. Camp sites vary between teams and seasons. The database distinguishes the high foresummit from the true summit. [13] [14]" },
     { heading: "Samagaun and the people behind the expeditions" },
     { image: "/images/samagaun-village-2024.webp", alt: "Stone village buildings and prayer flags beneath snowy Himalayan mountains in Samagaun.", caption: "Samagaun village, Gorkha district, Nepal, 2024." },
     "Samagaun, in the inhabited valley below Manaslu, serves as a staging point for expeditions.",
@@ -74,7 +82,9 @@ export const manaslu2026: Article = {
       { id: 9, title: "Everest Chronicle — First summit window closes", url: "https://everestchronicle.com/manaslu-summit-push-abandoned-as-heavy-snow-closes-first-weather-window", description: "The renewed route-fixing attempt and retreat on 22 September." },
       { id: 10, title: "8K Expeditions — 2026 Manaslu season conclusion", url: "https://8kexpeditions.com/new-and-event/8k-expeditions-concludes-the-2026-manaslu-expedition-season", description: "Firsthand operator statement, 27 September." },
       { id: 11, title: "Nepal Tourism Board — Mount Manaslu", url: "https://ntb.gov.np/mount-manaslu", description: "Geographical and early expedition history." },
-      { id: 12, title: "Himalayan Database — Manaslu", url: "https://himalayan-database.climbing-history.org/peak/MANA", description: "Expedition records and first-ascent information." }
+      { id: 12, title: "Himalayan Database — Manaslu", url: "https://himalayan-database.climbing-history.org/peak/MANA", description: "Expedition records and first-ascent information." },
+      { id: 13, title: "Himalayan Database — Manaslu northeast face expedition, autumn 2022", url: "https://himalayan-database.climbing-history.org/expedition/MANA22318/2022", description: "Historical reference camp elevations and the recorded true summit; not 2026 camp data." },
+      { id: 14, title: "Himalayan Database — Manaslu northeast face expedition, autumn 2021", url: "https://himalayan-database.climbing-history.org/expedition/MANA21309/2021", description: "Records the high foresummit at 8,156 m, distinct from the true summit." }
     ] }
   ]
 };
