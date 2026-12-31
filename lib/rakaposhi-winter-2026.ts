@@ -16,7 +16,7 @@ export const rakaposhiWinter2026: Article = {
   imageCaption: "Rakaposhi from the Karakoram Highway near Hunza, April 2018 (file photo).",
   body: [
     "As the year comes to a close, another winter expedition is taking shape in Pakistan's Karakoram. Abid Baig, a climber from Hunza, and Switzerland's Yanick Ueltschi are preparing to attempt Rakaposhi, a 7,788-metre peak that rises above the valleys of Gilgit-Baltistan.",
-    "The pair were in Hunza with their equipment ready when ExplorersWeb spoke to Ueltschi on 30 December. They were still waiting for their climbing permit. There has been no confirmed departure for the mountain in the reports available on 31 December. [1]",
+    "By 30 December, both climbers had assembled their equipment in Hunza and were awaiting their climbing permit. There has been no confirmed departure for the mountain in the reports available on 31 December. [1]",
     { heading: "A small team with a tight schedule" },
     "Ueltschi has to return home by the end of January, leaving the two climbers little room for delays. Their plan is to spend roughly a week acclimatising, with an initial climb to around 6,000 metres, before looking for suitable weather to go higher. Neither intends to use bottled oxygen or fixed ropes. [1]",
     "For Baig, the mountain stands close to home. Ueltschi also knows the Karakoram in winter, having attempted Batura I in February 2025. Their decision to climb with a small team means that both will have to share the work of finding a line, carrying equipment and establishing shelter. [1]",
@@ -35,15 +35,14 @@ export const rakaposhiWinter2026: Article = {
     "On 25 June 1958, Mike Banks and Tom Patey reached the summit as members of a joint British-Pakistani forces expedition. The team's account in the Alpine Journal describes a difficult climb along the southwest spur. Even during June, the summit pair encountered bitter wind and blowing snow. [3]",
     "The 1958 expedition required considerable teamwork and preparation. Banks had already made an attempt two years earlier. [3] Rakaposhi's second ascent did not take place until 1979, when a Polish-Pakistani expedition climbed the northwest ridge. Among the climbers who reached the summit that July were Anna Czerwinska and Krystyna Palmowska. [4]",
     { heading: "What comes next" },
-    "Permit applications for winter expeditions to Rakaposhi and Broad Peak had already been reported in early December. [5] For Baig and Ueltschi, the immediate priority is getting onto the mountain. Once that happens, their acclimatisation progress will offer a better indication of what might be possible in January.",
+    "For Baig and Ueltschi, the immediate priority is getting onto the mountain. Once that happens, their acclimatisation progress will offer a better indication of what might be possible in January.",
     "For now, the summit attempt remains an ambition rather than a confirmed climb. There is no announced summit date, and the precise route has not been confirmed in the latest reporting.",
     { heading: "Sources and further reading" },
     { references: [
       { id: 1, title: "ExplorersWeb — Rakaposhi expedition preparations", url: "https://explorersweb.com/rakaposhi-climbers-about-to-begin-broad-peak-update/", description: "30 December 2026 report with direct comments from Yanick Ueltschi on permits, acclimatisation and climbing style." },
       { id: 2, title: "Gilgit-Baltistan Tourism Department — Rakaposhi Mountain", url: "https://e-tourism.visitgilgitbaltistan.gov.pk/tourist-destinations/rakaposhi", description: "Official geographical and mountaineering background." },
       { id: 3, title: "Alpine Journal — The Ascent of Rakaposhi (1958)", url: "https://www.alpinejournal.org.uk/Contents/Contents_1958_files/AJ63%201958%20159-168%20Brooke%20Rakaposhi.pdf", description: "Contemporary expedition account of the first ascent." },
-      { id: 4, title: "American Alpine Journal — Rakaposhi, second ascent", url: "https://publications.americanalpineclub.org/articles/12198065102/Asia-PakistanKarakoram-Rakaposhi-Second-Ascent-by-New-Route-Northwest-and-Southwest-Ridges", description: "Historical record of the 1979 Polish-Pakistani expedition." },
-      { id: 5, title: "Dawn — Five teams to ascend Broad Peak, Rakaposhi", url: "https://epaper.dawn.com/DetailImage.php?StoryImage=07_12_2026_003_005", description: "7 December 2026 report on winter permits, citing the regional tourism department." }
+      { id: 4, title: "American Alpine Journal — Rakaposhi, second ascent", url: "https://publications.americanalpineclub.org/articles/12198065102/Asia-PakistanKarakoram-Rakaposhi-Second-Ascent-by-New-Route-Northwest-and-Southwest-Ridges", description: "Historical record of the 1979 Polish-Pakistani expedition." }
     ] }
   ]
 };
