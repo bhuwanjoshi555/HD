@@ -20,6 +20,48 @@ export type EditorialImageCredit = {
 };
 
 export const imageCredits: Record<string, EditorialImageCredit> = {
+  "/images/api-himal-2024.webp": {
+    "title": "Mt. Api - 7132m.jpg",
+    "credit": "Bibekkunwar7",
+    "creator": {
+      "@type": "Person",
+      "name": "Bibekkunwar7"
+    },
+    "copyrightNotice": "© Bibekkunwar7",
+    "source": "https://commons.wikimedia.org/wiki/File:Mt._Api_-_7132m.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Api Himal from the base camp area, Darchula, May 2024 (file photo).",
+    "alt": "Snow-covered Api Himal rising above a green valley and rocky ridges in western Nepal.",
+    "changes": "Resized and converted to WebP; display may crop at some screen sizes",
+    "verified": "2026-12-31",
+    "notes": "Own work dated 23 May 2024; EXIF capture date agrees. Original SHA-1 matches Wikimedia Commons API: d587cc724ea7615a880a6886f0f448e170129f06. Contextual photograph, not the winter 2026–27 expedition; adaptation under CC BY-SA 4.0.",
+    "width": 1800,
+    "height": 1200,
+    "sha256": "3c87e76b9830ce040eda54e5ffd49c61b459040891d0aafe3483f4ffd4584369",
+    "sourceBytesSHA256": "1c882bb8b83bcdf185454b731d33c816a82ee041ec92071c3613fc38618e96ec"
+  },
+  "/images/rakaposhi-point-2018.webp": {
+    "title": "Rakaposhi Point.jpg",
+    "credit": "Ahmad Nafees Torwali",
+    "creator": {
+      "@type": "Person",
+      "name": "Ahmad Nafees Torwali"
+    },
+    "copyrightNotice": "© Ahmad Nafees Torwali",
+    "source": "https://commons.wikimedia.org/wiki/File:Rakaposhi_Point.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Rakaposhi from the Karakoram Highway near Hunza, April 2018 (file photo).",
+    "alt": "Rakaposhi's snow-covered slopes and glacier rising above the green trees of the valley in northern Pakistan.",
+    "changes": "Converted to WebP; display may crop at some screen sizes",
+    "verified": "2026-12-31",
+    "notes": "Own work dated 21 April 2018; EXIF capture date agrees. Original SHA-1 308dc89ea70fd8ce347840bcbcc9f7e26fc40039 matches Commons. Contextual photograph, not the 2026–27 expedition. WebP adaptation distributed under CC BY-SA 4.0.",
+    "width": 1600,
+    "height": 1067,
+    "sha256": "c03c19ec6f2e1e1f302ade2c019cfb270b9fb531868de153ff471621de188c7e",
+    "sourceBytesSHA256": "b49bb3fa045dc6892e99622b55a36b636dc83a7a8e006734b0e0e81cff3daba5"
+  },
   "/images/avalanche-supplied-2026.webp": {
     "title": "Supplied avalanche photograph",
     "credit": "Image supplied to Himalayan Dispatch",

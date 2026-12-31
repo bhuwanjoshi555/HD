@@ -1,29 +1,29 @@
-/** Altitudes in metres, using the 29 December report's tracker snapshot, not live data. */
+/** Dated progress summary. The 31 December figure is a ground-team estimate, not GPS. */
 const readings = [
-  { name: "Camp I", value: 5700, detail: "Map marker" },
-  { name: "Last fix", value: 5921, detail: "7:42 p.m. Nepal time", observed: true },
-  { name: "Lho La", value: 5981, detail: "Map reference" },
-  { name: "Camp II", value: 6050, detail: "Map marker · arrival unconfirmed" },
+  { name: "29 Dec · evening fix", value: 5921, detail: "7:42 p.m. Nepal time · tracker" },
+  { name: "30 Dec · day's high", value: 6087, detail: "2:13 p.m. Nepal time · tracker" },
+  { name: "30 Dec · evening fix", value: 5956, detail: "7:59 p.m. Nepal time · tracker" },
+  { name: "31 Dec · reported camp", value: 6400, detail: "Before dark · ground-team report, approximate", approximate: true },
 ];
 export function KobuschElevationSnapshot() {
   return (
     <figure className="route-figure kobusch-snapshot">
       <div className="route-heading">
-        <span>29 December 2026 · satellite tracker</span>
-        <h3>Between Camp I and Camp II</h3>
-        <p>Recorded altitude compared with map reference elevations</p>
+        <span>29–31 December 2026 · expedition progress</span>
+        <h3>Three days on the West Ridge</h3>
+        <p>Reported elevations from the renewed winter push</p>
       </div>
       <div className="kobusch-elevation-chart">
-        <div className="kobusch-axis" aria-hidden="true"><span>5,600 m</span><span>5,850 m</span><span>6,100 m</span></div>
+        <div className="kobusch-axis" aria-hidden="true"><span>5,500 m</span><span>6,000 m</span><span>6,500 m</span></div>
         {readings.map(reading => (
-          <div key={reading.name} className={`kobusch-elevation-row${reading.observed ? " observed" : ""}`}>
-            <div className="kobusch-elevation-label"><strong>{reading.name}</strong><b>{reading.value.toLocaleString("en-US")} m</b></div>
-            <div className="kobusch-elevation-track" aria-hidden="true"><span style={{width:`${(reading.value-5600)/500*100}%`}}/></div>
+          <div key={reading.name} className={`kobusch-elevation-row${reading.approximate ? " observed" : ""}`}>
+            <div className="kobusch-elevation-label"><strong>{reading.name}</strong><b>{reading.approximate ? "≈ " : ""}{reading.value.toLocaleString("en-US")} m</b></div>
+            <div className="kobusch-elevation-track" aria-hidden="true"><span style={{width:`${(reading.value-5500)/1000*100}%`}}/></div>
             <span className="kobusch-elevation-detail">{reading.detail}</span>
           </div>
         ))}
       </div>
-      <figcaption className="route-caption">Source: the public expedition tracker, as recorded in this dispatch on 29 December 2026. The graph starts at 5,600 m. Differences are vertical only, not climbing distances. This is a dated snapshot, not live tracking, and does not confirm a Camp II arrival.</figcaption>
+      <figcaption className="route-caption">Sources: The Tourism Times (30–31 December) and Everest Chronicle (31 December). The last bar is an approximate camp elevation reported by the ground team, not a satellite fix. The scale begins at 5,500 m; this is not live tracking.</figcaption>
     </figure>
   );
 }

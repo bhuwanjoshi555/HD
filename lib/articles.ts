@@ -1,3 +1,5 @@
+import { apiHimalWinter2026 } from "./api-himal-winter-2026";
+import { rakaposhiWinter2026 } from "./rakaposhi-winter-2026";
 import { gurezAvalanche2026 } from "./gurez-avalanche-2026";
 import { changabang1974 } from "./changabang-1974";
 import { indianMountaineering2026 } from "./indian-mountaineering-2026";
@@ -51,6 +53,8 @@ export type Article = {
 };
 
 const rawArticles: Article[] = [
+  apiHimalWinter2026,
+  rakaposhiWinter2026,
   gurezAvalanche2026,
   changabang1974,
   indianMountaineering2026,
@@ -110,6 +114,8 @@ export function getCategory(slug: string) {
 
 // Editorially selected subjects rather than indiscriminate "latest" recommendations.
 const relatedSlugs: Record<string, string[]> = {
+  "api-himal-winter-expedition-2026-27-nepal-mountain-guides": ["rakaposhi-winter-2026-27-abid-baig-yanick-ueltschi", "indian-mountaineering-2026-first-ascents-expeditions", "broad-peak-winter-2026-27"],
+  "rakaposhi-winter-2026-27-abid-baig-yanick-ueltschi": ["broad-peak-winter-2026-27", "karakoram-climbing-season-2026-k2-gasherbrum-new-routes", "jost-kobusch-everest-winter-second-push-december-29"],
   "gurez-avalanche-2026-kashmir": ["himalayan-avalanche-crisis-december-2026", "kedartal-trek-avalanche-uttarkashi", "draupadi-ka-danda-ii-avalanche-2022"],
   "changabang-1974-first-ascent": ["nanda-devi-1936-first-ascent", "nanda-devi-unsoeld-1976", "martin-moran-nanda-devi-east-2019"],
   "indian-mountaineering-2026-first-ascents-expeditions": ["karakoram-climbing-season-2026-k2-gasherbrum-new-routes", "nanda-devi-1936-first-ascent", "martin-moran-nanda-devi-east-2019"],

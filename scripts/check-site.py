@@ -256,7 +256,11 @@ assert all("kobusch-west-map-title" not in page.ids for path, page in pages.item
 snapshot_path = "/articles/jost-kobusch-everest-winter-second-push-december-29"
 assert "kobusch-elevation-chart" in sources[snapshot_path]
 assert "not live tracking" in sources[snapshot_path]
-assert "arrival unconfirmed" in sources[snapshot_path]
+assert "approximate camp elevation reported by the ground team, not a satellite fix" in sources[snapshot_path]
+assert "6,400 m" in sources[snapshot_path] and "6,087 m" in sources[snapshot_path]
+assert "kobusch-pitches-tent-at-6400m-on-third-day-of-everest-push" in sources[snapshot_path]
+assert pages[snapshot_path].ld[0]["datePublished"] == "2026-12-29"
+assert pages[snapshot_path].ld[0]["dateModified"] == "2026-12-31"
 assert "kobusch-west-map-title" not in pages[snapshot_path].ids
 broad_path = "/articles/broad-peak-winter-2026-27"
 assert "broad-peak-winter-map-title" in pages[broad_path].ids
