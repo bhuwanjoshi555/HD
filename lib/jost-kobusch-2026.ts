@@ -19,7 +19,7 @@ export const jostKobusch2026: Article = {
     "Jost Kobusch’s fourth winter expedition to Everest encountered an unexpected obstacle on Christmas Day: the shoulder straps on one of his backpacks broke at around 6,000 metres. The German mountaineer abandoned his initial push, descending to the Pyramid research station near Lobuche in Nepal. [1] [2]",
     "The setback has not ended the expedition. In an interview reported on 27 December, the 34-year-old said he intended to return to the mountain on Tuesday, 29 December, after recovering and replacing the damaged equipment. As of 28 December, that remains a plan, not a confirmed departure. [3]",
     "Kobusch is pursuing a combination of three challenges: Everest in winter, climbing alone above base camp without bottled oxygen, and an ascent by the West Ridge. No successful winter ascent of that route has been recorded. [4]",
-    { facts: [
+    { factsTitle: "Expedition at a glance", facts: [
       { label: "Climber", value: "Jost Kobusch · Germany" },
       { label: "Objective", value: "Everest · 8,849 m" },
       { label: "Climbing style", value: "Solo · no bottled oxygen" },

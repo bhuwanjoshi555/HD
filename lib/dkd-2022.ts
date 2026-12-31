@@ -18,7 +18,7 @@ export const dkd2022: Article = {
     "On the morning of 4 October 2022, an avalanche struck a group of Indian mountaineers high on Draupadi Ka Danda II in Uttarkashi district, Uttarakhand. The climbers were undertaking the Nehru Institute of Mountaineering's advanced course, a programme designed to prepare its participants for expeditions in the high Himalaya. A mass of snow swept members of the party into crevasses, turning a training exercise into a major rescue operation. [1] [2]",
     "Twenty-nine climbers lost their lives or were presumed to have died, among them two NIM instructors. Search teams recovered 27 in October 2022. One more, Indian Navy sailor Vinay Panwar, was found a year later; the recovery of the remaining climber, Army doctor Lieutenant Colonel Deepak Vashisht, has not been confirmed in the reports available for this article. [3] [4] [5]",
     "NIM returned to the mountain to continue the search in 2023 and later reviewed its training practices. In October 2025, the institute climbed DKD II in remembrance of those lost.",
-    { facts: [
+    { factsTitle: "The accident at a glance", facts: [
       { label: "Date", value: "4 October 2022" },
       { label: "Mountain", value: "Draupadi Ka Danda II (DKD II)" },
       { label: "Elevation", value: "5,670 m" },

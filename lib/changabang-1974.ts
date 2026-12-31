@@ -17,7 +17,7 @@ export const changabang1974: Article = {
   body: [
     "By late afternoon on 4 June 1974, six exhausted mountaineers had reached a snowy crest on Changabang in the Garhwal Himalaya. Among them were two Indians, Balwant Singh Sandhu and Tashi Chewang, and four Britons. Then the mist lifted. Sandhu noticed another point on the ridge, slightly higher than the one on which they were sitting.",
     "In his account published the following year, Doug Scott recalled that the climbers drew lots. He and Dougal Haston went on to the highest point while their four companions began the descent. All six are credited in the expedition's first-ascent record. The distinction is a small but fascinating detail in the history of a mountain renowned for its difficulty. [1] [2]",
-    { facts: [
+    { factsTitle: "Expedition at a glance", facts: [
       { label: "First ascent", value: "4 June 1974" },
       { label: "Elevation", value: "6,864 m", note: "22,520 ft in the expedition record" },
       { label: "Location", value: "Chamoli, Uttarakhand", note: "Garhwal Himalaya" },

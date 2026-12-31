@@ -18,7 +18,7 @@ export const nirmalPurja2026: Article = {
   body: [
     "Nirmal Purja, the Nepal-born British mountaineer whose pursuit of the fourteen eight-thousanders brought a new audience to high-altitude climbing, died on Broad Peak in Pakistan’s Karakoram in July 2026. He was 43. Nine other climbers died in the same avalanche, including experienced guides and mountaineers from several countries.",
     "On 1 August, Purja’s expedition company, Elite Exped, confirmed his death. The news followed two days of uncertainty on a mountain where deteriorating conditions complicated the search. Bringing the climbers home would require a separate effort that continued well into August. [1] [2]",
-    { facts: [
+    { factsTitle: "The disaster at a glance", facts: [
       { label: "Avalanche date", value: "30 July 2026" },
       { label: "Location", value: "Broad Peak · Karakoram" },
       { label: "Mountain elevation", value: "8,051 m", note: "Also listed as 8,047 m in some sources" },

@@ -17,7 +17,7 @@ export const jostKobuschSecondPush2026: Article = {
   body: [
     "Jost Kobusch has returned to Mount Everest for his second push of the 2026–27 winter expedition. The German mountaineer’s public satellite tracker recorded him at 5,921 metres at 7:42 p.m. Nepal time on 29 December, following a day of climbing from Lobuche. He had retreated from around 6,000 metres four days earlier when both shoulder straps of his prototype backpack failed. [1] [2]",
     "The latest fix puts him 221 vertical metres above the tracker’s nominal elevation for Camp I (5,700 m). The tracker nevertheless still describes his status as being at Camp I. This is a recorded elevation, not confirmation that he has reached the Lho La pass or established Camp II. No subsequent position or overnight camp had been confirmed when this report was prepared. [1]",
-    { facts: [
+    { factsTitle: "Expedition at a glance", facts: [
       { label: "Last satellite fix", value: "5,921 m", note: "29 December 2026, 7:42 p.m. Nepal time" },
       { label: "Camp I marker", value: "5,700 m", note: "Reached C1 at 6:42 p.m.; recorded elevation 5,721 m" },
       { label: "Lho La map elevation", value: "5,981 m", note: "60 m higher than the last recorded altitude" },

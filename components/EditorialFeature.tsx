@@ -44,8 +44,8 @@ export function EditorialFeature({ block }: { block: StructuredBlock }) {
     return <NandaDeviEast2019Geography />;
   }
   if ("facts" in block) return (
-    <aside className="feature-factbox" aria-label="Expedition fact sheet">
-      <h2 className="feature-panel-title">Expedition at a glance</h2>
+    <aside className="feature-factbox" aria-label={block.factsTitle ?? "Key facts"}>
+      <h2 className="feature-panel-title">{block.factsTitle ?? "Key facts"}</h2>
       <dl className="feature-facts">
         {block.facts.map(fact => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd>{fact.note && <span className="feature-fact-note"><CitedText text={fact.note} /></span>}</div>)}
       </dl>

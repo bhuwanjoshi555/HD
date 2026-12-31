@@ -17,7 +17,7 @@ export const manaslu2026: Article = {
   body: [
     "Manaslu began autumn 2026 with a record number of climbing permits. The route to the 8,163-metre summit opened in mid-September, but a fatal avalanche and heavy snowfall soon forced expeditions to retreat. In early October, teams at base camp were still retrieving buried equipment.",
     "The nine-person rope-fixing team reached the summit on 17 September. As of 3 October, Everest Chronicle had reported no additional summits by the commercial expeditions waiting below. [1] [2]",
-    { facts: [
+    { factsTitle: "The season in numbers", facts: [
       { label: "Elevation", value: "8,163 m", note: "World’s eighth-highest peak" },
       { label: "Permit holders", value: "493" },
       { label: "Expedition teams", value: "41" },

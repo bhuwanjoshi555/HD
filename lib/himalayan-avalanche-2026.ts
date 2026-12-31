@@ -18,7 +18,7 @@ export const himalayanAvalanche2026: Article = {
     "A spell of intense winter weather across the western Himalayas has developed into a serious emergency. Jammu and Kashmir has reported fatalities after avalanches and other snow-related incidents, with tourists evacuated from Sonamarg and bodies recovered in Gurez. In Himachal Pradesh, rescuers are searching for workers reported missing in an avalanche in Chamba. Uttarakhand, meanwhile, has faced avalanche warnings across several high-altitude districts. [1] [2] [3] [4]",
     "The events follow heavy snowfall associated with an active western disturbance. The emergency extends beyond mountaineering routes: roads, settlements, forest work sites and winter tourist destinations have also been affected. [5]",
     "This report is based on information available on the evening of 29 December 2026. Rescue operations were ongoing. The photographs are dated archive images.",
-    { facts: [
+    { factsTitle: "Situation on 29 December", facts: [
       { label: "Jammu and Kashmir", value: "23 reported deaths", note: "Snow-related incidents, including avalanches, according to PTI on 29 December." },
       { label: "Sonamarg", value: "Around 500 evacuated", note: "Earlier official evacuation update on 29 December; not a current stranded-person count." },
       { label: "Himachal Pradesh", value: "Five workers reported missing", note: "Churah, Chamba district; their condition remains unconfirmed in reports reviewed." },

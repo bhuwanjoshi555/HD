@@ -17,7 +17,7 @@ export const nandaDevi1976: Article = {
   body: [
     "On 1 September 1976, three members of an Indo-American expedition stood on the summit of Nanda Devi. They had opened a difficult new line from the north, forty years after Bill Tilman and Noel Odell first climbed the mountain. A second group was still hoping to reach the top. Among them was a young American whose connection to the mountain had begun long before she arrived in Garhwal: Nanda Devi Unsoeld. [1] [2]",
     "Seven days later, at a camp approximately 7,300 metres above sea level, she collapsed as the climbers prepared to retreat. Her father, the celebrated mountaineer Willi Unsoeld, was there. Efforts to revive her failed. She was 22 years old. What caused her death has never been established with medical certainty. [1] [3]",
-    { facts: [
+    { factsTitle: "Expedition at a glance", facts: [
       { label: "Mountain", value: "Nanda Devi main peak", note: "Garhwal Himalaya, Uttarakhand" },
       { label: "Elevation", value: "7,816 m" },
       { label: "Expedition", value: "Indo-American, 1976" },

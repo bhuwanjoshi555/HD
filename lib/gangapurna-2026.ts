@@ -18,7 +18,7 @@ export const gangapurna2026: Article = {
   body: [
     "Two Japanese mountaineers who disappeared in Nepal’s Annapurna massif in October 2026 were found dead after a multi-day search. Hidesuke Taneishi, 40, and Tetsu Hashimoto, 25, had been out of contact since the night of 15 October, when they were reported to be at roughly 7,050 metres. [1] [2]",
     "The expedition held a Gangapurna West permit. A member of the recovery team later reported evidence suggesting the climbers had attempted the higher main Gangapurna instead. Their precise route and the cause of the accident remain uncertain. [3] [4] [5]",
-    { facts: [
+    { factsTitle: "The incident at a glance", facts: [
       { label: "Climbers", value: "Hidesuke Taneishi and Tetsu Hashimoto" },
       { label: "Permitted objective", value: "Gangapurna West · 7,140 m" },
       { label: "Main summit", value: "Gangapurna · 7,455 m" },

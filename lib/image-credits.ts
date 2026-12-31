@@ -26,7 +26,7 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
     "source": "",
     "license": "Original source and reuse terms unverified",
     "licenseUrl": "",
-    "caption": "An avalanche descending a snow-covered mountainside (supplied image; date and location unverified).",
+    "caption": "An avalanche descending a mountainside (illustrative photo; date and location unconfirmed).",
     "alt": "A moving cloud of snow descending a steep snow-covered mountainside.",
     "changes": "Supplied WebP retained unchanged; listing cards may crop the view",
     "verified": "",

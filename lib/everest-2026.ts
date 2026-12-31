@@ -18,7 +18,7 @@ export const everest2026: Article = {
   body: [
     "An unstable tower of ice delayed the start of the 2026 Everest spring climbing season. By late April the route through the Khumbu Icefall was open, and in May a succession of short weather windows brought record summit traffic on the Nepal side.",
     "The season also saw a skier descend both Everest and Lhotse without supplemental oxygen, several individual ascent records and the rescue of a Nepali guide who had been missing for six days. [1] [2] [3] [4]",
-    { facts: [
+    { factsTitle: "The season in numbers", facts: [
       { label: "Everest elevation", value: "8,848.86 m" },
       { label: "Permits issued", value: "494", note: "Nepal, reported 4 June" },
       { label: "Season summit announcement", value: "1,008", note: "Department of Tourism, 29 May" },

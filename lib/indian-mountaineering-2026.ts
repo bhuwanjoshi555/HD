@@ -17,7 +17,7 @@ export const indianMountaineering2026: Article = {
   body: [
     "In September, two expeditions illustrated the range of climbing taking place in India. In Ladakh, a team from NIMAS reported first ascents of twenty peaks above 6,000 metres. Further south, Indian and Argentine soldiers climbed Abi Gamin and Kamet in the Garhwal Himalayas. [1] [2]",
     "There were also new routes to explore in Himachal Pradesh and an ascent by mountain guides from Sikkim. These are some of the domestic expeditions worth recording from 2026, based on accounts published by 29 December.",
-    { facts: [
+    { factsTitle: "Highlights from 2026", facts: [
       { label: "Ladakh", value: "20 reported first ascents", note: "NIMAS expedition; Ministry of Defence announcement on 25 September." },
       { label: "Uttarakhand", value: "Kamet · 7,756 m", note: "Joint Indian and Argentine Army expedition, 21 September." },
       { label: "Himachal Pradesh", value: "Tharang II · 6,027 m (GPS)", note: "First recorded Indian ascent, 22 September." },

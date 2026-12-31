@@ -17,7 +17,7 @@ export const everest1953: Article = {
   body: [
     "At about 11:30 a.m. on 29 May 1953, Tenzing Norgay and Edmund Hillary reached the summit of Everest, on the Nepal–Tibet border. It was the first confirmed ascent of the highest mountain on Earth. The two stayed at the top for around fifteen minutes before descending. [2] [11]",
     "British expeditions had been attempting Everest for more than thirty years. In 1953, John Hunt had an experienced team, equipment tested for high altitude and the benefit of earlier reconnaissance, including the work of the Swiss in 1952.",
-    { facts: [
+    { factsTitle: "Expedition at a glance", facts: [
       { label: "Summit date", value: "29 May 1953" },
       { label: "Summit time (local)", value: "About 11:30 a.m." },
       { label: "Summit elevation", value: "8,848.86 m", note: "2020 joint Nepal–China measurement [9]" },

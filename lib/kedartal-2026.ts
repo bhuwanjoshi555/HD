@@ -19,7 +19,7 @@ export const kedartal2026: Article = {
     "A trekking party was cut off by heavy snowfall and avalanches near Kedartal, above Gangotri in Uttarakhand, on 29 October 2026. Seven trekkers and their local guide went missing on the return journey. [1] [2]",
     "By 6 November, seven bodies had been recovered, and the search was temporarily suspended as snow continued to accumulate. Ratan Ghosh, a 23-year-old from West Bengal, was the one person still unaccounted for. A Bengali-language follow-up published on 24 November confirmed that he had not been found. As of this article’s 28 December update, we have not located a reliable later report confirming his recovery. [2] [3]",
     "National park officials later said they had received a weather warning after the party left and were unable to contact the trekkers.",
-    { facts: [
+    { factsTitle: "The tragedy at a glance", facts: [
       { label: "Incident date", value: "29 October 2026" },
       { label: "Region", value: "Gangotri · Uttarkashi" },
       { label: "Lake elevation", value: "Above 4,700 m" },

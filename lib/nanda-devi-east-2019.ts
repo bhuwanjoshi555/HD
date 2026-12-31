@@ -18,7 +18,7 @@ export const nandaDeviEast2019: Article = {
     "In May 2019, an international climbing expedition led by British mountain guide Martin Moran left Munsiyari in Uttarakhand for Nanda Devi East. The expedition divided into two groups in the mountains. Moran and seven companions went to climb a neighbouring unnamed peak as part of their preparations. They never returned. [1] [2]",
     "An avalanche on 26 May claimed the lives of all eight climbers, according to the Alpine Journal's subsequent record of the season. An extensive search followed, and seven of the climbers were eventually recovered by Indian rescue personnel. Moran was the only member of the group whose remains were not recovered when the search ended. [1] [3] [4]",
     "The avalanche occurred on an unnamed mountain, not on the 7,434-metre summit of Nanda Devi East itself.",
-    { facts: [
+    { factsTitle: "Expedition at a glance", facts: [
       { label: "Main objective", value: "Nanda Devi East (Sunanda Devi), 7,434 m" },
       { label: "Accident location", value: "Unnamed Peak 6477, 6,477 m" },
       { label: "Region", value: "Pithoragarh, Uttarakhand" },

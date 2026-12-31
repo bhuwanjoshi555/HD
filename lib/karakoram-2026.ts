@@ -17,7 +17,7 @@ export const karakoram2026: Article = {
   body: [
     "K2 went unclimbed in the summer of 2026, according to published season reports. Strong winds held up expeditions on the mountain, while teams on Gasherbrum II and Gasherbrum I managed to reach their summits. [1] [2] [3] [4]",
     "Some of the more interesting climbing took place much lower down. In August, three Japanese climbers spent a fortnight on the south face of Koz Sar. In October, a Canadian-American team put up a new line on the north face of Sosbun Brakk. The following is a look back at the summer and autumn expeditions, based on reports available by 29 December. [6] [7]",
-    { facts: [
+    { factsTitle: "Season highlights", facts: [
       { label: "K2 · 8,611 m", value: "No reported summer summit", note: "Season status reported in August." },
       { label: "Gasherbrum II · 8,035 m", value: "21 July summit", note: "Imagine Nepal team." },
       { label: "Gasherbrum I · 8,080 m", value: "1 August summit", note: "Phur Galjen Sherpa completes the fourteen eight-thousanders." },

@@ -17,7 +17,7 @@ export const nandaDevi1936: Article = {
   body: [
     "On 29 August 1936, at about three in the afternoon, Harold William 'Bill' Tilman and Noel Ewart Odell reached the main summit of Nanda Devi. They stood roughly 7,816 metres above sea level, on a mountain that had defeated generations of explorers before most of them could even reach its foot. The climbers had not used supplemental oxygen for the ascent. For the next fourteen years, no higher summit would be reached. [1] [3] [8]",
     "The expedition had originally planned to climb Kangchenjunga, and Tilman had not been chosen for the first summit attempt on Nanda Devi. Six Sherpas accompanied the British and American climbers; one of them, Kitar, died during the expedition.",
-    { facts: [
+    { factsTitle: "Expedition at a glance", facts: [
       { label: "Summit date", value: "29 August 1936" },
       { label: "Summit time", value: "About 3 p.m." },
       { label: "Elevation", value: "7,816 m", note: "Often also listed as 7,817 m" },

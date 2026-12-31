@@ -17,7 +17,7 @@ export const annapurna1950: Article = {
   body: [
     "On the afternoon of 3 June 1950, Maurice Herzog and Louis Lachenal reached the highest point of Annapurna I in central Nepal. At approximately 8,091 metres, it was higher than any mountain whose ascent had been confirmed. No one was known to have reached the summit of an 8,000-metre peak before that day. The French climbers had reached the summit without supplemental oxygen, on a mountain whose approaches they had been struggling to understand only weeks earlier. [1] [2] [3]",
     "The descent was almost disastrous. Both summit climbers suffered severe frostbite; their companions, the Sherpas, porters and expedition doctor had to get them off the mountain before the monsoon closed in.",
-    { facts: [
+    { factsTitle: "Expedition at a glance", facts: [
       { label: "Summit date", value: "3 June 1950" },
       { label: "Summit time (local)", value: "About 2 p.m." },
       { label: "Summit elevation", value: "8,091 m", note: "Modern commonly listed height [3]" },
