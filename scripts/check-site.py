@@ -133,6 +133,14 @@ with (ROOT / "IMAGE-COPYRIGHT-REGISTER.csv").open(encoding="utf-8-sig") as strea
         verified_images += 1
 
 assert seen_image_schema == {src for src, row in credits.items() if row["Licence"].startswith(("CC ", "Public domain"))}, seen_image_schema
+# The Changabang illustration is an original inline schematic, not an editorial photo.
+changabang_path = "/articles/changabang-1974-first-ascent"
+assert changabang_path in pages
+assert "changabang-map-title" in pages[changabang_path].ids
+assert "changabang-map-desc" in pages[changabang_path].ids
+assert "Replay ascent" in sources[changabang_path]
+assert "not a topographic or navigational map" in sources[changabang_path]
+assert all("changabang-map-title" not in page.ids for path, page in pages.items() if path != changabang_path)
 print(f"PASS: image schema checked for all {len(seen_image_schema)} registered licensed/public-domain editorial images.")
 print(f"PASS: {len(paths)} pages; {len(all_articles)} articles; {len(home_articles)} homepage article links; {verified_images} image hashes.")
 print("Canonical URLs, descriptions, social metadata, internal links and fragments, image dimensions, article structured data, sitemap, robots and 404 passed.")

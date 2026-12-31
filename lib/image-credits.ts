@@ -20,6 +20,48 @@ export type EditorialImageCredit = {
 };
 
 export const imageCredits: Record<string, EditorialImageCredit> = {
+  "/images/changabang-kalanka-bagini.webp": {
+    "title": "Kalanka and Changabang peaks from Bagini glacier DSCN0066.jpg",
+    "credit": "Mechsourav",
+    "creator": {
+      "@type": "Person",
+      "name": "Mechsourav"
+    },
+    "copyrightNotice": "© Mechsourav",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalanka_and_Changabang_peaks_from_Bagini_glacier_DSCN0066.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Kalanka and Changabang from the Bagini Glacier (file photo, uploaded 2019).",
+    "alt": "The dramatic snow-streaked granite peaks of Kalanka and Changabang above the Bagini Glacier.",
+    "changes": "Resized and converted to WebP; display may crop at some screen sizes",
+    "verified": "2026-12-31",
+    "notes": "Commons identifies own work. Upload 2 May 2019; the recorded 1899 capture date is impossible and camera EXIF dates are unset. No capture date is asserted. Source SHA-1 matches.",
+    "width": 1800,
+    "height": 936,
+    "sha256": "fd3b2003059b7eece258ffc06119eda513d7d1bc0b8049bbefe59b91ccd26e24",
+    "sourceBytesSHA256": "55ec154fd197ac2c865d0007e93e54e38498cfbe7879cae26ad5b65e0e95d576"
+  },
+  "/images/nanda-devi-kalanka-1980.webp": {
+    "title": "Nanda Devi peaks wide view SE from slopes of Kalanka in Changabang Gal Jun 1980.jpg",
+    "credit": "Asmdorje",
+    "creator": {
+      "@type": "Person",
+      "name": "Asmdorje"
+    },
+    "copyrightNotice": "© Asmdorje",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanda_Devi_peaks_wide_view_SE_from_slopes_of_Kalanka_in_Changabang_Gal_Jun_1980.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Nanda Devi peaks from the slopes of Kalanka above the Changabang Glacier, June 1980.",
+    "alt": "Nanda Devi's twin summits across a high glacial valley, photographed from the slopes of Kalanka.",
+    "changes": "Resized and converted to WebP; display may crop at some screen sizes",
+    "verified": "2026-12-31",
+    "notes": "Commons identifies own work. File title dates the scene to June 1980; 2022 metadata refers to digitisation/upload. Source SHA-1 matches.",
+    "width": 1800,
+    "height": 1354,
+    "sha256": "e9d614e08247099cf781ad7add340e8514a88783d008462043fc17c65bc38f98",
+    "sourceBytesSHA256": "aac76d0d4e9664be7d05bc882e49ed1db6cf03f9bb63a8e6bf08540e07fca1ce"
+  },
   "/images/nirmal-purja-2019.webp": {
     "title": "Nirmal Purja.jpg",
     "credit": "Gwrthanesh (Thaneswar)",

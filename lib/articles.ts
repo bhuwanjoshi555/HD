@@ -1,3 +1,4 @@
+import { changabang1974 } from "./changabang-1974";
 import { indianMountaineering2026 } from "./indian-mountaineering-2026";
 import { karakoram2026 } from "./karakoram-2026";
 import { jostKobuschSecondPush2026 } from "./jost-kobusch-second-push-2026";
@@ -22,7 +23,7 @@ export type Block =
   | { image: string; alt: string; caption: string; variant?: "artifact" | "portrait" }
   | { facts: { label: string; value: string; note?: string }[]; note?: string }
   | { timeline: { date: string; title: string; detail: string }[] }
-  | { route: { label: string; level?: string; detail: string }[]; note: string; routeTitle?: string; routeEyebrow?: string }
+  | { route: { label: string; level?: string; detail: string }[]; note: string; routeTitle?: string; routeEyebrow?: string; routeIllustration?: "changabang-1974" }
   | { profiles: { name: string; role: string; detail: string }[] }
   | { references: { id: number; title: string; url: string; description: string }[] }
   | { list: (string | { text: string; href: string })[] }
@@ -48,6 +49,7 @@ export type Article = {
 };
 
 const rawArticles: Article[] = [
+  changabang1974,
   indianMountaineering2026,
   karakoram2026,
   jostKobuschSecondPush2026,
@@ -105,6 +107,7 @@ export function getCategory(slug: string) {
 
 // Editorially selected subjects rather than indiscriminate "latest" recommendations.
 const relatedSlugs: Record<string, string[]> = {
+  "changabang-1974-first-ascent": ["nanda-devi-1936-first-ascent", "nanda-devi-unsoeld-1976", "martin-moran-nanda-devi-east-2019"],
   "indian-mountaineering-2026-first-ascents-expeditions": ["karakoram-climbing-season-2026-k2-gasherbrum-new-routes", "nanda-devi-1936-first-ascent", "martin-moran-nanda-devi-east-2019"],
   "karakoram-climbing-season-2026-k2-gasherbrum-new-routes": ["indian-mountaineering-2026-first-ascents-expeditions", "broad-peak-winter-2026-27", "everest-2026-record-season"],
   "jost-kobusch-everest-winter-second-push-december-29": ["jost-kobusch-everest-west-ridge-backpack", "broad-peak-winter-2026-27", "everest-2026-record-season"],
@@ -113,7 +116,7 @@ const relatedSlugs: Record<string, string[]> = {
   "draupadi-ka-danda-ii-avalanche-2022": ["himalayan-avalanche-crisis-december-2026", "martin-moran-nanda-devi-east-2019", "kedartal-trek-avalanche-uttarkashi"],
   "martin-moran-nanda-devi-east-2019": ["nanda-devi-1936-first-ascent", "nanda-devi-unsoeld-1976", "draupadi-ka-danda-ii-avalanche-2022"],
   "nanda-devi-unsoeld-1976": ["nanda-devi-1936-first-ascent", "martin-moran-nanda-devi-east-2019", "everest-1953-first-ascent"],
-  "nanda-devi-1936-first-ascent": ["nanda-devi-unsoeld-1976", "martin-moran-nanda-devi-east-2019", "annapurna-1950-first-8000er"],
+  "nanda-devi-1936-first-ascent": ["changabang-1974-first-ascent", "nanda-devi-unsoeld-1976", "martin-moran-nanda-devi-east-2019"],
   "everest-1953-first-ascent": ["nanda-devi-1936-first-ascent", "annapurna-1950-first-8000er", "everest-2026-record-season", "jost-kobusch-everest-west-ridge-backpack"],
   "annapurna-1950-first-8000er": ["nanda-devi-1936-first-ascent", "everest-1953-first-ascent", "gangapurna-west-japanese-climbers-die", "nirmal-purja-killed-broad-peak-avalanche"],
   "everest-2026-record-season": ["everest-1953-first-ascent", "manaslu-season-cancelled-autumn-2026", "jost-kobusch-everest-west-ridge-backpack"],

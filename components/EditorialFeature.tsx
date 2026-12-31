@@ -1,4 +1,5 @@
 import type { Block } from "@/lib/articles";
+import { ChangabangRouteMap } from "./ChangabangRouteMap";
 
 /** Keep editorial reference IDs in source data, but omit them from displayed prose. */
 export function CitedText({ text }: { text: string }) {
@@ -41,10 +42,11 @@ export function EditorialFeature({ block }: { block: StructuredBlock }) {
   if ("route" in block) return (
     <figure className="route-figure">
       <div className="route-heading"><span>{block.routeEyebrow ?? "1953 route profile"}</span><h3>{block.routeTitle ?? "South Col · Southeast Ridge"}</h3><p>Base camp to summit</p></div>
-      <ol className="route-stages">
+      {block.routeIllustration === "changabang-1974" && <ChangabangRouteMap />}
+      <ol className={`route-stages${block.routeIllustration === "changabang-1974" ? " numbered-route-stages" : ""}`}>
         {block.route.map((stage,index) => (
           <li key={stage.label} className={index === block.route.length-1 ? "route-summit": ""}>
-            <span className="route-node" aria-hidden="true"/>
+            <span className="route-node" aria-hidden="true">{block.routeIllustration === "changabang-1974" ? index + 1 : null}</span>
             <div className="route-content"><div className="route-label"><strong>{stage.label}</strong>{stage.level && <span className="route-elevation">{stage.level}</span>}</div>
             <p>{stage.detail}</p></div>
           </li>

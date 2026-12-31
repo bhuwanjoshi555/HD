@@ -267,3 +267,25 @@ main:focus { outline: none; }
   }
   .nav-inner a:focus-visible { outline-offset: -3px; z-index: 1; }
 }
+
+/* Changabang: an original, accessible animated historical route illustration. */
+.changabang-map { border-bottom: 1px solid #cbd7cd; background: #e4ebe8; }
+.changabang-map-art { display: block; width: 100%; height: auto; font-family: var(--font-sans), Arial, sans-serif; }
+.changabang-route-trace { stroke-dasharray: 1; stroke-dashoffset: 0; }
+.changabang-route-trace.is-playing { animation: changabang-ascent 4.3s ease-in-out both; }
+@keyframes changabang-ascent { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.changabang-map-toolbar { padding: 13px 18px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: center; }
+.changabang-map-legend { display: flex; gap: 8px; align-items: center; font: 600 13px/1.5 var(--font-sans), Arial, sans-serif; color: #183b31; }
+.changabang-map-legend span { width: 24px; height: 4px; border-radius: 2px; background: #c2782b; }
+.changabang-map-replay { display: inline-flex; align-items: center; gap: 7px; background: #173e32; color: white; border: 1px solid #173e32; border-radius: 4px; padding: 10px 13px; cursor: pointer; min-height: 42px; font: 600 13px/1.3 var(--font-sans), Arial, sans-serif; }
+.changabang-map-replay:hover { background: #2d584a; }
+.changabang-map-replay:focus-visible { outline: 2px solid #bb692b; outline-offset: 3px; }
+.article-body .changabang-map-note { margin: 0; padding: 0 18px 13px; color: #53655d; font: 12px/1.55 var(--font-sans), Arial, sans-serif; }
+.numbered-route-stages li { grid-template-columns: 26px minmax(0, 1fr); }
+.numbered-route-stages li:not(:last-child)::before { left: 12px; }
+.numbered-route-stages .route-node { display: grid; place-items: center; width: 26px; height: 26px; margin: 0; border: 2px solid #edf1ef; background: #173640; box-shadow: none; color: white; font: 700 12px/1 var(--font-sans), Arial, sans-serif; }
+.numbered-route-stages .route-summit .route-node { background: #b76028; }
+@media (prefers-reduced-motion: reduce) {
+  .changabang-route-trace.is-playing { animation: none; }
+  .changabang-map-replay { display: none; }
+}
