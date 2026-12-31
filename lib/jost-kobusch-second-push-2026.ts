@@ -13,7 +13,6 @@ export const jostKobuschSecondPush2026: Article = {
   imageAlt: "Aerial view of Everest and Nuptse from a glider, with the long snowy West Ridge visible.",
   imagePosition: "50% 45%",
   imageCaption: "Everest and Nuptse from a glider, January 2014 (file photo).",
-  featured: true,
   feature: true,
   body: [
     "Jost Kobusch has returned to Mount Everest for his second push of the 2026–27 winter expedition. The German mountaineer’s public satellite tracker recorded him at 5,921 metres at 7:42 p.m. Nepal time on 29 December, following a day of climbing from Lobuche. He had retreated from around 6,000 metres four days earlier when both shoulder straps of his prototype backpack failed. [1] [2]",

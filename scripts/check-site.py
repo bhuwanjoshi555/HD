@@ -86,13 +86,13 @@ for path, page in pages.items():
             assert image["@type"] == "ImageObject" and image["url"] == image["contentUrl"], (path, src)
             assert image["name"] == row["Source title"], src
             assert image["creditText"] == row["Credit"], src
-            assert image["license"] == row["Licence URL"] and image["acquireLicensePage"] == row["Source and licence record"], src
+            assert image.get("license", "") == row["Licence URL"] and image.get("acquireLicensePage", "") == row["Source and licence record"], src
             assert (image["width"], image["height"]) == (int(row["Width"]), int(row["Height"])), src
-            if "Public domain" in row["Licence"]:
+            if "Public domain" in row["Licence"] or not row["Licence URL"]:
                 assert "copyrightNotice" not in image, src
             else:
                 assert image["copyrightNotice"].startswith("© "), src
-            if "credited rights holder" in row["Credit"] or "© Auckland Museum" in row["Credit"]:
+            if not row["Licence URL"] or "credited rights holder" in row["Credit"] or "© Auckland Museum" in row["Credit"]:
                 assert "creator" not in image, src
             else:
                 assert image["creator"]["name"] == row["Credit"], src
@@ -164,8 +164,10 @@ for path in ["/"] + [p for p in paths if p.startswith("/category/")]:
     for card in cards:
         assert card["details"] == card["summary"] == card["content"] == 1, (path, card)
         row = credits[card["image"]]
-        assert row["Source and licence record"] in card["links"], (path, card)
-        assert row["Licence URL"] in card["links"], (path, card)
+        if row["Source and licence record"]:
+            assert row["Source and licence record"] in card["links"], (path, card)
+        if row["Licence URL"]:
+            assert row["Licence URL"] in card["links"], (path, card)
         assert row["Credit"] in card["text"] and row["Source title"] in card["text"], (path, card)
         assert row["Licence"] in card["text"], (path, card)
         assert "Photo credit" in card["text"] or "Map credit" in card["text"], (path, card)
@@ -186,7 +188,7 @@ with (ROOT / "IMAGE-COPYRIGHT-REGISTER.csv").open(encoding="utf-8-sig") as strea
         assert hashlib.sha256(image.read_bytes()).hexdigest() == row["Local SHA-256"], image
         verified_images += 1
 
-assert seen_image_schema == {src for src, row in credits.items() if row["Licence"].startswith(("CC ", "Public domain"))}, seen_image_schema
+assert seen_image_schema == {src for src, row in credits.items() if row["Licence"].startswith(("CC ", "Public domain")) or src == "/images/avalanche-supplied-2026.webp"}, seen_image_schema
 # The Changabang illustration is an original inline schematic, not an editorial photo.
 changabang_path = "/articles/changabang-1974-first-ascent"
 assert changabang_path in pages
@@ -332,7 +334,7 @@ assert "Not a live hazard map or forecast" in sources[avalanche_path]
 assert "above 2,900 m" in sources[avalanche_path]
 assert "district headquarters" in sources[avalanche_path]
 assert all("avalanche-2026-map-title" not in page.ids for path, page in pages.items() if path != avalanche_path)
-print(f"PASS: image schema checked for all {len(seen_image_schema)} registered licensed/public-domain editorial images.")
+print(f"PASS: image schema checked for all {len(seen_image_schema)} registered editorial images (including supplied image; rights unverified).")
 print(f"PASS: {len(paths)} pages; {len(all_articles)} articles; {len(home_articles)} homepage article links; {verified_images} image hashes.")
 print("Canonical URLs, descriptions, social metadata, internal links and fragments, image dimensions, article structured data, sitemap, robots and 404 passed.")
 print("Static verification only: not a browser or Google's indexing/AdSense approval test.")

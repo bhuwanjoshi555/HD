@@ -1,3 +1,4 @@
+import { gurezAvalanche2026 } from "./gurez-avalanche-2026";
 import { changabang1974 } from "./changabang-1974";
 import { indianMountaineering2026 } from "./indian-mountaineering-2026";
 import { karakoram2026 } from "./karakoram-2026";
@@ -50,6 +51,7 @@ export type Article = {
 };
 
 const rawArticles: Article[] = [
+  gurezAvalanche2026,
   changabang1974,
   indianMountaineering2026,
   karakoram2026,
@@ -108,11 +110,12 @@ export function getCategory(slug: string) {
 
 // Editorially selected subjects rather than indiscriminate "latest" recommendations.
 const relatedSlugs: Record<string, string[]> = {
+  "gurez-avalanche-2026-kashmir": ["himalayan-avalanche-crisis-december-2026", "kedartal-trek-avalanche-uttarkashi", "draupadi-ka-danda-ii-avalanche-2022"],
   "changabang-1974-first-ascent": ["nanda-devi-1936-first-ascent", "nanda-devi-unsoeld-1976", "martin-moran-nanda-devi-east-2019"],
   "indian-mountaineering-2026-first-ascents-expeditions": ["karakoram-climbing-season-2026-k2-gasherbrum-new-routes", "nanda-devi-1936-first-ascent", "martin-moran-nanda-devi-east-2019"],
   "karakoram-climbing-season-2026-k2-gasherbrum-new-routes": ["indian-mountaineering-2026-first-ascents-expeditions", "broad-peak-winter-2026-27", "everest-2026-record-season"],
   "jost-kobusch-everest-winter-second-push-december-29": ["jost-kobusch-everest-west-ridge-backpack", "broad-peak-winter-2026-27", "everest-2026-record-season"],
-  "himalayan-avalanche-crisis-december-2026": ["kedartal-trek-avalanche-uttarkashi", "draupadi-ka-danda-ii-avalanche-2022", "broad-peak-winter-2026-27"],
+  "himalayan-avalanche-crisis-december-2026": ["gurez-avalanche-2026-kashmir", "kedartal-trek-avalanche-uttarkashi", "draupadi-ka-danda-ii-avalanche-2022", "broad-peak-winter-2026-27"],
   "broad-peak-winter-2026-27": ["jost-kobusch-everest-winter-second-push-december-29", "nirmal-purja-killed-broad-peak-avalanche", "everest-2026-record-season"],
   "draupadi-ka-danda-ii-avalanche-2022": ["himalayan-avalanche-crisis-december-2026", "martin-moran-nanda-devi-east-2019", "kedartal-trek-avalanche-uttarkashi"],
   "martin-moran-nanda-devi-east-2019": ["nanda-devi-1936-first-ascent", "nanda-devi-unsoeld-1976", "draupadi-ka-danda-ii-avalanche-2022"],

@@ -20,6 +20,22 @@ export type EditorialImageCredit = {
 };
 
 export const imageCredits: Record<string, EditorialImageCredit> = {
+  "/images/avalanche-supplied-2026.webp": {
+    "title": "Supplied avalanche photograph",
+    "credit": "Image supplied to Himalayan Dispatch",
+    "source": "",
+    "license": "Original source and reuse terms unverified",
+    "licenseUrl": "",
+    "caption": "An avalanche descending a snow-covered mountainside (supplied image; date and location unverified).",
+    "alt": "A moving cloud of snow descending a steep snow-covered mountainside.",
+    "changes": "Supplied WebP retained unchanged; listing cards may crop the view",
+    "verified": "",
+    "notes": "User supplied this image for the article on 31 December 2026. No independently verified original source, photographer, capture date, location or commercial-use licence was provided or established. The image is illustrative only and not represented as confirmed footage of the Gurez disaster. Obtain original source and permission before publication.",
+    "width": 720,
+    "height": 1099,
+    "sha256": "41e889ae85b3b840ab7702d521c4ff8103feb9e955376f53b59279feaf997400",
+    "sourceBytesSHA256": "41e889ae85b3b840ab7702d521c4ff8103feb9e955376f53b59279feaf997400"
+  },
   "/images/changabang-kalanka-bagini.webp": {
     "title": "Kalanka and Changabang peaks from Bagini glacier DSCN0066.jpg",
     "credit": "Mechsourav",

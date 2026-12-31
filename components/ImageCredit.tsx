@@ -15,8 +15,8 @@ export function ImageCredit({ src, caption, className = "", compact = false }: {
             {credit && (
               <>
                 <span className="image-rights">
-                  {credit.kind === "map" ? "Map: " : "Photo: "}{credit.credit} · <a href={credit.source} target="_blank" rel="noopener noreferrer">{credit.title}</a>
-                  {" · "}<a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer">{credit.license}</a>
+                  {credit.kind === "map" ? "Map: " : "Photo: "}{credit.credit} · {credit.source ? <a href={credit.source} target="_blank" rel="noopener noreferrer">{credit.title}</a> : credit.title}
+                  {" · "}{credit.licenseUrl ? <a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer">{credit.license}</a> : credit.license}
                 </span>
                 <span className="card-credit-modifications">{credit.changes}.</span>
               </>
@@ -31,8 +31,8 @@ export function ImageCredit({ src, caption, className = "", compact = false }: {
       {description && <span className="image-description">{description}</span>}
       {credit && (
         <span className="image-rights">
-          {credit.kind === "map" ? "Map: " : "Photo: "}{credit.credit} · <a href={credit.source} target="_blank" rel="noopener noreferrer">{credit.title}</a>
-          {" · "}<a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer">{credit.license}</a>
+          {credit.kind === "map" ? "Map: " : "Photo: "}{credit.credit} · {credit.source ? <a href={credit.source} target="_blank" rel="noopener noreferrer">{credit.title}</a> : credit.title}
+          {" · "}{credit.licenseUrl ? <a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer">{credit.license}</a> : credit.license}
         </span>
       )}
       {credit && (

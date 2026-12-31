@@ -151,3 +151,7 @@ The static SVG in `components/HimalayanAvalanche2026Map.tsx` independently plots
 
 ## Compact homepage and category-card attribution
 Listing cards (including the featured homepage story) display a small, keyboard- and touch-operable native “Photo credit” disclosure below each associated photograph. Its expanded contents include the contextual caption, credited photographer or rights holder, linked source title, linked licence and modification details. No attribution details are removed from these placements; they are simply collapsed by default. Individual article captions and their existing modification disclosures remain unchanged. No separate public credits page is introduced. The image register, image metadata and licensed derivatives remain intact.
+
+
+## Gurez avalanche 2026 — supplied image revision
+The two archival photographs used in the prior version have been removed from this article and from the active register and public assets. The user supplied a replacement WebP depicting an avalanche; the file is retained unchanged and is labelled illustrative because the original source, capture date, location, photographer and commercial-use licence are not independently verified. No copyright-free or public-domain status is asserted. The publication should obtain the original source and commercial-use permission before publishing this edit. Original and local SHA-256 are recorded. All other editorial image records remain unchanged.

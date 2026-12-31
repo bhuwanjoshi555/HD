@@ -15,8 +15,8 @@ export function imageSchema(src: string, caption?: string) {
       width: credit.width,
       height: credit.height,
       creditText: credit.credit,
-      license: credit.licenseUrl,
-      acquireLicensePage: credit.source,
+      ...(credit.licenseUrl ? { license: credit.licenseUrl } : {}),
+      ...(credit.source ? { acquireLicensePage: credit.source } : {}),
       ...(credit.creator ? { creator: credit.creator } : {}),
       ...(credit.copyrightNotice ? { copyrightNotice: credit.copyrightNotice } : {})
     } : caption ? { name: caption, caption } : {})
