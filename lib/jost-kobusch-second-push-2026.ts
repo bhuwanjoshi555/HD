@@ -10,14 +10,14 @@ export const jostKobuschSecondPush2026: Article = {
   updated: "2026-12-31",
   author: "Himalayan Dispatch Desk",
   excerpt: "The German mountaineer has pitched his tent at around 6,400 metres on Everest’s West Ridge, according to his ground team, three days after returning to the mountain.",
-  image: "/images/everest-aerial.webp",
-  imageAlt: "Aerial view of Everest and Nuptse from a glider, with the long snowy West Ridge visible.",
-  imagePosition: "50% 45%",
-  imageCaption: "Everest and Nuptse from a glider, January 2014 (file photo).",
+  image: "/images/jost-kobusch-2017.webp",
+  imageAlt: "German mountaineer Jost Kobusch sitting inside a yellow tent.",
+  imagePosition: "45% 38%",
+  imageCaption: "Jost Kobusch inside a tent, 12 September 2017 (file photo).",
   feature: true,
   body: [
     "Jost Kobusch is spending the last evening of 2026 high on Mount Everest. The German climber pitched his tent at around 6,400 metres on the West Ridge before darkness on 31 December, on the third day of his renewed winter push.",
-    "Everest Chronicle reported the news after speaking with Suman Gurung, a Nepali mountain guide documenting the expedition. Gurung said Kobusch was doing well and the ground team remained in contact with him, despite a problem with his tracker. Winds on the mountain were reported to exceed 100 km/h. [3]",
+    "According to Everest Chronicle, Nepali mountain guide Suman Gurung confirmed that Kobusch was doing well and remained in contact with his ground team despite a tracker malfunction. Winds on the mountain exceeded 100 km/h, according to the report. [3]",
     "The 6,400-metre figure comes from the ground team's report rather than a fresh satellite reading. It places him in the vicinity of his planned Camp III, although camps on this route are not permanent, fixed locations.",
     { factsTitle: "Latest West Ridge progress", facts: [
       { label: "Latest reported camp", value: "Around 6,400 m", note: "31 December · ground team via Everest Chronicle" },
@@ -42,7 +42,7 @@ export const jostKobuschSecondPush2026: Article = {
       ["31 Dec, before dark", "Approx. 6,400 m", "Camp reported by ground team"]
     ] },
     { heading: "Back on Everest after the Christmas retreat" },
-    { image: "/images/jost-kobusch-2017.webp", alt: "German mountaineer Jost Kobusch sitting inside a yellow tent.", caption: "Jost Kobusch inside a tent, 12 September 2017 (file photo)." },
+    { image: "/images/everest-aerial.webp", alt: "Aerial view of Everest and Nuptse from a glider, with the long snowy West Ridge visible.", caption: "Everest and Nuptse from a glider, January 2014 (file photo)." },
     "During his earlier December push, both shoulder straps of his prototype backpack broke at around 6,000 metres. He descended to Lobuche on Christmas Day, recovered and returned with a replacement pack. [1]",
     { list: [
       { text: "Read our earlier report: Broken Backpack Sends Jost Kobusch Down From Everest’s West Ridge", href: "/articles/jost-kobusch-everest-west-ridge-backpack" }
