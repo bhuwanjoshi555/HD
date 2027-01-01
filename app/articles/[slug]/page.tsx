@@ -8,6 +8,7 @@ import { ImageCredit } from "@/components/ImageCredit";
 import { imageCredits } from "@/lib/image-credits";
 import { imageSchema } from "@/lib/image-schema";
 import { CitedText, EditorialFeature, headingId } from "@/components/EditorialFeature";
+import { ArticleScrollTop } from "@/components/ArticleScrollTop";
 
 export function generateStaticParams() {
   return articles.map((article) => ({ slug: article.slug }));
@@ -92,6 +93,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
   return (
     <main id="main-content" tabIndex={-1} className={`shell article-page${article.feature ? " longform-feature" : ""}`}>
+      <ArticleScrollTop key={article.slug} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...jsonLd, wordCount: bodyWords }).replace(/</g, "\\u003c") }}
