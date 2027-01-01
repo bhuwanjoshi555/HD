@@ -1,8 +1,19 @@
+
 {
   "name": "himalayandispatch",
   "compatibility_date": "2027-01-01",
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "www.himalayandispatch.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "himalayandispatch.com",
+      "custom_domain": true
+    }
+  ]
 }
