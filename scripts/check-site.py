@@ -3,12 +3,14 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
 import csv
+import sys
 import hashlib
 import json
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-BUILD = ROOT / ".next/server/app"
+STATIC_EXPORT = "--export" in sys.argv
+BUILD = ROOT / ("out" if STATIC_EXPORT else ".next/server/app")
 BASE = "https://www.himalayandispatch.com"
 
 class Page(HTMLParser):
@@ -66,7 +68,7 @@ for path, page in pages.items():
     for img in page.images:
         assert img.get("alt") and img.get("width") and img.get("height"), (path, img)
         src = img["src"]
-        assert src.startswith("/images/") and (ROOT / ("public" + src)).is_file(), (path, src)
+        assert src.startswith("/images/") and ((BUILD / src.lstrip("/")) if STATIC_EXPORT else (ROOT / ("public" + src))).is_file(), (path, src)
     for href in page.links:
         u = urlsplit(href)
         if u.scheme or u.netloc:
@@ -172,11 +174,11 @@ for path in ["/"] + [p for p in paths if p.startswith("/category/")]:
         assert row["Licence"] in card["text"], (path, card)
         assert "Photo credit" in card["text"] or "Map credit" in card["text"], (path, card)
 assert all('class="card-credit-disclosure"' not in sources[p] for p in all_articles)
-xml = ET.parse(BUILD / "sitemap.xml.body")
+xml = ET.parse(BUILD / ("sitemap.xml" if STATIC_EXPORT else "sitemap.xml.body"))
 locs = {el.text.rstrip("/") for el in xml.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
 assert locs == set(expected.values()), locs
-assert BASE + "/sitemap.xml" in (BUILD / "robots.txt.body").read_text()
-not_found = Page((BUILD / "_not-found.html").read_text())
+assert BASE + "/sitemap.xml" in (BUILD / ("robots.txt" if STATIC_EXPORT else "robots.txt.body")).read_text()
+not_found = Page((BUILD / ("404.html" if STATIC_EXPORT else "_not-found.html")).read_text())
 assert any("noindex" in value for value in not_found.robots) and not any("index, follow" in value for value in not_found.robots)
 assert not not_found.canonical
 verified_images = 0
@@ -338,6 +340,11 @@ assert "Not a live hazard map or forecast" in sources[avalanche_path]
 assert "above 2,900 m" in sources[avalanche_path]
 assert "district headquarters" in sources[avalanche_path]
 assert all("avalanche-2026-map-title" not in page.ids for path, page in pages.items() if path != avalanche_path)
+if STATIC_EXPORT:
+    assert all(p.stat().st_size <= 25 * 1024**2 for p in BUILD.rglob("*") if p.is_file())
+    assert sum(p.is_file() for p in BUILD.rglob("*")) <= 20000
+    assert "/category/summit-classics /category/mountain-chronicles 301" in (BUILD / "_redirects").read_text()
+    print("PASS: Cloudflare export asset limits, legacy redirect and public output verified.")
 print(f"PASS: image schema checked for all {len(seen_image_schema)} registered editorial images (including supplied image; rights unverified).")
 print(f"PASS: {len(paths)} pages; {len(all_articles)} articles; {len(home_articles)} homepage article links; {verified_images} image hashes.")
 print("Canonical URLs, descriptions, social metadata, internal links and fragments, image dimensions, article structured data, sitemap, robots and 404 passed.")

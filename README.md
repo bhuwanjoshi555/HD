@@ -20,11 +20,13 @@ npm run lint
 python scripts/check-site.py
 ```
 
-The last check uses only Python's standard library and the generated production build. It expects the production hostname and the eight current articles. It checks canonical URLs, metadata, internal links, images, sitemap and robots.
+The last check uses only Python's standard library and the generated production build. It expects the production hostname and the currently published articles. It checks canonical URLs, metadata, internal links, images, sitemap and robots.
 
 ## Deploy
 
 Update the existing GitHub repository with the contents of this directory, preserving its Git history and Vercel project connection. Push to your configured production branch. In Vercel confirm that `NEXT_PUBLIC_SITE_URL` (if configured) is exactly `https://www.himalayandispatch.com` and that your apex domain redirects to your preferred www address. Inspect the deployed version before submitting it to Google Search Console.
+
+For Cloudflare Pages deployment and safe DNS migration, see [CLOUDFLARE-MIGRATION.md](CLOUDFLARE-MIGRATION.md).
 
 ## Add articles
 
