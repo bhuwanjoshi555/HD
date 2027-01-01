@@ -9,6 +9,7 @@ import { imageCredits } from "@/lib/image-credits";
 import { imageSchema } from "@/lib/image-schema";
 import { CitedText, EditorialFeature, headingId } from "@/components/EditorialFeature";
 import { ArticleScrollTop } from "@/components/ArticleScrollTop";
+import { InstagramEmbed } from "@/components/InstagramEmbed";
 
 export function generateStaticParams() {
   return articles.map((article) => ({ slug: article.slug }));
@@ -123,6 +124,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <ImageCredit src={block.image} caption={block.caption} />
             </figure>
           );
+          if ("instagram" in block) return <InstagramEmbed key={index} permalink={block.instagram} account={block.account} />;
           if ("list" in block) return (
             <ul key={index}>
               {block.list.map((item, i) => <li key={i}>{typeof item === "string" ? renderText(item) : <a href={item.href}>{item.text}</a>}</li>)}

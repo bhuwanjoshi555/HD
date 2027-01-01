@@ -24,9 +24,7 @@ export const jostKobuschRetreat2027: Article = {
     "Kobusch said the wind was threatening to lift his tent while he was still inside it, forcing him to start early. Even his packed rucksack came close to being blown away. After checking the forecast, he decided that continuing upwards was not worth the risk.",
     "The descent itself was difficult. The wind made climbing down the ice wall particularly challenging. In his evening update on 1 January, Kobusch said he was heading for Camp I, where he intended to spend the night.",
     "Everest Chronicle had earlier reported that his tracker placed him near Lho La during the descent. Kobusch’s latest account clarifies his intended overnight stop, but does not confirm his arrival there.",
-    { list: [
-      { text: "Watch Jost Kobusch’s Day 4 expedition update on Instagram (1 January 2027)", href: "https://www.instagram.com/jostkobusch/reel/DhqUi1NTNCu/" }
-    ] },
+    { instagram: "https://www.instagram.com/reel/DhqUi1NTNCu/", account: "jostkobusch" },
     { heading: "The winter expedition continues" },
     "Kobusch is attempting Everest’s West Ridge alone in winter, without supplemental oxygen. His previous high point of 7,537 metres, reached in December 2024, remains ahead of him. He has not announced an end to the expedition, and the timing of his next move remains unknown.",
     { list: [

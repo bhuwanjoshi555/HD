@@ -404,3 +404,26 @@ main:focus { outline: none; }
 .article-body .av26-report .av26-warning-dates { margin:0 0 5px; font-weight:700; color:#83551f; }
 .av26-inline { margin-top:6px; align-items:baseline; }
 @media(max-width:560px){.av26-report{grid-template-columns:1fr}.av26-report section:nth-child(2){border-left:0}}
+
+/* Instagram's native, captioned post embed; only loaded in articles using it. */
+.article-instagram {
+  width: 100%;
+  max-width: 540px;
+  margin: 32px auto;
+  font: 14px/1.5 var(--font-sans), Arial, sans-serif;
+}
+.article-instagram .instagram-media {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 auto !important;
+  border-radius: 4px;
+}
+.article-instagram blockquote.instagram-media {
+  padding: 28px 14px;
+  background: white;
+  border: 1px solid var(--line);
+  text-align: center;
+}
+.article-instagram blockquote.instagram-media p { margin: 10px 0 0; color: var(--muted); }
+.article-instagram iframe { display: block; max-width: 100% !important; min-width: 0 !important; }

@@ -33,6 +33,7 @@ export type Block =
   | { route: { label: string; level?: string; detail: string }[]; note: string; routeTitle?: string; routeEyebrow?: string; routeIllustration?: "changabang-1974" | "everest-1953" | "annapurna-1950" | "nanda-devi-1936" | "nanda-devi-1976" | "kobusch-west-ridge" | "kedartal" | "manaslu-2026" }
   | { profiles: { name: string; role: string; detail: string }[] }
   | { references: { id: number; title: string; url: string; description: string }[] }
+  | { instagram: string; account: string }
   | { list: (string | { text: string; href: string })[] }
   | { table: string[][] };
 
