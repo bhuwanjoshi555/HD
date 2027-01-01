@@ -1,3 +1,4 @@
+import { charlieEngleEverest2027 } from "./charlie-engle-everest-2027";
 import { indianCoastGuardEverest2027 } from "./indian-coast-guard-everest-2027";
 import { apiHimalWinter2026 } from "./api-himal-winter-2026";
 import { rakaposhiWinter2026 } from "./rakaposhi-winter-2026";
@@ -54,6 +55,7 @@ export type Article = {
 };
 
 const rawArticles: Article[] = [
+  charlieEngleEverest2027,
   indianCoastGuardEverest2027,
   apiHimalWinter2026,
   rakaposhiWinter2026,
@@ -116,6 +118,7 @@ export function getCategory(slug: string) {
 
 // Editorially selected subjects rather than indiscriminate "latest" recommendations.
 const relatedSlugs: Record<string, string[]> = {
+  "charlie-engle-dead-sea-to-everest-expedition-2027": ["indian-coast-guard-everest-expedition-2027", "manaslu-season-cancelled-autumn-2026", "everest-2026-record-season"],
   "indian-coast-guard-everest-expedition-2027": ["indian-mountaineering-2026-first-ascents-expeditions", "everest-1953-first-ascent", "everest-2026-record-season"],
   "api-himal-winter-expedition-2026-27-nepal-mountain-guides": ["rakaposhi-winter-2026-27-abid-baig-yanick-ueltschi", "indian-mountaineering-2026-first-ascents-expeditions", "broad-peak-winter-2026-27"],
   "rakaposhi-winter-2026-27-abid-baig-yanick-ueltschi": ["broad-peak-winter-2026-27", "karakoram-climbing-season-2026-k2-gasherbrum-new-routes", "jost-kobusch-everest-winter-second-push-december-29"],

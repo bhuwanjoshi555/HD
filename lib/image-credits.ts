@@ -20,6 +20,27 @@ export type EditorialImageCredit = {
 };
 
 export const imageCredits: Record<string, EditorialImageCredit> = {
+  "/images/dead-sea-jordan-2019.webp": {
+    "title": "Dead Sea from Jordan mountains.jpg",
+    "credit": "Gerda Arendt",
+    "creator": {
+      "@type": "Person",
+      "name": "Gerda Arendt"
+    },
+    "copyrightNotice": "© Gerda Arendt",
+    "source": "https://commons.wikimedia.org/wiki/File:Dead_Sea_from_Jordan_mountains.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "The Dead Sea from Jordan, March 2019 (file photo).",
+    "alt": "The Dead Sea seen from the mountains of Jordan.",
+    "changes": "Resized and converted to WebP; display may crop at some screen sizes",
+    "verified": "2027-01-01",
+    "notes": "Own work dated 14 March 2019. Original SHA-1 matches Wikimedia Commons API: 47830c8512fce48fd637f7c1e0ea99e2ba5832a6. Contextual photograph, not the 2027 expedition. Adaptation distributed under CC BY-SA 4.0.",
+    "width": 1800,
+    "height": 1350,
+    "sha256": "63215121a228fa091713905f11d1302bf9f9a775a4beced7218f973f02aa39eb",
+    "sourceBytesSHA256": "b94ad203f2c0ed2dd53ca76ed0e999cbe200a270c9828a517083a3837a841ab9"
+  },
   "/images/api-himal-2024.webp": {
     "title": "Mt. Api - 7132m.jpg",
     "credit": "Bibekkunwar7",
