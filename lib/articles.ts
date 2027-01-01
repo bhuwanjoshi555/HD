@@ -1,3 +1,4 @@
+import { indianCoastGuardEverest2027 } from "./indian-coast-guard-everest-2027";
 import { apiHimalWinter2026 } from "./api-himal-winter-2026";
 import { rakaposhiWinter2026 } from "./rakaposhi-winter-2026";
 import { gurezAvalanche2026 } from "./gurez-avalanche-2026";
@@ -53,6 +54,7 @@ export type Article = {
 };
 
 const rawArticles: Article[] = [
+  indianCoastGuardEverest2027,
   apiHimalWinter2026,
   rakaposhiWinter2026,
   gurezAvalanche2026,
@@ -114,6 +116,7 @@ export function getCategory(slug: string) {
 
 // Editorially selected subjects rather than indiscriminate "latest" recommendations.
 const relatedSlugs: Record<string, string[]> = {
+  "indian-coast-guard-everest-expedition-2027": ["indian-mountaineering-2026-first-ascents-expeditions", "everest-1953-first-ascent", "everest-2026-record-season"],
   "api-himal-winter-expedition-2026-27-nepal-mountain-guides": ["rakaposhi-winter-2026-27-abid-baig-yanick-ueltschi", "indian-mountaineering-2026-first-ascents-expeditions", "broad-peak-winter-2026-27"],
   "rakaposhi-winter-2026-27-abid-baig-yanick-ueltschi": ["broad-peak-winter-2026-27", "karakoram-climbing-season-2026-k2-gasherbrum-new-routes", "jost-kobusch-everest-winter-second-push-december-29"],
   "gurez-avalanche-2026-kashmir": ["himalayan-avalanche-crisis-december-2026", "kedartal-trek-avalanche-uttarkashi", "draupadi-ka-danda-ii-avalanche-2022"],
