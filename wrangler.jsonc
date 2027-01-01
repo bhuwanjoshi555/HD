@@ -1,0 +1,8 @@
+{
+  "name": "himalayandispatch",
+  "compatibility_date": "2027-01-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
