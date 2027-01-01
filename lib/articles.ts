@@ -1,3 +1,4 @@
+import { jostKobuschRetreat2027 } from "./jost-kobusch-retreat-2027";
 import { charlieEngleEverest2027 } from "./charlie-engle-everest-2027";
 import { indianCoastGuardEverest2027 } from "./indian-coast-guard-everest-2027";
 import { apiHimalWinter2026 } from "./api-himal-winter-2026";
@@ -55,6 +56,7 @@ export type Article = {
 };
 
 const rawArticles: Article[] = [
+  jostKobuschRetreat2027,
   charlieEngleEverest2027,
   indianCoastGuardEverest2027,
   apiHimalWinter2026,
@@ -118,6 +120,7 @@ export function getCategory(slug: string) {
 
 // Editorially selected subjects rather than indiscriminate "latest" recommendations.
 const relatedSlugs: Record<string, string[]> = {
+  "jost-kobusch-everest-winter-descent-january-2027": ["jost-kobusch-everest-winter-second-push-december-29", "jost-kobusch-everest-west-ridge-backpack", "broad-peak-winter-2026-27"],
   "charlie-engle-dead-sea-to-everest-expedition-2027": ["indian-coast-guard-everest-expedition-2027", "manaslu-season-cancelled-autumn-2026", "everest-2026-record-season"],
   "indian-coast-guard-everest-expedition-2027": ["indian-mountaineering-2026-first-ascents-expeditions", "everest-1953-first-ascent", "everest-2026-record-season"],
   "api-himal-winter-expedition-2026-27-nepal-mountain-guides": ["rakaposhi-winter-2026-27-abid-baig-yanick-ueltschi", "indian-mountaineering-2026-first-ascents-expeditions", "broad-peak-winter-2026-27"],
@@ -126,7 +129,7 @@ const relatedSlugs: Record<string, string[]> = {
   "changabang-1974-first-ascent": ["nanda-devi-1936-first-ascent", "nanda-devi-unsoeld-1976", "martin-moran-nanda-devi-east-2019"],
   "indian-mountaineering-2026-first-ascents-expeditions": ["karakoram-climbing-season-2026-k2-gasherbrum-new-routes", "nanda-devi-1936-first-ascent", "martin-moran-nanda-devi-east-2019"],
   "karakoram-climbing-season-2026-k2-gasherbrum-new-routes": ["indian-mountaineering-2026-first-ascents-expeditions", "broad-peak-winter-2026-27", "everest-2026-record-season"],
-  "jost-kobusch-everest-winter-second-push-december-29": ["jost-kobusch-everest-west-ridge-backpack", "broad-peak-winter-2026-27", "everest-2026-record-season"],
+  "jost-kobusch-everest-winter-second-push-december-29": ["jost-kobusch-everest-winter-descent-january-2027", "jost-kobusch-everest-west-ridge-backpack", "broad-peak-winter-2026-27"],
   "himalayan-avalanche-crisis-december-2026": ["gurez-avalanche-2026-kashmir", "kedartal-trek-avalanche-uttarkashi", "draupadi-ka-danda-ii-avalanche-2022", "broad-peak-winter-2026-27"],
   "broad-peak-winter-2026-27": ["jost-kobusch-everest-winter-second-push-december-29", "nirmal-purja-killed-broad-peak-avalanche", "everest-2026-record-season"],
   "draupadi-ka-danda-ii-avalanche-2022": ["himalayan-avalanche-crisis-december-2026", "martin-moran-nanda-devi-east-2019", "kedartal-trek-avalanche-uttarkashi"],
@@ -139,7 +142,7 @@ const relatedSlugs: Record<string, string[]> = {
   "manaslu-season-cancelled-autumn-2026": ["everest-2026-record-season", "gangapurna-west-japanese-climbers-die", "kedartal-trek-avalanche-uttarkashi"],
   "nirmal-purja-killed-broad-peak-avalanche": ["broad-peak-winter-2026-27", "everest-2026-record-season", "manaslu-season-cancelled-autumn-2026"],
   "gangapurna-west-japanese-climbers-die": ["annapurna-1950-first-8000er", "manaslu-season-cancelled-autumn-2026", "kedartal-trek-avalanche-uttarkashi"],
-  "jost-kobusch-everest-west-ridge-backpack": ["jost-kobusch-everest-winter-second-push-december-29", "broad-peak-winter-2026-27", "everest-2026-record-season"],
+  "jost-kobusch-everest-west-ridge-backpack": ["jost-kobusch-everest-winter-descent-january-2027", "jost-kobusch-everest-winter-second-push-december-29", "broad-peak-winter-2026-27"],
   "kedartal-trek-avalanche-uttarkashi": ["himalayan-avalanche-crisis-december-2026", "draupadi-ka-danda-ii-avalanche-2022", "gangapurna-west-japanese-climbers-die"]
 };
 
