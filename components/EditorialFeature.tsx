@@ -1,4 +1,6 @@
 import type { Block } from "@/lib/articles";
+import { Humla2026Peaks } from "./Humla2026Peaks";
+import { NangaParbatSkiProfile } from "./NangaParbatSkiProfile";
 import { ChangabangRouteMap } from "./ChangabangRouteMap";
 import { EverestRouteMap } from "./EverestRouteMap";
 import { AnnapurnaRouteMap } from "./AnnapurnaRouteMap";
@@ -31,6 +33,8 @@ type StructuredBlock = Extract<Block, {facts: unknown} | {timeline: unknown} | {
 
 export function EditorialFeature({ block }: { block: StructuredBlock }) {
   if ("geography" in block) {
+    if (block.geography === "humla-2026-peaks") return <Humla2026Peaks />;
+    if (block.geography === "nanga-parbat-ski-2026") return <NangaParbatSkiProfile />;
     if (block.geography === "avalanche-2026-region") return <HimalayanAvalanche2026Map />;
     if (block.geography === "purja-2019-legacy") return <NirmalPurjaLegacyMap />;
     if (block.geography === "india-2026-region") return <IndianMountaineering2026Map />;

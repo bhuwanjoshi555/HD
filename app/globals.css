@@ -427,3 +427,17 @@ main:focus { outline: none; }
 }
 .article-instagram blockquote.instagram-media p { margin: 10px 0 0; color: var(--muted); }
 .article-instagram iframe { display: block; max-width: 100% !important; min-width: 0 !important; }
+
+/* Nanga Parbat 2026: reported altitude milestones, not topography. */
+.nanga-profile { margin: 32px 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; font: 14px/1.5 var(--font-sans), Arial, sans-serif; }
+.nanga-profile-header { background: var(--forest); color: #fff; padding: 18px 20px; }
+.nanga-profile-header h3 { font: 700 23px/1.2 var(--font-serif), Georgia, serif; margin: 0 0 6px; }
+.article-body .nanga-profile-header p { margin: 0; font-size: 12px; color: #d5e3d9; }
+.nanga-profile-plot { padding: 12px 7px 0; }
+.nanga-profile-plot svg { width: 100%; height: auto; display: block; }
+.nanga-profile-key { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; padding: 10px 14px; }
+.nanga-profile-key span { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: #486059; }
+.nanga-profile-key i { display: inline-block; width: 23px; border-top: 3px solid #215d50; }
+.nanga-profile-key span+span i { border-color: #b45d2f; border-top-style: dashed; }
+.article-body .nanga-profile-summary { margin: 0; text-align: center; padding: 10px 16px 3px; color: #173c32; }
+.nanga-profile figcaption { text-align: center; color: var(--muted); font-size: 12px; padding: 8px 14px 15px; }

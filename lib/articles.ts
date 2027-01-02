@@ -1,3 +1,7 @@
+import { humlaFirstAscents2026 } from "./humla-first-ascents-2026";
+import { peak412026 } from "./peak-41-2026";
+import { himlungAvalanche2026 } from "./himlung-avalanche-2026";
+import { nangaParbatSki2026 } from "./nanga-parbat-ski-2026";
 import { jostKobuschRetreat2027 } from "./jost-kobusch-retreat-2027";
 import { charlieEngleEverest2027 } from "./charlie-engle-everest-2027";
 import { indianCoastGuardEverest2027 } from "./indian-coast-guard-everest-2027";
@@ -26,7 +30,7 @@ import { kedartal2026 } from "./kedartal-2026";
 export type Block =
   | string
   | { heading: string; anchor?: string }
-  | { geography: "nanda-devi-east-2019" | "dkd-2022" | "kobusch-elevation-2026" | "broad-peak-winter-2026" | "gangapurna-2026" | "everest-2026-routes" | "everest-2026-summits" | "karakoram-2026-region" | "india-2026-region" | "purja-2019-legacy" | "avalanche-2026-region" }
+  | { geography: "humla-2026-peaks" | "nanga-parbat-ski-2026" | "nanda-devi-east-2019" | "dkd-2022" | "kobusch-elevation-2026" | "broad-peak-winter-2026" | "gangapurna-2026" | "everest-2026-routes" | "everest-2026-summits" | "karakoram-2026-region" | "india-2026-region" | "purja-2019-legacy" | "avalanche-2026-region" }
   | { image: string; alt: string; caption: string; variant?: "artifact" | "portrait" }
   | { facts: { label: string; value: string; note?: string }[]; factsTitle?: string; note?: string }
   | { timeline: { date: string; title: string; detail: string }[] }
@@ -57,6 +61,10 @@ export type Article = {
 };
 
 const rawArticles: Article[] = [
+  humlaFirstAscents2026,
+  peak412026,
+  himlungAvalanche2026,
+  nangaParbatSki2026,
   jostKobuschRetreat2027,
   charlieEngleEverest2027,
   indianCoastGuardEverest2027,
@@ -121,6 +129,10 @@ export function getCategory(slug: string) {
 
 // Editorially selected subjects rather than indiscriminate "latest" recommendations.
 const relatedSlugs: Record<string, string[]> = {
+  "humla-first-ascents-daara-peak-2026": ["peak-41-bon-matin-alpine-ascent-2026", "indian-mountaineering-2026-first-ascents-expeditions", "api-himal-winter-expedition-2026-27-nepal-mountain-guides"],
+  "peak-41-bon-matin-alpine-ascent-2026": ["andrzej-bargiel-nanga-parbat-ski-descent-2026", "gangapurna-west-japanese-climbers-die", "karakoram-climbing-season-2026-k2-gasherbrum-new-routes"],
+  "himlung-himal-avalanche-2026-nepal": ["manaslu-season-cancelled-autumn-2026", "gangapurna-west-japanese-climbers-die", "draupadi-ka-danda-ii-avalanche-2022"],
+  "andrzej-bargiel-nanga-parbat-ski-descent-2026": ["karakoram-climbing-season-2026-k2-gasherbrum-new-routes", "broad-peak-winter-2026-27", "everest-2026-record-season"],
   "jost-kobusch-everest-winter-descent-january-2027": ["jost-kobusch-everest-winter-second-push-december-29", "jost-kobusch-everest-west-ridge-backpack", "broad-peak-winter-2026-27"],
   "charlie-engle-dead-sea-to-everest-expedition-2027": ["indian-coast-guard-everest-expedition-2027", "manaslu-season-cancelled-autumn-2026", "everest-2026-record-season"],
   "indian-coast-guard-everest-expedition-2027": ["indian-mountaineering-2026-first-ascents-expeditions", "everest-1953-first-ascent", "everest-2026-record-season"],

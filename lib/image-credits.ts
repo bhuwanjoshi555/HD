@@ -20,6 +20,110 @@ export type EditorialImageCredit = {
 };
 
 export const imageCredits: Record<string, EditorialImageCredit> = {
+  "/images/humla-limi-2016.webp": {
+    "title": "Natural Landscape at Limi Valley.jpg",
+    "credit": "Sabin Adhikari",
+    "creator": {
+      "@type": "Person",
+      "name": "Sabin Adhikari"
+    },
+    "copyrightNotice": "© Sabin Adhikari",
+    "source": "https://commons.wikimedia.org/wiki/File:Natural_Landscape_at_Limi_Valley.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Mountain landscape in Limi Valley, Humla, 6 July 2016 (file photo).",
+    "alt": "Rocky mountains and green valley floor in Limi Valley, Humla, western Nepal.",
+    "changes": "Resized and converted to WebP; metadata stripped; display may crop at some screen sizes",
+    "verified": "2027-01-02",
+    "notes": "Own work credited to Sabin Adhikari; Commons record and EXIF date agree. Original SHA-1 7002afa52a567abe82d20b1cbc3e0a265963d29d matches Wikimedia imageinfo. Regional file photograph, not a photograph of Daara Peak or the 2026 expedition. Derivative distributed under CC BY-SA 4.0.",
+    "width": 1800,
+    "height": 936,
+    "sha256": "f9c58a97d63bb8f1ef5c6d770f541642398e059b8e389f92eb739ff48c46cb33",
+    "sourceBytesSHA256": "c8348842483ab332762ff384cecdc6844a56f314da9f4d530c49266a69796fae"
+  },
+  "/images/peak-41-2007.webp": {
+    "title": "Peak 41, Nepal.jpg",
+    "credit": "Andrewgrandison",
+    "creator": {
+      "@type": "Person",
+      "name": "Andrewgrandison"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Peak_41,_Nepal.jpg",
+    "license": "Public domain (CC0 1.0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "caption": "Peak 41 viewed from Mera Peak, April 2007 (file photo, south aspect).",
+    "alt": "The snow-covered south aspect of Peak 41 seen from Mera Peak in Nepal.",
+    "changes": "Source photograph cropped from the original panorama by Commons contributor; converted to WebP and metadata stripped; display may crop at some screen sizes",
+    "verified": "2027-01-02",
+    "notes": "Individual cropped file marked CC0 1.0; original panorama Mera Peak Panorama Nepal.JPG was published as own work by Andrewgrandison and released into the public domain worldwide. Current summary and structured date are 14 April 2007; old upload comment says 2006. Caption uses the current record. Original cropped-file SHA-1 0ac6bfc25c4d77fc68d78aec61e4f389d169d4e1 verified. South aspect, not the Bon Matin route or 2026 expedition.",
+    "width": 1409,
+    "height": 1209,
+    "sha256": "d10ab5ba9ee0a79447deec61f4405e0dd9c4894f15498878d5c091ab788c4446",
+    "sourceBytesSHA256": "f9a09d819a25976928eb05090ec6d513e43e279a9a16f3109b90aebca31ced25"
+  },
+  "/images/himlung-himal-2019.webp": {
+    "title": "2019HimlungWiki.jpg",
+    "credit": "Hermann.Haertig",
+    "creator": {
+      "@type": "Person",
+      "name": "Hermann.Haertig"
+    },
+    "copyrightNotice": "© Hermann.Haertig",
+    "source": "https://commons.wikimedia.org/wiki/File:2019HimlungWiki.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Himlung Himal viewed from base camp, 1 November 2019 (file photo).",
+    "alt": "Snow-covered Himlung Himal viewed from its base camp.",
+    "changes": "Resized and converted to WebP; metadata stripped; display may crop at some screen sizes",
+    "verified": "2027-01-02",
+    "notes": "Photographer's own work; capture date and viewpoint documented on the individual Commons file record. Original SHA-1 76aa8eafa3d0ea84b2538843ac34146166d506ae matches Wikimedia Commons. Contextual file photograph, not the 2026 avalanche. WebP derivative distributed under CC BY-SA 4.0.",
+    "width": 1800,
+    "height": 1581,
+    "sha256": "e12cbd9d20f4027f589987143d4671611edde24b7bdfec27a96c5cac1907fa4f",
+    "sourceBytesSHA256": "b9866bdb0129c5a3222d5660da7f5a04333929770791b86dcb0816cdc9208621"
+  },
+  "/images/nanga-parbat-diamir-2013.webp": {
+    "title": "Nanga parbat west ,diamer face.jpg",
+    "credit": "Abbas pakistani",
+    "creator": {
+      "@type": "Person",
+      "name": "Abbas pakistani"
+    },
+    "copyrightNotice": "© Abbas pakistani",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanga_parbat_west_,diamer_face.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "caption": "Nanga Parbat's Diamir Face, 7 August 2013 (file photo).",
+    "alt": "The snow-covered Diamir Face of Nanga Parbat rising above wooded foothills.",
+    "changes": "Converted to WebP and metadata stripped; display may crop at some screen sizes",
+    "verified": "2027-01-02",
+    "notes": "Photographer's own work; capture date from individual Commons record. Original SHA-1 1d58d8ab4ed6b2a0543eeb147836be9011242657 matches Wikimedia Commons imageinfo. Contextual file photograph, not a photograph of the 2026 expedition. WebP derivative distributed under CC BY-SA 4.0.",
+    "width": 960,
+    "height": 720,
+    "sha256": "b00597b5d6085a8da1a994f769ac4fcdbee616aeb0a6d9c878c5a3f3669ff7df",
+    "sourceBytesSHA256": "0c2a5d4b80b70538f8c2f4cc5b352d026c4185aa5694b343f4255e7afb998e28"
+  },
+  "/images/andrzej-bargiel-2018.webp": {
+    "title": "2018 - Pol’and’Rock Festival - Andrzej Bargiel 14.jpg",
+    "credit": "Ralf Lotys (Sicherlich)",
+    "creator": {
+      "@type": "Person",
+      "name": "Ralf Lotys (Sicherlich)"
+    },
+    "copyrightNotice": "© Ralf Lotys (Sicherlich)",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_-_Pol%E2%80%99and%E2%80%99Rock_Festival_-_Andrzej_Bargiel_14.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "caption": "Andrzej Bargiel at the Pol’and’Rock Festival, 4 August 2018 (file photo).",
+    "alt": "Polish ski mountaineer Andrzej Bargiel speaking into a microphone at a festival.",
+    "changes": "Resized and converted to WebP; metadata stripped; display may crop at some screen sizes",
+    "verified": "2027-01-02",
+    "notes": "Photographer's own work; capture date from individual Commons record. Original SHA-1 aef02ebd8161c16a7ccd380aa3f6ee722c15d471 matches Wikimedia Commons imageinfo. Contextual file photograph, not a photograph of the 2026 expedition. WebP derivative distributed under CC BY 4.0.",
+    "width": 1067,
+    "height": 1600,
+    "sha256": "a6bf9b5ca9479ea53c24cc6f529e8b46919ebc667d62c3834ce99f0eca1b3da9",
+    "sourceBytesSHA256": "b8d60dab7efb9dbb24c3cb1fb6114f56f3388eb4794294eee8c1a19ec698e72b"
+  },
   "/images/dead-sea-jordan-2019.webp": {
     "title": "Dead Sea from Jordan mountains.jpg",
     "credit": "Gerda Arendt",
