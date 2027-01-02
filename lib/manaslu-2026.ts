@@ -8,6 +8,7 @@ export const manaslu2026: Article = {
   feature: true,
   category: "2026 in the Mountains",
   date: "2026-10-03",
+  updated: "2027-01-02",
   author: "Himalayan Dispatch Desk",
   excerpt: "Nepal’s eighth-highest mountain drew 493 permit holders. A successful rope-fixing operation was followed by heavy snow, fatal accidents and an almost complete retreat.",
   image: "/images/manaslu-base-camp-2006.webp",
@@ -16,7 +17,7 @@ export const manaslu2026: Article = {
   imageCaption: "Manaslu from a base camp trek, October 2006.",
   body: [
     "Manaslu began autumn 2026 with a record number of climbing permits. The route to the 8,163-metre summit opened in mid-September, but a fatal avalanche and heavy snowfall soon forced expeditions to retreat. In early October, teams at base camp were still retrieving buried equipment.",
-    "The nine-person rope-fixing team reached the summit on 17 September. As of 3 October, Everest Chronicle had reported no additional summits by the commercial expeditions waiting below. [1] [2]",
+    "The nine-person rope-fixing team reached the summit on 17 September. By 27 September, 8K Expeditions confirmed that none of its 58 international members in three separate expedition teams had summited. The available reports through 3 October did not identify further commercial summits beyond the rope-fixing team. [1] [2]",
     { factsTitle: "The season in numbers", facts: [
       { label: "Elevation", value: "8,163 m", note: "World’s eighth-highest peak" },
       { label: "Permit holders", value: "493" },
@@ -34,7 +35,8 @@ export const manaslu2026: Article = {
       ["18 September", "480", "Summit route already open"],
       ["20 September", "493", "41 teams"]
     ] },
-    "The successive figures show how the season grew, rather than four separate sets of climbers. Manaslu accounted for about 85% of the 579 permits recorded across Nepal’s autumn mountaineering programme at the time of the later report. The government collected approximately NPR 224.81 million in royalties for Manaslu alone. That is permit revenue, not a measure of expedition spending or the economic loss caused by cancellation. [3] [4] [5] [6]",
+    "The successive figures show how the season grew, rather than four separate sets of climbers. The permit count increased by 71 (about 17%) in the eleven days between the first and last reports. Manaslu accounted for about 85% of the 579 permits recorded across Nepal’s autumn mountaineering programme at the time of the later report. The government collected approximately NPR 224.81 million in royalties for Manaslu alone. That is permit revenue, not a measure of expedition spending or the economic loss caused by cancellation. [3] [4] [5] [6]",
+    "In its own 27 September season review, 8K Expeditions cited a figure of 480 permits, rather than the 493 in the later Department of Tourism tally reproduced above. The operator’s statement documents its own teams’ withdrawal and route-fixing work; its permit figure should not replace the government count. [3] [6] [10]",
     { heading: "From route opening to retreat" },
     { timeline: [
       { date: "10 Sep", title: "Preparation reaches Camp III", detail: "The fixed-rope team completes the lower part of its route-opening work. [2]" },
@@ -46,7 +48,7 @@ export const manaslu2026: Article = {
     ] },
     { heading: "Four lives lost on the mountain" },
     "Among those who died during the season were Indian-born German climber Dhruba Jyoti Guha and Nepali guide Phursemba Sherpa. Their expedition organiser, Makalu Adventure, reported that a search found them beneath deep snow at Camp III. The remaining members of their climbing group descended safely.",
-    "Continuing snowfall made it too hazardous to remove the bodies immediately. Police later told OnlineKhabar that they were flown to Kathmandu on 23 September after being recovered to Samagaun. Two earlier deaths were also reported: Singaporean climber Lau Wee Seng and Nepali expedition porter Tashi Sherpa. The circumstances of those earlier deaths should not be conflated with the Camp III avalanche. [2] [7] [8]",
+    "Continuing snowfall made it too hazardous to remove the bodies immediately. Police later confirmed in a published report that they were flown to Kathmandu on 23 September after being recovered to Samagaun. Two earlier deaths were also reported: Singaporean climber Lau Wee Seng and Nepali expedition porter Tashi Sherpa. The circumstances of those earlier deaths should not be conflated with the Camp III avalanche. [2] [7] [8]",
     "The reports do not establish what triggered the avalanche or who, if anyone, was responsible.",
     { heading: "Snowfall and the closure of the route", anchor: "why-an-open-route-was-not-a-safe-route" },
     "Fixed ropes are a means of protection and movement across difficult terrain. They do not prevent additional snowfall, stabilise an avalanche-prone slope or ensure that the descent will remain possible. Once the route was covered by new snow, the earlier achievement of opening it could not substitute for a new assessment.",

@@ -187,21 +187,21 @@ export const imageCredits: Record<string, EditorialImageCredit> = {
     "sha256": "c03c19ec6f2e1e1f302ade2c019cfb270b9fb531868de153ff471621de188c7e",
     "sourceBytesSHA256": "b49bb3fa045dc6892e99622b55a36b636dc83a7a8e006734b0e0e81cff3daba5"
   },
-  "/images/avalanche-supplied-2026.webp": {
-    "title": "Supplied avalanche photograph",
-    "credit": "Image supplied to Himalayan Dispatch",
-    "source": "",
-    "license": "Original source and reuse terms unverified",
-    "licenseUrl": "",
-    "caption": "An avalanche descending a mountainside (illustrative photo; date and location unconfirmed).",
-    "alt": "A moving cloud of snow descending a steep snow-covered mountainside.",
-    "changes": "Supplied WebP retained unchanged; listing cards may crop the view",
-    "verified": "",
-    "notes": "User supplied this image for the article on 31 December 2026. No independently verified original source, photographer, capture date, location or commercial-use licence was provided or established. The image is illustrative only and not represented as confirmed footage of the Gurez disaster. Obtain original source and permission before publication.",
-    "width": 720,
-    "height": 1099,
-    "sha256": "41e889ae85b3b840ab7702d521c4ff8103feb9e955376f53b59279feaf997400",
-    "sourceBytesSHA256": "41e889ae85b3b840ab7702d521c4ff8103feb9e955376f53b59279feaf997400"
+  "/images/gurez-iaf-helicopter-2027.webp": {
+    "title": "Indian Air Force helicopter during relief operations, 1 January 2027",
+    "credit": "Ministry of Defence / PIB, Government of India",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358371&lang=2&reg=48",
+    "license": "PIB copyright policy",
+    "licenseUrl": "https://www.pib.gov.in/content/3604_2_CopyrightPolicy.aspx?lang=1&reg=3",
+    "caption": "An Indian Air Force helicopter during relief operations across the Gurez–Kargil region, January 2027.",
+    "alt": "Indian Air Force helicopter hovering above an airstrip surrounded by snow-covered mountains.",
+    "changes": "Converted to WebP without changing the composition; card thumbnails may crop the display",
+    "verified": "2027-01-02",
+    "notes": "Official Ministry of Defence release, 1 January 2027, covering Gurez, Zojila–Minimarg and Kargil. Individual photograph has no location-specific caption, named photographer or third-party credit. PIB policy permits free reuse with prominent source acknowledgement, accurate context and exclusion of third-party material. Not a photograph of the avalanche itself. Original JPEG: https://static.pib.gov.in/WriteReadData/userfiles/image/2027/jan/PIC5_20270101212918_c774c0.JPG",
+    "width": 1600,
+    "height": 1039,
+    "sha256": "2b12f6c7e302f03f8b0694ff5c4cbc610005c1e0664aaa553ed5e14198606aed",
+    "sourceBytesSHA256": "bb8202e78600dad36122635239caca8942787ae9fa10071c15e4eba013896b51"
   },
   "/images/changabang-kalanka-bagini.webp": {
     "title": "Kalanka and Changabang peaks from Bagini glacier DSCN0066.jpg",

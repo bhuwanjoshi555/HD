@@ -7,6 +7,7 @@ export const indianMountaineering2026: Article = {
   metaDescription: "A review of Indian mountaineering in 2026, from Ladakh's 20 reported first ascents to Kamet, Abi Gamin, Nun–Kun, Tharang II and Sikkim's mountain guides.",
   category: "2026 in the Mountains",
   date: "2026-12-29",
+  updated: "2027-01-02",
   author: "Himalayan Dispatch Desk",
   excerpt: "Indian expeditions on Kamet, the peaks of Ladakh, Tharang II in Himachal Pradesh and Tenchenkhang in Sikkim.",
   feature: true,
@@ -44,10 +45,10 @@ export const indianMountaineering2026: Article = {
     "The partnership began before the 2026 expedition. The two armies had already climbed together on Aconcagua in Argentina and Kun in Ladakh in 2025. [2]",
     { heading: "Himachal Pradesh: Tharang II and an unnamed peak" },
     { image: "/images/sissu-snow-2020.webp", alt: "Aerial view of a road passing through snow-dusted trees at Sissu, Lahaul.", caption: "Sissu, Lahaul, 7 November 2020 (file photo)." },
-    "On 22 September, Subhajit Banerjee and Suresh Singh reached the top of Tharang II in the Miyar Valley, recording 6,027 metres on their GPS. Their expedition leader, Rency Thomas, later spoke to The Indian Express about the climb. Available accounts identify it as the first recorded Indian ascent and a new route. [5] [6]",
-    "Tharang II was not a virgin peak. Charlie French and Anette Kinde climbed it in 2016 and called it Shailaputri. The distinction is worth making, particularly on mountains that appear under different names in expedition records. [6]",
+    "On 22 September, Subhajit Banerjee and Suresh Singh reached the top of Tharang II in the Miyar Valley, recording 6,027 metres on their GPS. Their expedition leader, Rency Thomas, described the climb in a published interview. Available accounts identify it as the first recorded Indian ascent and a new route. [5] [6]",
+    "Tharang II was not a virgin peak. Charlie French and Anette Kinde recorded the same mountain, which they called Shailaputri, in their own 2017 American Alpine Journal report. Their 2016 expedition first retreated on 28 September and later returned to climb the southwest face. This original record helps distinguish a new Indian route in 2026 from the earlier ascent of the mountain. [6] [10]",
     "The Indian team had already abandoned one attempt close to the summit as daylight and energy ran short. Banerjee and Singh reached the top on the later attempt. [5]",
-    "Elsewhere in Lahaul, a team led by Desh Raj reported an ascent of an unnamed 6,048-metre mountain in the Zanskar range in August. The Tribune described it as a claimed first ascent; the expedition report and proposed name had yet to follow at the time of its coverage. [8]",
+    "Elsewhere in Lahaul, a team led by Desh Raj reported an ascent of an unnamed 6,048-metre mountain in the Zanskar range in August. The published account described it as a claimed first ascent, with the expedition report and proposed name still to follow. [8]",
     { heading: "Sikkim: local guides on Tenchenkhang" },
     "On 7 October, Lakshman Gurung and Aita Hang Limbu, both mountain guides from Yuksam, climbed Tenchenkhang (6,010 m). They had been working on the route with Thundup Sherpa during an expedition that also involved an Indian Army team. Both were undergoing mountain-guide training at the Indian Himalayan Centre for Adventure and Ecotourism in Chemchey. [7]",
     "The Sikkim ascent deserves attention in its own right. For guides from Yuksam, expeditions like this are a way to gain technical experience in the mountains where they work.",
@@ -64,7 +65,8 @@ export const indianMountaineering2026: Article = {
       { id: 6, title: "Dream Wanderlust — Tharang II first recorded Indian ascent", url: "https://www.dreamwanderlust.com/news/indian-climbers-make-first-recorded-indian-ascent-of-tharang-ii-6027m", description: "GPS altitude, route history and published first-ascent records." },
       { id: 7, title: "Northeast Today — Yuksam guides summit Tenchenkhang", url: "https://northeasttoday.in/northeast/sikkim-yuksam-guides-lakshman-gurung-and-aita-hang-limbu-summit-6010-metre-mount-tenchenkhang/", description: "12 October report of the ascent and guide training." },
       { id: 8, title: "The Tribune — Lahaul team reports first ascent of unnamed peak", url: "https://www.tribuneindia.com/news/himachal/lahaul-team-makes-first-ascent-of-6048-metre-peak/", description: "28 August account of the team’s claim and plans for an expedition report." },
-      { id: 9, title: "Indian Mountaineering Foundation — Expedition register", url: "https://beta.indiaclimbing.org/mountaineering?tab=list", description: "Additional context on registered expedition objectives; registration does not establish summit success." }
+      { id: 9, title: "Indian Mountaineering Foundation — Expedition register", url: "https://beta.indiaclimbing.org/mountaineering?tab=list", description: "Additional context on registered expedition objectives; registration does not establish summit success." },
+      { id: 10, title: "Charlie French and Anette Kinde — Shailaputri, Southwest Face", url: "https://publications.americanalpineclub.org/articles/13201214232", description: "The climbers’ account of the 2016 Tharang II expedition, published in 2017." }
     ] }
   ]
 };

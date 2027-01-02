@@ -6,7 +6,7 @@ export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = siteConfig.url;
-  const pages = ["", "/about", "/editorial-policy", "/corrections", "/privacy", "/contact"].map((path) => ({
+  const pages = ["", "/about", "/editorial-policy", "/corrections", "/privacy", "/terms", "/contact"].map((path) => ({
     url: `${base}${path}`
   }));
   const categoryPages = categories.map((category) => ({ url: `${base}/category/${slugify(category)}` }));

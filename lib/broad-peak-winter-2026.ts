@@ -7,6 +7,7 @@ export const broadPeakWinter2026: Article = {
   metaDescription: "Denis Urubko, Vitaly Shkel and Oswald Rodrigo Pereira attempt winter Broad Peak. Explore their expedition plans, solo ambitions, route and latest updates.",
   category: "Fresh Dispatches",
   date: "2026-12-29",
+  updated: "2027-01-02",
   author: "Himalayan Dispatch Desk",
   excerpt: "Two independent expeditions are heading towards Broad Peak in the Karakoram. One is a partnership, the other an attempt at a solo winter ascent without bottled oxygen.",
   image: "/images/broad-peak-gasherbrum-2010.webp",
@@ -27,13 +28,13 @@ export const broadPeakWinter2026: Article = {
       { label: "Latest verified status", value: "Approach underway", note: "Reports through 28 December; checked 29 December 2026" }
     ], note: "Expedition objectives are not completed ascents. [1] [2] [5] [6]" },
     { heading: "Broad Peak expedition update: December 2026" },
-    "Urubko and Shkel reached Pakistan ahead of the winter season. They used the time before their permit was confirmed to train and acclimatise on peaks around Skardu. On 18 December, ExplorersWeb reported confirmation of their climbing permits from a regional tourism official. Urubko subsequently confirmed to Dawn that the pair had left Skardu on 23 December. [1] [4] [7]",
+    "Urubko and Shkel reached Pakistan ahead of the winter season. They used the time before their permit was confirmed to train and acclimatise on peaks around Skardu. A regional tourism official confirmed their climbing permits in a published report on 18 December. Urubko later confirmed in an interview that the pair had left Skardu on 23 December. [1] [4] [7]",
     "Pereira's preparations took place farther east, in Nepal. On 12 December he climbed Himlung Himal, a 7,126-metre peak, on his own. The ascent offered experience of sustained effort in cold conditions. His journey to Pakistan was then disrupted by winter snowfall and cancelled flights, and he continued to Skardu by road. He announced his departure for Broad Peak on Christmas Day. [2] [3]",
     { timeline: [
       { date: "30 Nov", title: "Urubko and Shkel in Pakistan", detail: "Their winter objectives and intended normal route are reported. [7]" },
       { date: "12 Dec", title: "Pereira climbs Himlung Himal", detail: "A solo preparatory ascent in Nepal, before the astronomical winter solstice. [3]" },
-      { date: "18 Dec", title: "Permit confirmation", detail: "The regional tourism department tells ExplorersWeb the pair have received permits. [4]" },
-      { date: "23 Dec", title: "Partnership leaves Skardu", detail: "Urubko confirms the departure to Dawn. [1]" },
+      { date: "18 Dec", title: "Permit confirmation", detail: "The regional tourism department confirms the permits in a published report. [4]" },
+      { date: "23 Dec", title: "Partnership leaves Skardu", detail: "Urubko confirms the departure in a published interview. [1]" },
       { date: "25 Dec", title: "Pereira sets out separately", detail: "The Polish-Portuguese climber begins the approach after reaching Skardu. [2] [3]" },
       { date: "28 Dec", title: "Snow slows the approach", detail: "Urubko reports difficult snow conditions; further progress remains to be confirmed. [2]" }
     ] },
@@ -41,10 +42,11 @@ export const broadPeakWinter2026: Article = {
     { image: "/images/denis-urubko-2010.webp", alt: "Portrait of mountaineer Denis Urubko seated with his arms folded.", caption: "Denis Urubko, 11 October 2010 (file photo).", variant: "portrait" },
     { profiles: [
       { name: "Denis Urubko", role: "Experienced eight-thousander climber", detail: "Has climbed all fourteen 8,000-metre peaks without bottled oxygen. His winter first ascents include Makalu in 2009 and Gasherbrum II in 2011. His personal account in the American Alpine Journal describes a new alpine-style route on Broad Peak's southwest face in 2005. [1] [8]" },
-      { name: "Vitaly Shkel", role: "Urubko's climbing partner", detail: "Also transliterated Vitalii Shkel. The Russian climber has undergone preparatory ascents with Urubko around Skardu. Dawn reports that this will be his first attempt on a mountain above 8,000 metres. [1] [4]" },
-      { name: "Oswald Rodrigo Pereira", role: "Independent winter climber", detail: "The Polish-Portuguese climber and filmmaker has previously summited Broad Peak, Annapurna, Dhaulagiri, Makalu and Kanchenjunga without supplemental oxygen, according to TVP Sport. His 2021 Broad Peak ascent gives him experience of the normal route. [2] [3]" }
+      { name: "Vitaly Shkel", role: "Urubko's climbing partner", detail: "Also transliterated Vitalii Shkel. The Russian climber has undergone preparatory ascents with Urubko around Skardu. The published expedition account describes this as his first attempt on an eight-thousander. [1] [4]" },
+      { name: "Oswald Rodrigo Pereira", role: "Independent winter climber", detail: "The Polish-Portuguese climber and filmmaker has previously summited Broad Peak, Annapurna, Dhaulagiri, Makalu and Kanchenjunga without supplemental oxygen, according to his own career account, which records his oxygen-free Broad Peak ascent in 2021 and the later MAD Ski Project. [13]" }
     ] },
     "Pereira intends to establish and negotiate the route independently, while Urubko and Shkel are climbing as partners. Another party on the mountain may complicate Pereira’s claim under his own definition of solo climbing.",
+    "The personal record matters when comparing the projects: Pereira first went to the Karakoram as a reporter during the 2018 K2 winter expedition, and his 2021 Broad Peak climb was a summer ascent. His own biography records both milestones. He is returning to a familiar mountain in a very different season. [13]",
     { heading: "Solo versus partnership: what each expedition intends" },
     { table: [
       ["", "Urubko and Shkel", "Pereira"],
@@ -80,7 +82,8 @@ export const broadPeakWinter2026: Article = {
       { id: 9, title: "AscentIndex — Pereira's Broad Peak objective", url: "https://ascentindex.com/news/pereira-solo-winter-broad-peak-2026/", description: "27 December analysis contrasting expedition styles and winter calendar definitions." },
       { id: 10, title: "The Himalayan Journal — Broad Peak and Chogolisa, 1957", url: "https://himalayanclub.org/hj/21/1/broad-peak-and-chogolisa-1957/", description: "Kurt Diemberger's first-person account of the Austrian expedition." },
       { id: 11, title: "American Alpine Journal — Broad Peak west face", url: "https://americanalpineclub.org/publications/aaj/broad-peak-8047m-west-face-partial-new-route-and-tragedy/", description: "Route geography and historical routes on Broad Peak." },
-      { id: 12, title: "Central Karakoram National Park — Guidebook and regional map", url: "https://www.evk2cnr.org/public/file/292/cknp-guidebook.pdf#page=68", description: "Regional geography for the Baltoro approach, Concordia and Broad Peak base camp; consulted for the original schematic, not reproduced." }
+      { id: 12, title: "Central Karakoram National Park — Guidebook and regional map", url: "https://www.evk2cnr.org/public/file/292/cknp-guidebook.pdf#page=68", description: "Regional geography for the Baltoro approach, Concordia and Broad Peak base camp; consulted for the original schematic, not reproduced." },
+      { id: 13, title: "Oswald Rodrigo Pereira — Personal climbing biography", url: "https://oshighproduction.com/en/about-me/", description: "Pereira’s own account of his climbing career, including the 2021 Broad Peak ascent without bottled oxygen." }
     ] }
   ]
 };

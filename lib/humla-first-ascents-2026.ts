@@ -19,9 +19,16 @@ export const humlaFirstAscents2026: Article = {
     "The climbers had searched available expedition records for earlier ascents of the three mountains without finding any. They have therefore reported them as possible first ascents. The distinction matters in a region where not every journey into the mountains has been recorded.",
     { heading: "When the weather changes the expedition" },
     "The original plan involved Nyalu Lek in the remote mountains of Humla. Heavy snow in late September made crossing Nyalu La impractical for the expedition's supporting party. After reaching Phendol Kermi Camp, Sträng and Kolbjørnsgard decided to explore mountains that could be approached from there instead.",
-    "British alpinists Mick Fowler and Victor Saunders were in the same part of Nepal that autumn. The storms prevented them from reaching their intended objective too, underlining how difficult the conditions had become.",
+    "A separate expedition report by the Mount Everest Foundation records the experience of Mick Fowler and Victor Saunders in the same region. They had also been forced to abandon their original objective in 2025, then by dry conditions. In 2026 the opposite problem — heavy snowfall during the 24–27 September storm — prevented them from crossing Nyalu La. The two accounts together give a clearer picture of how the conditions changed exploration in Humla.",
     { heading: "Three summits in October" },
     "On 6 October, the pair climbed a 5,177-metre summit. The lower slopes gave way to increasingly laborious snow conditions. Four days later they reached another peak, at 5,227 metres, involving relatively moderate rock and mixed climbing. Fowler and Saunders subsequently climbed the latter mountain as well.",
+    { table: [
+      ["Summit", "Date reached", "Reported difficulty"],
+      ["5,177 m", "6 October", "PD− ridge"],
+      ["5,227 m", "10 October", "PD+ mixed terrain"],
+      ["Daara (5,337 m)", "18 October", "M6 mixed climbing"]
+    ] },
+    "The elevations, dates and grades come from Sträng’s published ascent record. The highest summit was only 160 metres higher than the first, yet offered markedly harder technical climbing. None of the three is presented as a conclusively verified first ascent.",
     { geography: "humla-2026-peaks" },
     { heading: "Daara Peak: the most technical climb" },
     "Daara was different from the first two mountains. The rocky point above Yangchya Lake presented a steep northeastern wall and an exposed final ridge. The pair turned back on their first serious attempt on 14 October after the approach through deep snow took longer than they could reasonably allow.",
@@ -31,7 +38,7 @@ export const humlaFirstAscents2026: Article = {
     "Sträng and Kolbjørnsgard are submitting documentation for Daara, including photographs, GPS positions and a route topo. The proposed name is provisional; the climbers have not claimed that a search of existing records can conclusively rule out every earlier visit to these summits.",
     "That is a particularly important point when writing about exploration in the Himalayas. Local communities have lived and travelled in these mountains for generations, and a missing entry in a mountaineering database is not proof that a place has never been reached.",
     { heading: "Exploring beyond Nepal's famous mountains" },
-    "What I find interesting about this expedition is that the two climbers did not need an 8,000-metre peak to have a challenging Himalayan adventure. The remoteness, difficult conditions and unfamiliar terrain were enough. They changed their plans rather than force the original objective and found some remarkable climbing in the process.",
+    "The two climbers did not need an 8,000-metre peak for a challenging Himalayan adventure. The remoteness, difficult conditions and unfamiliar terrain were enough. They changed their plans rather than force the original objective and found some remarkable climbing in the process.",
     "Humla remains a reminder of how much there is to learn about the less frequently visited ranges of Nepal. That exploration should be approached with respect for the people who live there and with care for the places that make it possible.",
     { heading: "Sources and further reading" },
     { references: [

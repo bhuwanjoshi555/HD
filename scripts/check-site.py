@@ -49,7 +49,7 @@ class Page(HTMLParser):
             self.ld.append(json.loads(self.buf))
             self.script = False
 
-paths = ["/", "/about", "/contact", "/corrections", "/editorial-policy", "/privacy"]
+paths = ["/", "/about", "/contact", "/corrections", "/editorial-policy", "/privacy", "/terms"]
 paths += ["/" + str(p.relative_to(BUILD)).removesuffix(".html") for p in (BUILD / "articles").glob("*.html")]
 paths += ["/" + str(p.relative_to(BUILD)).removesuffix(".html") for p in (BUILD / "category").glob("*.html")]
 assert len(paths) >= 17, "Expected all current pages in the production build"
@@ -60,6 +60,7 @@ sources = {p: (BUILD / ("index.html" if p == "/" else p[1:] + ".html")).read_tex
 pages = {p: Page(s) for p, s in sources.items()}
 expected = {p: BASE + (p if p != "/" else "") for p in paths}
 for path, page in pages.items():
+    assert "/terms" in page.links, (path, "Missing footer Terms link")
     assert [u.rstrip("/") for u in page.canonical] == [expected[path]], (path, page.canonical)
     assert page.h1 == 1 and "main-content" in page.ids, path
     assert page.meta.get("description") and page.meta.get("og:image"), path
@@ -90,11 +91,11 @@ for path, page in pages.items():
             assert image["creditText"] == row["Credit"], src
             assert image.get("license", "") == row["Licence URL"] and image.get("acquireLicensePage", "") == row["Source and licence record"], src
             assert (image["width"], image["height"]) == (int(row["Width"]), int(row["Height"])), src
-            if "Public domain" in row["Licence"] or not row["Licence URL"]:
+            if "Public domain" in row["Licence"] or not row["Licence URL"] or row["Licence"] == "PIB copyright policy":
                 assert "copyrightNotice" not in image, src
             else:
                 assert image["copyrightNotice"].startswith("© "), src
-            if not row["Licence URL"] or "credited rights holder" in row["Credit"] or "© Auckland Museum" in row["Credit"]:
+            if not row["Licence URL"] or row["Licence"] == "PIB copyright policy" or "credited rights holder" in row["Credit"] or "© Auckland Museum" in row["Credit"]:
                 assert "creator" not in image, src
             else:
                 assert image["creator"]["name"] == row["Credit"], src
@@ -190,7 +191,7 @@ with (ROOT / "IMAGE-COPYRIGHT-REGISTER.csv").open(encoding="utf-8-sig") as strea
         assert hashlib.sha256(image.read_bytes()).hexdigest() == row["Local SHA-256"], image
         verified_images += 1
 
-assert seen_image_schema == {src for src, row in credits.items() if row["Licence"].startswith(("CC ", "Public domain")) or src == "/images/avalanche-supplied-2026.webp"}, seen_image_schema
+assert seen_image_schema == {src for src, row in credits.items() if row["Licence"].startswith(("CC ", "Public domain")) or row["Licence"] == "PIB copyright policy"}, seen_image_schema
 # The Changabang illustration is an original inline schematic, not an editorial photo.
 changabang_path = "/articles/changabang-1974-first-ascent"
 assert changabang_path in pages
@@ -262,7 +263,9 @@ assert "approximate camp elevation reported by the ground team, not a satellite 
 assert "6,400 m" in sources[snapshot_path] and "6,087 m" in sources[snapshot_path]
 assert "kobusch-pitches-tent-at-6400m-on-third-day-of-everest-push" in sources[snapshot_path]
 assert pages[snapshot_path].ld[0]["datePublished"] == "2026-12-29"
-assert pages[snapshot_path].ld[0]["dateModified"] == "2026-12-31"
+assert pages[snapshot_path].ld[0]["dateModified"] == "2027-01-02"
+assert pages[snapshot_path].meta.get("og:image", "").endswith("/images/lho-la-2007.webp")
+assert pages["/articles/jost-kobusch-everest-winter-descent-january-2027"].meta.get("og:image", "").endswith("/images/jost-kobusch-2017.webp")
 assert "kobusch-west-map-title" not in pages[snapshot_path].ids
 broad_path = "/articles/broad-peak-winter-2026-27"
 assert "broad-peak-winter-map-title" in pages[broad_path].ids
@@ -345,7 +348,7 @@ if STATIC_EXPORT:
     assert sum(p.is_file() for p in BUILD.rglob("*")) <= 20000
     assert "/category/summit-classics /category/mountain-chronicles 301" in (BUILD / "_redirects").read_text()
     print("PASS: Cloudflare export asset limits, legacy redirect and public output verified.")
-print(f"PASS: image schema checked for all {len(seen_image_schema)} registered editorial images (including supplied image; rights unverified).")
+print(f"PASS: image schema checked for all {len(seen_image_schema)} registered editorial images (including the official PIB relief photograph).")
 print(f"PASS: {len(paths)} pages; {len(all_articles)} articles; {len(home_articles)} homepage article links; {verified_images} image hashes.")
 print("Canonical URLs, descriptions, social metadata, internal links and fragments, image dimensions, article structured data, sitemap, robots and 404 passed.")
 print("Static verification only: not a browser or Google's indexing/AdSense approval test.")
